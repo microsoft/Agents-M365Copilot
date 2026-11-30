@@ -69,6 +69,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
+                "#microsoft.graph.classificationGradingJobResponse" => new global::Microsoft.Agents.M365Copilot.Beta.Models.ClassificationGradingJobResponse(),
                 "#microsoft.graph.classificationJobResponse" => new global::Microsoft.Agents.M365Copilot.Beta.Models.ClassificationJobResponse(),
                 "#microsoft.graph.dlpEvaluatePoliciesJobResponse" => new global::Microsoft.Agents.M365Copilot.Beta.Models.DlpEvaluatePoliciesJobResponse(),
                 "#microsoft.graph.evaluateLabelJobResponse" => new global::Microsoft.Agents.M365Copilot.Beta.Models.EvaluateLabelJobResponse(),

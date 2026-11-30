@@ -32,13 +32,23 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>The DateTimeOffset when the printer share was created. Read-only.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
-        /// <summary>The printer that this printer share is related to.</summary>
+        /// <summary>Indicates whether print jobs that are sent to this printer share are held in the cloud until a user releases them at the printer.</summary>
+        public bool? HoldJobsForSecureRelease { get; set; }
+        /// <summary>The printer associated with this printer share.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Agents.M365Copilot.Beta.Models.Printer? Printer { get; set; }
 #nullable restore
 #else
         public global::Microsoft.Agents.M365Copilot.Beta.Models.Printer Printer { get; set; }
+#endif
+        /// <summary>The pull print printer that is associated with this printer share.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter? PullPrintPrinter { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter PullPrintPrinter { get; set; }
 #endif
         /// <summary>More data for a printer share as viewed by the signed-in user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -77,7 +87,9 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "allowedGroups", n => { AllowedGroups = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.Group>(global::Microsoft.Agents.M365Copilot.Beta.Models.Group.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "allowedUsers", n => { AllowedUsers = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.User>(global::Microsoft.Agents.M365Copilot.Beta.Models.User.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
+                { "holdJobsForSecureRelease", n => { HoldJobsForSecureRelease = n.GetBoolValue(); } },
                 { "printer", n => { Printer = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.Printer>(global::Microsoft.Agents.M365Copilot.Beta.Models.Printer.CreateFromDiscriminatorValue); } },
+                { "pullPrintPrinter", n => { PullPrintPrinter = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter>(global::Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter.CreateFromDiscriminatorValue); } },
                 { "viewPoint", n => { ViewPoint = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterShareViewpoint>(global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterShareViewpoint.CreateFromDiscriminatorValue); } },
             };
         }
@@ -93,7 +105,9 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.Group>("allowedGroups", AllowedGroups);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.User>("allowedUsers", AllowedUsers);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
+            writer.WriteBoolValue("holdJobsForSecureRelease", HoldJobsForSecureRelease);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.Printer>("printer", Printer);
+            writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter>("pullPrintPrinter", PullPrintPrinter);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterShareViewpoint>("viewPoint", ViewPoint);
         }
     }

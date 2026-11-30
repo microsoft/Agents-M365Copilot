@@ -12,7 +12,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     public partial class ResourcePolicyDeletableRoot : global::Microsoft.Agents.M365Copilot.Beta.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The assignments property</summary>
+        /// <summary>The deleted assignments retained for 30 days, during which they can be restored.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyAssignment>? Assignments { get; set; }
@@ -20,7 +20,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyAssignment> Assignments { get; set; }
 #endif
-        /// <summary>The definitions property</summary>
+        /// <summary>The deleted definitions retained for 30 days, during which they can be restored.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyDefinition>? Definitions { get; set; }

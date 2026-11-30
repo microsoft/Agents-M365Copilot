@@ -99,6 +99,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             {
                 "#microsoft.graph.printer" => new global::Microsoft.Agents.M365Copilot.Beta.Models.Printer(),
                 "#microsoft.graph.printerShare" => new global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterShare(),
+                "#microsoft.graph.pullPrintPrinter" => new global::Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter(),
                 _ => new global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterBase(),
             };
         }

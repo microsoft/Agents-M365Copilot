@@ -52,6 +52,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationBaseline> ConfigurationSnapshots { get; set; }
 #endif
+        /// <summary>A container for reusable, versioned configuration templates.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplate>? ConfigurationTemplates { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplate> ConfigurationTemplates { get; set; }
+#endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
@@ -75,6 +83,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "configurationMonitors", n => { ConfigurationMonitors = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationMonitor>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationMonitor.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "configurationSnapshotJobs", n => { ConfigurationSnapshotJobs = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationSnapshotJob>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationSnapshotJob.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "configurationSnapshots", n => { ConfigurationSnapshots = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationBaseline>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationBaseline.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "configurationTemplates", n => { ConfigurationTemplates = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplate>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplate.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -90,6 +99,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationMonitor>("configurationMonitors", ConfigurationMonitors);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationSnapshotJob>("configurationSnapshotJobs", ConfigurationSnapshotJobs);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationBaseline>("configurationSnapshots", ConfigurationSnapshots);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplate>("configurationTemplates", ConfigurationTemplates);
         }
     }
 }

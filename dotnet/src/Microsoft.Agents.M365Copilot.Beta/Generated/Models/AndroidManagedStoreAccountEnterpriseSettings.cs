@@ -29,6 +29,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         public bool? DeviceOwnerManagementEnabled { get; set; }
         /// <summary>Android for Work device management targeting type for the account</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.AndroidManagedStoreAccountEnrollmentTarget? EnrollmentTarget { get; set; }
+        /// <summary>The Google enterprise identifier associated with the tenant&apos;s Managed Google Play binding. Read-only.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? GoogleEnterpriseId { get; private set; }
+#nullable restore
+#else
+        public string GoogleEnterpriseId { get; private set; }
+#endif
         /// <summary>Last completion time for app sync</summary>
         public DateTimeOffset? LastAppSyncDateTime { get; set; }
         /// <summary>Sync status of the tenant with the Google EMM API</summary>
@@ -92,6 +100,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "companyCodes", n => { CompanyCodes = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.AndroidEnrollmentCompanyCode>(global::Microsoft.Agents.M365Copilot.Beta.Models.AndroidEnrollmentCompanyCode.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "deviceOwnerManagementEnabled", n => { DeviceOwnerManagementEnabled = n.GetBoolValue(); } },
                 { "enrollmentTarget", n => { EnrollmentTarget = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AndroidManagedStoreAccountEnrollmentTarget>(); } },
+                { "googleEnterpriseId", n => { GoogleEnterpriseId = n.GetStringValue(); } },
                 { "lastAppSyncDateTime", n => { LastAppSyncDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastAppSyncStatus", n => { LastAppSyncStatus = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AndroidManagedStoreAccountAppSyncStatus>(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },

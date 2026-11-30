@@ -14,6 +14,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     {
         /// <summary>Number of drifts observed during a monitor run. Supports $filter (eq, ne, ge, le) and $orderby.</summary>
         public int? DriftsCount { get; private set; }
+        /// <summary>The number of drifts fixed during a monitor run. Read-only.</summary>
+        public int? DriftsFixed { get; private set; }
         /// <summary>All the error details that prevent the monitor from running successfully. The error details are a contained entity. Requires $select to retrieve.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -63,6 +65,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "driftsCount", n => { DriftsCount = n.GetIntValue(); } },
+                { "driftsFixed", n => { DriftsFixed = n.GetIntValue(); } },
                 { "errorDetails", n => { ErrorDetails = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ErrorDetail>(global::Microsoft.Agents.M365Copilot.Beta.Models.ErrorDetail.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "monitorId", n => { MonitorId = n.GetStringValue(); } },
                 { "runCompletionDateTime", n => { RunCompletionDateTime = n.GetDateTimeOffsetValue(); } },

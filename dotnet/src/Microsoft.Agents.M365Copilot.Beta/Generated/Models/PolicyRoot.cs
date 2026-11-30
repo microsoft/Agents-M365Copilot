@@ -44,6 +44,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.AppManagementPolicy> AppManagementPolicies { get; set; }
 #endif
+        /// <summary>The authenticationFeatureTogglePolicy property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationFeatureTogglePolicy? AuthenticationFeatureTogglePolicy { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationFeatureTogglePolicy AuthenticationFeatureTogglePolicy { get; set; }
+#endif
         /// <summary>The policy configuration of the self-service sign-up experience of guests.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -298,6 +306,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "activityBasedTimeoutPolicies", n => { ActivityBasedTimeoutPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ActivityBasedTimeoutPolicy>(global::Microsoft.Agents.M365Copilot.Beta.Models.ActivityBasedTimeoutPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "adminConsentRequestPolicy", n => { AdminConsentRequestPolicy = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AdminConsentRequestPolicy>(global::Microsoft.Agents.M365Copilot.Beta.Models.AdminConsentRequestPolicy.CreateFromDiscriminatorValue); } },
                 { "appManagementPolicies", n => { AppManagementPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.AppManagementPolicy>(global::Microsoft.Agents.M365Copilot.Beta.Models.AppManagementPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "authenticationFeatureTogglePolicy", n => { AuthenticationFeatureTogglePolicy = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationFeatureTogglePolicy>(global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationFeatureTogglePolicy.CreateFromDiscriminatorValue); } },
                 { "authenticationFlowsPolicy", n => { AuthenticationFlowsPolicy = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationFlowsPolicy>(global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationFlowsPolicy.CreateFromDiscriminatorValue); } },
                 { "authenticationMethodsPolicy", n => { AuthenticationMethodsPolicy = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationMethodsPolicy>(global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationMethodsPolicy.CreateFromDiscriminatorValue); } },
                 { "authenticationStrengthPolicies", n => { AuthenticationStrengthPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationStrengthPolicy>(global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationStrengthPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -341,6 +350,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ActivityBasedTimeoutPolicy>("activityBasedTimeoutPolicies", ActivityBasedTimeoutPolicies);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AdminConsentRequestPolicy>("adminConsentRequestPolicy", AdminConsentRequestPolicy);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.AppManagementPolicy>("appManagementPolicies", AppManagementPolicies);
+            writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationFeatureTogglePolicy>("authenticationFeatureTogglePolicy", AuthenticationFeatureTogglePolicy);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationFlowsPolicy>("authenticationFlowsPolicy", AuthenticationFlowsPolicy);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationMethodsPolicy>("authenticationMethodsPolicy", AuthenticationMethodsPolicy);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationStrengthPolicy>("authenticationStrengthPolicies", AuthenticationStrengthPolicies);

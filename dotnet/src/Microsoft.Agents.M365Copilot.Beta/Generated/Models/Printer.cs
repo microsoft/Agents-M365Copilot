@@ -28,6 +28,22 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         public bool? IsShared { get; set; }
         /// <summary>The most recent dateTimeOffset when a printer interacted with Universal Print. Read-only.</summary>
         public DateTimeOffset? LastSeenDateTime { get; set; }
+        /// <summary>The printerProvidedReleaseSupport property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterProvidedReleaseSupport? PrinterProvidedReleaseSupport { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterProvidedReleaseSupport PrinterProvidedReleaseSupport { get; set; }
+#endif
+        /// <summary>The pull print printers that this printer is a member of.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter>? PullPrintPrinters { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter> PullPrintPrinters { get; set; }
+#endif
         /// <summary>The DateTimeOffset when the printer was registered. Read-only.</summary>
         public DateTimeOffset? RegisteredDateTime { get; set; }
         /// <summary>The share property</summary>
@@ -84,6 +100,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "hasPhysicalDevice", n => { HasPhysicalDevice = n.GetBoolValue(); } },
                 { "isShared", n => { IsShared = n.GetBoolValue(); } },
                 { "lastSeenDateTime", n => { LastSeenDateTime = n.GetDateTimeOffsetValue(); } },
+                { "printerProvidedReleaseSupport", n => { PrinterProvidedReleaseSupport = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterProvidedReleaseSupport>(global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterProvidedReleaseSupport.CreateFromDiscriminatorValue); } },
+                { "pullPrintPrinters", n => { PullPrintPrinters = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter>(global::Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "registeredDateTime", n => { RegisteredDateTime = n.GetDateTimeOffsetValue(); } },
                 { "share", n => { Share = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterShare>(global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterShare.CreateFromDiscriminatorValue); } },
                 { "shares", n => { Shares = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterShare>(global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterShare.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -103,6 +121,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteBoolValue("hasPhysicalDevice", HasPhysicalDevice);
             writer.WriteBoolValue("isShared", IsShared);
             writer.WriteDateTimeOffsetValue("lastSeenDateTime", LastSeenDateTime);
+            writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterProvidedReleaseSupport>("printerProvidedReleaseSupport", PrinterProvidedReleaseSupport);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter>("pullPrintPrinters", PullPrintPrinters);
             writer.WriteDateTimeOffsetValue("registeredDateTime", RegisteredDateTime);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterShare>("share", Share);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterShare>("shares", Shares);

@@ -36,6 +36,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string AgentPlatform { get; set; }
 #endif
+        /// <summary>The agentTypeId property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AgentTypeId { get; set; }
+#nullable restore
+#else
+        public string AgentTypeId { get; set; }
+#endif
         /// <summary>The associatedUserId property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -145,6 +153,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "additionalInfo", n => { AdditionalInfo = n.GetStringValue(); } },
                 { "agentDisplayName", n => { AgentDisplayName = n.GetStringValue(); } },
                 { "agentPlatform", n => { AgentPlatform = n.GetStringValue(); } },
+                { "agentTypeId", n => { AgentTypeId = n.GetStringValue(); } },
                 { "associatedUserId", n => { AssociatedUserId = n.GetStringValue(); } },
                 { "blastRadiusRisk", n => { BlastRadiusRisk = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.BlastRadiusRisk>(global::Microsoft.Agents.M365Copilot.Beta.Models.BlastRadiusRisk.CreateFromDiscriminatorValue); } },
                 { "blueprintId", n => { BlueprintId = n.GetStringValue(); } },
@@ -174,6 +183,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteStringValue("additionalInfo", AdditionalInfo);
             writer.WriteStringValue("agentDisplayName", AgentDisplayName);
             writer.WriteStringValue("agentPlatform", AgentPlatform);
+            writer.WriteStringValue("agentTypeId", AgentTypeId);
             writer.WriteStringValue("associatedUserId", AssociatedUserId);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.BlastRadiusRisk>("blastRadiusRisk", BlastRadiusRisk);
             writer.WriteStringValue("blueprintId", BlueprintId);

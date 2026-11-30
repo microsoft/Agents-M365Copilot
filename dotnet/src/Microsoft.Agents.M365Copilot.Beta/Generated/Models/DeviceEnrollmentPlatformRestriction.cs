@@ -31,6 +31,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<string> BlockedSkus { get; set; }
 #endif
+        /// <summary>Block servers from enrolling</summary>
+        public bool? IsServerEnrollmentBlocked { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -86,6 +88,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             {
                 { "blockedManufacturers", n => { BlockedManufacturers = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "blockedSkus", n => { BlockedSkus = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "isServerEnrollmentBlocked", n => { IsServerEnrollmentBlocked = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "osMaximumVersion", n => { OsMaximumVersion = n.GetStringValue(); } },
                 { "osMinimumVersion", n => { OsMinimumVersion = n.GetStringValue(); } },
@@ -102,6 +105,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("blockedManufacturers", BlockedManufacturers);
             writer.WriteCollectionOfPrimitiveValues<string>("blockedSkus", BlockedSkus);
+            writer.WriteBoolValue("isServerEnrollmentBlocked", IsServerEnrollmentBlocked);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("osMaximumVersion", OsMaximumVersion);
             writer.WriteStringValue("osMinimumVersion", OsMinimumVersion);
