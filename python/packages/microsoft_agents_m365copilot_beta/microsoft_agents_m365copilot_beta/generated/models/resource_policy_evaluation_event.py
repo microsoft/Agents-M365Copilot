@@ -14,57 +14,57 @@ from .entity import Entity
 
 @dataclass
 class ResourcePolicyEvaluationEvent(Entity, Parsable):
-    # The apiVersion property
+    # The Microsoft Graph API version of the request: v1.0 or beta. Supports $filter (eq).
     api_version: Optional[str] = None
-    # The appDisplayName property
+    # The display name of the calling application, resolved when the event is read rather than stored in the raw event.
     app_display_name: Optional[str] = None
-    # The appId property
+    # The application (client) ID of the caller. Supports $filter (eq).
     app_id: Optional[str] = None
-    # The applicablePoliciesCount property
+    # The number of policies that applied to the request.
     applicable_policies_count: Optional[int] = None
-    # The auditPoliciesCount property
+    # The number of policies that triggered an audit.
     audit_policies_count: Optional[int] = None
-    # The clientRequestId property
+    # The optional client-provided correlation ID from the client-request-id header, expressed as a GUID. Supports $filter (eq).
     client_request_id: Optional[str] = None
-    # The denyPoliciesCount property
+    # The number of policies that triggered a deny decision.
     deny_policies_count: Optional[int] = None
-    # The durationMs property
+    # The total request duration, in milliseconds.
     duration_ms: Optional[int] = None
-    # The errorPoliciesCount property
+    # The number of policies with evaluation, applicability, or loading errors.
     error_policies_count: Optional[int] = None
-    # The evaluatedDateTime property
+    # The date and time of policy evaluation, in UTC. Supports $filter (eq, ge, le) and $orderby. The default sort order is descending.
     evaluated_date_time: Optional[datetime.datetime] = None
-    # The evaluatedPoliciesCount property
+    # The number of policies evaluated.
     evaluated_policies_count: Optional[int] = None
-    # The location property
+    # The Azure region or datacenter of the Microsoft Graph instance that served the request.
     location: Optional[str] = None
     # The OdataType property
     odata_type: Optional[str] = None
-    # The operationId property
+    # The parent operation ID for request correlation, expressed as a GUID. Shared across all child operations of a $batch request. Supports $filter (eq).
     operation_id: Optional[str] = None
     # The policyDecision property
     policy_decision: Optional[ResourcePolicyDecision] = None
-    # The policyDetails property
+    # The per-policy evaluation results. Not returned by default; request with $select=policyDetails or include policyDetails with other selected properties.
     policy_details: Optional[list[PolicyEvaluationDetail]] = None
-    # The requestId property
+    # The server-generated Microsoft Graph request ID, expressed as a GUID, for correlation with directory audit logs and support logs. Supports $filter (eq).
     request_id: Optional[str] = None
-    # The requestMethod property
+    # The HTTP method of the request, such as GET, POST, PATCH, or DELETE. Supports $filter (eq).
     request_method: Optional[str] = None
-    # The requestUri property
+    # The Microsoft Graph request URI with personal data redacted. User identifiers, email addresses, and query parameter values are replaced with {redacted}.
     request_uri: Optional[str] = None
-    # The servicePrincipalId property
+    # The service principal object ID for an app-only request. Supports $filter (eq).
     service_principal_id: Optional[str] = None
-    # The targetResourceId property
+    # The target resource identifier from the request URI key segment, expressed as a GUID or key=value for an alternate key. Not set when targetResourceName identifies an OData action. Supports $filter (eq).
     target_resource_id: Optional[str] = None
-    # The targetResourceName property
+    # The resource type short name for a CRUD operation, such as user or application, or the binding type and action name for a bound action, such as application/addKey. Supports $filter (eq).
     target_resource_name: Optional[str] = None
-    # The tenantId property
+    # The Microsoft Entra tenant ID of the organization that owns the resource, expressed as a GUID.
     tenant_id: Optional[str] = None
-    # The totalFetchDurationMs property
+    # The time spent on side-channel Microsoft Graph reads during evaluation, in milliseconds. This metric isn't currently populated.
     total_fetch_duration_ms: Optional[int] = None
-    # The totalPolicyEvaluationDurationMs property
+    # The end-to-end policy evaluation time, including side-channel reads, in milliseconds.
     total_policy_evaluation_duration_ms: Optional[int] = None
-    # The userId property
+    # The user object ID for a delegated request. Supports $filter (eq).
     user_id: Optional[str] = None
     
     @staticmethod

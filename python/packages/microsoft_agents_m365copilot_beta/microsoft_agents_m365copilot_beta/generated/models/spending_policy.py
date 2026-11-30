@@ -8,6 +8,7 @@ from typing import Any, Optional, TYPE_CHECKING, Union
 if TYPE_CHECKING:
     from .all_users_spending_policy import AllUsersSpendingPolicy
     from .cost_management_alert_setting import CostManagementAlertSetting
+    from .cost_management_billing_instrument import CostManagementBillingInstrument
     from .cost_management_billing_methods import CostManagementBillingMethods
     from .cost_management_quantity import CostManagementQuantity
     from .entity import Entity
@@ -23,6 +24,8 @@ class SpendingPolicy(Entity, Parsable):
     """
     A policy that governs Copilot Credits consumption for an audience. Every policy is one ofits derived types, identified by @odata.type on create.
     """
+    # The complete provisioning target for pay-as-you-go billing. Optional at creation; omissionpreserves the existing billing behavior. A supplied object must contain all three billingcoordinates. Null, empty, and partial objects do not select defaults or clear the instrument.Applies only when the resulting billingMethods includes payAsYouGo; otherwise the coordinatesare ignored after schema validation. Required when PATCH changes stored funding fromnon-pay-as-you-go to pay-as-you-go, including combined prepaid and pay-as-you-go funding.Supplying this object does not define a partial-update or already-pay-as-you-go replacement API.
+    billing_instrument: Optional[CostManagementBillingInstrument] = None
     # How Copilot consumption is billed when more than one method may apply. This is a flags enum,so combined values such as prepaidCredits,payAsYouGo are valid.
     billing_methods: Optional[CostManagementBillingMethods] = None
     # The createdBy property
@@ -81,6 +84,7 @@ class SpendingPolicy(Entity, Parsable):
         """
         from .all_users_spending_policy import AllUsersSpendingPolicy
         from .cost_management_alert_setting import CostManagementAlertSetting
+        from .cost_management_billing_instrument import CostManagementBillingInstrument
         from .cost_management_billing_methods import CostManagementBillingMethods
         from .cost_management_quantity import CostManagementQuantity
         from .entity import Entity
@@ -91,6 +95,7 @@ class SpendingPolicy(Entity, Parsable):
 
         from .all_users_spending_policy import AllUsersSpendingPolicy
         from .cost_management_alert_setting import CostManagementAlertSetting
+        from .cost_management_billing_instrument import CostManagementBillingInstrument
         from .cost_management_billing_methods import CostManagementBillingMethods
         from .cost_management_quantity import CostManagementQuantity
         from .entity import Entity
@@ -100,6 +105,7 @@ class SpendingPolicy(Entity, Parsable):
         from .spending_policy_status import SpendingPolicyStatus
 
         fields: dict[str, Callable[[Any], None]] = {
+            "billingInstrument": lambda n : setattr(self, 'billing_instrument', n.get_object_value(CostManagementBillingInstrument)),
             "billingMethods": lambda n : setattr(self, 'billing_methods', n.get_collection_of_enum_values(CostManagementBillingMethods)),
             "createdBy": lambda n : setattr(self, 'created_by', n.get_object_value(IdentitySet)),
             "createdDateTime": lambda n : setattr(self, 'created_date_time', n.get_datetime_value()),
@@ -125,6 +131,7 @@ class SpendingPolicy(Entity, Parsable):
         if writer is None:
             raise TypeError("writer cannot be null.")
         super().serialize(writer)
+        writer.write_object_value("billingInstrument", self.billing_instrument)
         writer.write_enum_value("billingMethods", self.billing_methods)
         writer.write_object_value("createdBy", self.created_by)
         writer.write_str_value("displayName", self.display_name)

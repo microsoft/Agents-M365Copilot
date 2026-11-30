@@ -17,6 +17,7 @@ if TYPE_CHECKING:
     from .tls_inspection_rule import TlsInspectionRule
     from .url_destination_filtering_rule import UrlDestinationFilteringRule
     from .web_category_filtering_rule import WebCategoryFilteringRule
+    from .web_filtering_rule import WebFilteringRule
 
 from ..entity import Entity
 
@@ -87,6 +88,10 @@ class PolicyRule(Entity, Parsable):
             from .web_category_filtering_rule import WebCategoryFilteringRule
 
             return WebCategoryFilteringRule()
+        if mapping_value.casefold() == "#microsoft.graph.networkaccess.webFilteringRule".casefold():
+            from .web_filtering_rule import WebFilteringRule
+
+            return WebFilteringRule()
         return PolicyRule()
     
     def get_field_deserializers(self,) -> dict[str, Callable[[ParseNode], None]]:
@@ -106,6 +111,7 @@ class PolicyRule(Entity, Parsable):
         from .tls_inspection_rule import TlsInspectionRule
         from .url_destination_filtering_rule import UrlDestinationFilteringRule
         from .web_category_filtering_rule import WebCategoryFilteringRule
+        from .web_filtering_rule import WebFilteringRule
 
         from ..entity import Entity
         from .cloud_firewall_rule import CloudFirewallRule
@@ -119,6 +125,7 @@ class PolicyRule(Entity, Parsable):
         from .tls_inspection_rule import TlsInspectionRule
         from .url_destination_filtering_rule import UrlDestinationFilteringRule
         from .web_category_filtering_rule import WebCategoryFilteringRule
+        from .web_filtering_rule import WebFilteringRule
 
         fields: dict[str, Callable[[Any], None]] = {
             "name": lambda n : setattr(self, 'name', n.get_str_value()),

@@ -9,6 +9,7 @@ if TYPE_CHECKING:
     from ..entity import Entity
     from .recovery_job import RecoveryJob
     from .recovery_preview_job import RecoveryPreviewJob
+    from .snapshot_tier import SnapshotTier
 
 from ..entity import Entity
 
@@ -22,6 +23,8 @@ class Snapshot(Entity, Parsable):
     recovery_jobs: Optional[list[RecoveryJob]] = None
     # Collection of preview jobs created for this snapshot.
     recovery_preview_jobs: Optional[list[RecoveryPreviewJob]] = None
+    # The servicePlan property
+    service_plan: Optional[SnapshotTier] = None
     # The total number of changed objects identified in this snapshot.
     total_changed_objects: Optional[int] = None
     
@@ -44,15 +47,18 @@ class Snapshot(Entity, Parsable):
         from ..entity import Entity
         from .recovery_job import RecoveryJob
         from .recovery_preview_job import RecoveryPreviewJob
+        from .snapshot_tier import SnapshotTier
 
         from ..entity import Entity
         from .recovery_job import RecoveryJob
         from .recovery_preview_job import RecoveryPreviewJob
+        from .snapshot_tier import SnapshotTier
 
         fields: dict[str, Callable[[Any], None]] = {
             "createdDateTime": lambda n : setattr(self, 'created_date_time', n.get_datetime_value()),
             "recoveryJobs": lambda n : setattr(self, 'recovery_jobs', n.get_collection_of_object_values(RecoveryJob)),
             "recoveryPreviewJobs": lambda n : setattr(self, 'recovery_preview_jobs', n.get_collection_of_object_values(RecoveryPreviewJob)),
+            "servicePlan": lambda n : setattr(self, 'service_plan', n.get_enum_value(SnapshotTier)),
             "totalChangedObjects": lambda n : setattr(self, 'total_changed_objects', n.get_int_value()),
         }
         super_fields = super().get_field_deserializers()
@@ -71,6 +77,7 @@ class Snapshot(Entity, Parsable):
         writer.write_datetime_value("createdDateTime", self.created_date_time)
         writer.write_collection_of_object_values("recoveryJobs", self.recovery_jobs)
         writer.write_collection_of_object_values("recoveryPreviewJobs", self.recovery_preview_jobs)
+        writer.write_enum_value("servicePlan", self.service_plan)
         writer.write_int_value("totalChangedObjects", self.total_changed_objects)
     
 

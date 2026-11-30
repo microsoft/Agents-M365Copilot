@@ -16,9 +16,9 @@ class PolicyDefinitionReference(AssignedPolicyReference, Parsable):
     odata_type: Optional[str] = "#microsoft.graph.policyDefinitionReference"
     # The policyDefinition property
     policy_definition: Optional[ResourcePolicyDefinition] = None
-    # The policyUniqueName property
+    # The unique name of the referenced policy definition.
     policy_unique_name: Optional[str] = None
-    # The version property
+    # The semantic version of the policy definition to assign.
     version: Optional[str] = None
     
     @staticmethod

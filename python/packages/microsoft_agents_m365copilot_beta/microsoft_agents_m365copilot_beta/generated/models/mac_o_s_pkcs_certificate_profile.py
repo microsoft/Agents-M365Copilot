@@ -6,6 +6,7 @@ from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
     from .apple_deployment_channel import AppleDeploymentChannel
+    from .certificate_profile_key_algorithm import CertificateProfileKeyAlgorithm
     from .certificate_store import CertificateStore
     from .custom_subject_alternative_name import CustomSubjectAlternativeName
     from .mac_o_s_certificate_profile_base import MacOSCertificateProfileBase
@@ -34,6 +35,8 @@ class MacOSPkcsCertificateProfile(MacOSCertificateProfileBase, Parsable):
     custom_subject_alternative_names: Optional[list[CustomSubjectAlternativeName]] = None
     # Indicates the deployment channel type used to deploy the configuration profile. Possible values are deviceChannel, userChannel. Possible values are: deviceChannel, userChannel, unknownFutureValue.
     deployment_channel: Optional[AppleDeploymentChannel] = None
+    # Key algorithm requested for the certificate. If omitted, the service uses RSA for backward compatibility. The value cannot be changed after creation.
+    key_algorithm: Optional[CertificateProfileKeyAlgorithm] = None
     # Certificate state for devices. This collection can contain a maximum of 2147483647 elements.
     managed_device_certificate_states: Optional[list[ManagedDeviceCertificateState]] = None
     # Format string that defines the subject alternative name.
@@ -58,12 +61,14 @@ class MacOSPkcsCertificateProfile(MacOSCertificateProfileBase, Parsable):
         Returns: dict[str, Callable[[ParseNode], None]]
         """
         from .apple_deployment_channel import AppleDeploymentChannel
+        from .certificate_profile_key_algorithm import CertificateProfileKeyAlgorithm
         from .certificate_store import CertificateStore
         from .custom_subject_alternative_name import CustomSubjectAlternativeName
         from .mac_o_s_certificate_profile_base import MacOSCertificateProfileBase
         from .managed_device_certificate_state import ManagedDeviceCertificateState
 
         from .apple_deployment_channel import AppleDeploymentChannel
+        from .certificate_profile_key_algorithm import CertificateProfileKeyAlgorithm
         from .certificate_store import CertificateStore
         from .custom_subject_alternative_name import CustomSubjectAlternativeName
         from .mac_o_s_certificate_profile_base import MacOSCertificateProfileBase
@@ -77,6 +82,7 @@ class MacOSPkcsCertificateProfile(MacOSCertificateProfileBase, Parsable):
             "certificationAuthorityName": lambda n : setattr(self, 'certification_authority_name', n.get_str_value()),
             "customSubjectAlternativeNames": lambda n : setattr(self, 'custom_subject_alternative_names', n.get_collection_of_object_values(CustomSubjectAlternativeName)),
             "deploymentChannel": lambda n : setattr(self, 'deployment_channel', n.get_enum_value(AppleDeploymentChannel)),
+            "keyAlgorithm": lambda n : setattr(self, 'key_algorithm', n.get_enum_value(CertificateProfileKeyAlgorithm)),
             "managedDeviceCertificateStates": lambda n : setattr(self, 'managed_device_certificate_states', n.get_collection_of_object_values(ManagedDeviceCertificateState)),
             "subjectAlternativeNameFormatString": lambda n : setattr(self, 'subject_alternative_name_format_string', n.get_str_value()),
             "subjectNameFormatString": lambda n : setattr(self, 'subject_name_format_string', n.get_str_value()),
@@ -101,6 +107,7 @@ class MacOSPkcsCertificateProfile(MacOSCertificateProfileBase, Parsable):
         writer.write_str_value("certificationAuthorityName", self.certification_authority_name)
         writer.write_collection_of_object_values("customSubjectAlternativeNames", self.custom_subject_alternative_names)
         writer.write_enum_value("deploymentChannel", self.deployment_channel)
+        writer.write_enum_value("keyAlgorithm", self.key_algorithm)
         writer.write_collection_of_object_values("managedDeviceCertificateStates", self.managed_device_certificate_states)
         writer.write_str_value("subjectAlternativeNameFormatString", self.subject_alternative_name_format_string)
         writer.write_str_value("subjectNameFormatString", self.subject_name_format_string)

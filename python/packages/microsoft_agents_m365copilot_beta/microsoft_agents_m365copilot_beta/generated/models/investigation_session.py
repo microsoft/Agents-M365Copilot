@@ -10,7 +10,6 @@ if TYPE_CHECKING:
     from .entity import Entity
     from .investigation_identity_set import InvestigationIdentitySet
     from .investigation_input import InvestigationInput
-    from .investigation_message import InvestigationMessage
     from .investigation_output import InvestigationOutput
     from .long_running_operation_status import LongRunningOperationStatus
     from .playbook_definition import PlaybookDefinition
@@ -34,8 +33,6 @@ class InvestigationSession(Entity, Parsable):
     inputs: Optional[list[InvestigationInput]] = None
     # The UTC date and time when the resource was last updated, in ISO 8601 format. Read-only.
     last_modified_date_time: Optional[datetime.datetime] = None
-    # Read-only aggregate references to the same investigation messages contained by this session's agent runs. id maps backend messageId and is unique across the session; the canonical identity belongs to the owning run. The provider preserves owning-run authorization, list/keyed GET with $select and server-driven paging. No direct or deep insert; this schema requirement does not attest runtime implementation.
-    messages: Optional[list[InvestigationMessage]] = None
     # The OdataType property
     odata_type: Optional[str] = None
     # The read-only stored-file outputs owned by this session. Supports list and keyed GET with $select, server-driven paging, and authenticated content downloads.
@@ -69,7 +66,6 @@ class InvestigationSession(Entity, Parsable):
         from .entity import Entity
         from .investigation_identity_set import InvestigationIdentitySet
         from .investigation_input import InvestigationInput
-        from .investigation_message import InvestigationMessage
         from .investigation_output import InvestigationOutput
         from .long_running_operation_status import LongRunningOperationStatus
         from .playbook_definition import PlaybookDefinition
@@ -78,7 +74,6 @@ class InvestigationSession(Entity, Parsable):
         from .entity import Entity
         from .investigation_identity_set import InvestigationIdentitySet
         from .investigation_input import InvestigationInput
-        from .investigation_message import InvestigationMessage
         from .investigation_output import InvestigationOutput
         from .long_running_operation_status import LongRunningOperationStatus
         from .playbook_definition import PlaybookDefinition
@@ -90,7 +85,6 @@ class InvestigationSession(Entity, Parsable):
             "initiatedBy": lambda n : setattr(self, 'initiated_by', n.get_object_value(InvestigationIdentitySet)),
             "inputs": lambda n : setattr(self, 'inputs', n.get_collection_of_object_values(InvestigationInput)),
             "lastModifiedDateTime": lambda n : setattr(self, 'last_modified_date_time', n.get_datetime_value()),
-            "messages": lambda n : setattr(self, 'messages', n.get_collection_of_object_values(InvestigationMessage)),
             "outputs": lambda n : setattr(self, 'outputs', n.get_collection_of_object_values(InvestigationOutput)),
             "playbookDefinition": lambda n : setattr(self, 'playbook_definition', n.get_object_value(PlaybookDefinition)),
             "status": lambda n : setattr(self, 'status', n.get_enum_value(LongRunningOperationStatus)),
@@ -112,7 +106,6 @@ class InvestigationSession(Entity, Parsable):
         super().serialize(writer)
         writer.write_collection_of_object_values("agentRuns", self.agent_runs)
         writer.write_collection_of_object_values("inputs", self.inputs)
-        writer.write_collection_of_object_values("messages", self.messages)
         writer.write_collection_of_object_values("outputs", self.outputs)
         writer.write_object_value("playbookDefinition", self.playbook_definition)
         writer.write_enum_value("status", self.status)
