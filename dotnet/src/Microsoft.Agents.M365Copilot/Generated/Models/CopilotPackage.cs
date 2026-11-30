@@ -94,6 +94,14 @@ namespace Microsoft.Agents.M365Copilot.Models
 #else
         public string OwnerId { get; set; }
 #endif
+        /// <summary>The owners property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Agents.M365Copilot.Models.PackageAccessEntity>? Owners { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Agents.M365Copilot.Models.PackageAccessEntity> Owners { get; set; }
+#endif
         /// <summary>The platform property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -185,6 +193,7 @@ namespace Microsoft.Agents.M365Copilot.Models
                 { "manifestId", n => { ManifestId = n.GetStringValue(); } },
                 { "manifestVersion", n => { ManifestVersion = n.GetStringValue(); } },
                 { "ownerId", n => { OwnerId = n.GetStringValue(); } },
+                { "owners", n => { Owners = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Models.PackageAccessEntity>(global::Microsoft.Agents.M365Copilot.Models.PackageAccessEntity.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "platform", n => { Platform = n.GetStringValue(); } },
                 { "publisher", n => { Publisher = n.GetStringValue(); } },
                 { "requestStatus", n => { RequestStatus = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Models.CopilotPackageRequestStatus>(); } },
@@ -218,6 +227,7 @@ namespace Microsoft.Agents.M365Copilot.Models
             writer.WriteStringValue("manifestId", ManifestId);
             writer.WriteStringValue("manifestVersion", ManifestVersion);
             writer.WriteStringValue("ownerId", OwnerId);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Models.PackageAccessEntity>("owners", Owners);
             writer.WriteStringValue("platform", Platform);
             writer.WriteStringValue("publisher", Publisher);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Models.CopilotPackageRequestStatus>("requestStatus", RequestStatus);
