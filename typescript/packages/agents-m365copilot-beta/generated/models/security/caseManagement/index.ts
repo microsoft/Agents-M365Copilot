@@ -1190,6 +1190,7 @@ export function deserializeIntoIncidentCase(incidentCase: Partial<IncidentCase> 
         "cloudScopes": n => { incidentCase.cloudScopes = n.getCollectionOfPrimitiveValues<string>("string"); },
         "dataSensitivityLabels": n => { incidentCase.dataSensitivityLabels = n.getCollectionOfPrimitiveValues<string>("string"); },
         "dataStreams": n => { incidentCase.dataStreams = n.getCollectionOfPrimitiveValues<string>("string"); },
+        "description": n => { incidentCase.description = n.getStringValue(); },
         "detectionSources": n => { incidentCase.detectionSources = n.getCollectionOfPrimitiveValues<string>("string"); },
         "determination": n => { incidentCase.determination = n.getEnumValue<IncidentDetermination>(IncidentDeterminationObject); },
         "dueDateTime": n => { incidentCase.dueDateTime = n.getDateValue(); },
@@ -1757,6 +1758,10 @@ export interface IncidentCase extends CaseEscaped, Parsable {
      * The data streams associated with the incident. Supports $filter.
      */
     dataStreams?: string[] | null;
+    /**
+     * The description of the incident case. Nullable. Separate from summary.
+     */
+    description?: string | null;
     /**
      * The detection sources that identified the incident. Supports $filter.
      */
@@ -2413,6 +2418,7 @@ export function serializeIncidentCase(writer: SerializationWriter, incidentCase:
     writer.writeCollectionOfPrimitiveValues<string>("cloudScopes", incidentCase.cloudScopes);
     writer.writeCollectionOfPrimitiveValues<string>("dataSensitivityLabels", incidentCase.dataSensitivityLabels);
     writer.writeCollectionOfPrimitiveValues<string>("dataStreams", incidentCase.dataStreams);
+    writer.writeStringValue("description", incidentCase.description);
     writer.writeCollectionOfPrimitiveValues<string>("detectionSources", incidentCase.detectionSources);
     writer.writeEnumValue<IncidentDetermination>("determination", incidentCase.determination);
     writer.writeDateValue("dueDateTime", incidentCase.dueDateTime);
