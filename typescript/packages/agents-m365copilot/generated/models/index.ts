@@ -445,6 +445,10 @@ export interface CopilotPackage extends Entity, Parsable {
      */
     ownerId?: string | null;
     /**
+     * The owners property
+     */
+    owners?: PackageAccessEntity[] | null;
+    /**
      * The platform property
      */
     platform?: string | null;
@@ -1867,6 +1871,7 @@ export function deserializeIntoCopilotPackage(copilotPackage: Partial<CopilotPac
         "manifestId": n => { copilotPackage.manifestId = n.getStringValue(); },
         "manifestVersion": n => { copilotPackage.manifestVersion = n.getStringValue(); },
         "ownerId": n => { copilotPackage.ownerId = n.getStringValue(); },
+        "owners": n => { copilotPackage.owners = n.getCollectionOfObjectValues<PackageAccessEntity>(createPackageAccessEntityFromDiscriminatorValue); },
         "platform": n => { copilotPackage.platform = n.getStringValue(); },
         "publisher": n => { copilotPackage.publisher = n.getStringValue(); },
         "requestStatus": n => { copilotPackage.requestStatus = n.getEnumValue<CopilotPackageRequestStatus>(CopilotPackageRequestStatusObject); },
@@ -3189,6 +3194,7 @@ export function serializeCopilotPackage(writer: SerializationWriter, copilotPack
     writer.writeStringValue("manifestId", copilotPackage.manifestId);
     writer.writeStringValue("manifestVersion", copilotPackage.manifestVersion);
     writer.writeStringValue("ownerId", copilotPackage.ownerId);
+    writer.writeCollectionOfObjectValues<PackageAccessEntity>("owners", copilotPackage.owners, serializePackageAccessEntity);
     writer.writeStringValue("platform", copilotPackage.platform);
     writer.writeStringValue("publisher", copilotPackage.publisher);
     writer.writeEnumValue<CopilotPackageRequestStatus>("requestStatus", copilotPackage.requestStatus);
