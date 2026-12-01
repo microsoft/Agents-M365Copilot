@@ -13,31 +13,31 @@ class PolicyEvaluationDetail(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # The applicabilityEvaluationError property
+    # The applicability check error, if any, truncated to 256 characters.
     applicability_evaluation_error: Optional[str] = None
     # The appliedPolicyEffects property
     applied_policy_effects: Optional[PolicyEffect] = None
-    # The assignedPolicyDisplayName property
+    # The display name of the assigned policy.
     assigned_policy_display_name: Optional[str] = None
-    # The assignmentUniqueName property
+    # The unique name of the policy assignment.
     assignment_unique_name: Optional[str] = None
-    # The evaluationError property
+    # The effect evaluation error, if any, truncated to 256 characters.
     evaluation_error: Optional[str] = None
-    # The fetchDetails property
+    # The details of side-channel Microsoft Graph reads performed during evaluation. Currently emitted as an empty collection.
     fetch_details: Optional[list[FetchDetail]] = None
-    # The isApplicable property
+    # When true, the policy applies to the request. Not nullable.
     is_applicable: Optional[bool] = None
-    # The isCompliant property
+    # When true, the request complies with the policy. Not nullable.
     is_compliant: Optional[bool] = None
-    # The isEnforced property
+    # When true, the policy assignment uses the Enforce enforcement mode. This value doesn't indicate whether the request was denied. Not nullable.
     is_enforced: Optional[bool] = None
     # The OdataType property
     odata_type: Optional[str] = None
-    # The policyLoadingError property
+    # The policy loading error, if any, truncated to 256 characters.
     policy_loading_error: Optional[str] = None
-    # The policyMessage property
+    # The policy message, such as a deny reason, truncated to 256 characters.
     policy_message: Optional[str] = None
-    # The policyVersion property
+    # The version of the policy, in major.minor.patch format.
     policy_version: Optional[str] = None
     
     @staticmethod

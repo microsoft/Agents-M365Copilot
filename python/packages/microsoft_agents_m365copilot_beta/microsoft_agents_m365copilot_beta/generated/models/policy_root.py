@@ -9,6 +9,7 @@ if TYPE_CHECKING:
     from .activity_based_timeout_policy import ActivityBasedTimeoutPolicy
     from .admin_consent_request_policy import AdminConsentRequestPolicy
     from .app_management_policy import AppManagementPolicy
+    from .authentication_feature_toggle_policy import AuthenticationFeatureTogglePolicy
     from .authentication_flows_policy import AuthenticationFlowsPolicy
     from .authentication_methods_policy import AuthenticationMethodsPolicy
     from .authentication_strength_policy import AuthenticationStrengthPolicy
@@ -52,6 +53,8 @@ class PolicyRoot(Entity, Parsable):
     admin_consent_request_policy: Optional[AdminConsentRequestPolicy] = None
     # The policies that enforce app management restrictions for specific applications and service principals, overriding the defaultAppManagementPolicy.
     app_management_policies: Optional[list[AppManagementPolicy]] = None
+    # The singleton policy for tenant-wide authentication feature settings, including Kerberos channel-binding enforcement.
+    authentication_feature_toggle_policy: Optional[AuthenticationFeatureTogglePolicy] = None
     # The policy configuration of the self-service sign-up experience of guests.
     authentication_flows_policy: Optional[AuthenticationFlowsPolicy] = None
     # The authentication methods and the users that are allowed to use them to sign in and perform multifactor authentication (MFA) in Microsoft Entra ID.
@@ -133,6 +136,7 @@ class PolicyRoot(Entity, Parsable):
         from .activity_based_timeout_policy import ActivityBasedTimeoutPolicy
         from .admin_consent_request_policy import AdminConsentRequestPolicy
         from .app_management_policy import AppManagementPolicy
+        from .authentication_feature_toggle_policy import AuthenticationFeatureTogglePolicy
         from .authentication_flows_policy import AuthenticationFlowsPolicy
         from .authentication_methods_policy import AuthenticationMethodsPolicy
         from .authentication_strength_policy import AuthenticationStrengthPolicy
@@ -168,6 +172,7 @@ class PolicyRoot(Entity, Parsable):
         from .activity_based_timeout_policy import ActivityBasedTimeoutPolicy
         from .admin_consent_request_policy import AdminConsentRequestPolicy
         from .app_management_policy import AppManagementPolicy
+        from .authentication_feature_toggle_policy import AuthenticationFeatureTogglePolicy
         from .authentication_flows_policy import AuthenticationFlowsPolicy
         from .authentication_methods_policy import AuthenticationMethodsPolicy
         from .authentication_strength_policy import AuthenticationStrengthPolicy
@@ -204,6 +209,7 @@ class PolicyRoot(Entity, Parsable):
             "activityBasedTimeoutPolicies": lambda n : setattr(self, 'activity_based_timeout_policies', n.get_collection_of_object_values(ActivityBasedTimeoutPolicy)),
             "adminConsentRequestPolicy": lambda n : setattr(self, 'admin_consent_request_policy', n.get_object_value(AdminConsentRequestPolicy)),
             "appManagementPolicies": lambda n : setattr(self, 'app_management_policies', n.get_collection_of_object_values(AppManagementPolicy)),
+            "authenticationFeatureTogglePolicy": lambda n : setattr(self, 'authentication_feature_toggle_policy', n.get_object_value(AuthenticationFeatureTogglePolicy)),
             "authenticationFlowsPolicy": lambda n : setattr(self, 'authentication_flows_policy', n.get_object_value(AuthenticationFlowsPolicy)),
             "authenticationMethodsPolicy": lambda n : setattr(self, 'authentication_methods_policy', n.get_object_value(AuthenticationMethodsPolicy)),
             "authenticationStrengthPolicies": lambda n : setattr(self, 'authentication_strength_policies', n.get_collection_of_object_values(AuthenticationStrengthPolicy)),
@@ -251,6 +257,7 @@ class PolicyRoot(Entity, Parsable):
         writer.write_collection_of_object_values("activityBasedTimeoutPolicies", self.activity_based_timeout_policies)
         writer.write_object_value("adminConsentRequestPolicy", self.admin_consent_request_policy)
         writer.write_collection_of_object_values("appManagementPolicies", self.app_management_policies)
+        writer.write_object_value("authenticationFeatureTogglePolicy", self.authentication_feature_toggle_policy)
         writer.write_object_value("authenticationFlowsPolicy", self.authentication_flows_policy)
         writer.write_object_value("authenticationMethodsPolicy", self.authentication_methods_policy)
         writer.write_collection_of_object_values("authenticationStrengthPolicies", self.authentication_strength_policies)

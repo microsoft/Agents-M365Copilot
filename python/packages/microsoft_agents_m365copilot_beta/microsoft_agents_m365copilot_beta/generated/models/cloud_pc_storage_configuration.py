@@ -13,11 +13,11 @@ class CloudPcStorageConfiguration(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # The allocatedStorageSizeCategory property
+    # Specifies the allocated storage size category for user settings persistence. The possible values are: fourGB, eightGB, sixteenGB, thirtyTwoGB, sixtyFourGB, unknownFutureValue. The default value is fourGB.
     allocated_storage_size_category: Optional[CloudPcUserSettingsPersistenceStorageSizeCategory] = None
     # The OdataType property
     odata_type: Optional[str] = None
-    # The storageSizingType property
+    # Indicates the storage sizing type for user settings persistence. Specifies how per-profile storage is assigned. The possible values are: dynamic, fixed, unknownFutureValue. The default value is fixed.
     storage_sizing_type: Optional[CloudPcStorageSizingType] = None
     
     @staticmethod

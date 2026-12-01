@@ -17,13 +17,13 @@ from .service_principal import ServicePrincipal
 class AgentIdentityBlueprintPrincipal(ServicePrincipal, Parsable):
     # The OdataType property
     odata_type: Optional[str] = "#microsoft.graph.agentIdentityBlueprintPrincipal"
-    # The lifecyclePolicyComplianceState property
+    # The current lifecycle policy compliance state of the agent identity blueprint principal. Read-only. Returned only on $select.
     lifecycle_policy_compliance_state: Optional[LifecyclePolicyComplianceState] = None
-    # The lifecyclePolicyComplianceStateLastModifiedDateTime property
+    # The date and time when the lifecycle policy compliance state was last updated. Read-only. Returned only on $select.
     lifecycle_policy_compliance_state_last_modified_date_time: Optional[datetime.datetime] = None
-    # The lifecyclePolicyComplianceStateReason property
+    # The reason for the current lifecycle policy compliance state. Read-only. Returned only on $select.
     lifecycle_policy_compliance_state_reason: Optional[str] = None
-    # The lifecyclePolicyNonComplianceDisablementDateTime property
+    # The date and time when the agent identity blueprint principal was disabled because it was noncompliant with a lifecycle policy. Nullable. Read-only. Returned only on $select.
     lifecycle_policy_non_compliance_disablement_date_time: Optional[datetime.datetime] = None
     # The collection of application IDs designated as managers of this agent identity blueprint principal's backing agentIdentityBlueprint. Read-only; the value is server-managed and reflects the managerApplications of the backing agentIdentityBlueprint. To change the managers, an owner or administrator must update the managerApplications property on the backing agentIdentityBlueprint in the tenant where it's registered. For multitenant agent identity blueprints, admins in a tenant where the blueprint is only consumed can't make this change — they must ask an owner or administrator in the blueprint's home tenant. Not nullable. Returned only on $select.
     manager_applications: Optional[list[UUID]] = None
