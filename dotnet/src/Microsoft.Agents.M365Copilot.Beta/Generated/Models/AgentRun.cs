@@ -45,14 +45,6 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>The UTC date and time when the resource was last updated, in ISO 8601 format. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
-        /// <summary>Read-only investigation messages contained by this run; id maps backend messageId. Supports collection and keyed reads. Message creation is not supported. Collection overflow requires an @odata.nextLink preserving tenant, caller, parent and query context; this schema requirement does not attest runtime implementation.</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessage>? Messages { get; set; }
-#nullable restore
-#else
-        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessage> Messages { get; set; }
-#endif
         /// <summary>The UTC start timestamp, in ISO 8601 format. Currently reflects creation time, not a distinct execution-start measurement. Read-only.</summary>
         public DateTimeOffset? StartedDateTime { get; private set; }
         /// <summary>The status property</summary>
@@ -90,7 +82,6 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "failureInfo", n => { FailureInfo = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AgentRunFailureInfo>(global::Microsoft.Agents.M365Copilot.Beta.Models.AgentRunFailureInfo.CreateFromDiscriminatorValue); } },
                 { "initiatedBy", n => { InitiatedBy = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationIdentitySet>(global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationIdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "messages", n => { Messages = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessage>(global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessage.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "startedDateTime", n => { StartedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "status", n => { Status = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.LongRunningOperationStatus>(); } },
                 { "statusDetail", n => { StatusDetail = n.GetStringValue(); } },
@@ -105,7 +96,6 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AgentInfo>("agent", Agent);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessage>("messages", Messages);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.LongRunningOperationStatus>("status", Status);
         }
     }

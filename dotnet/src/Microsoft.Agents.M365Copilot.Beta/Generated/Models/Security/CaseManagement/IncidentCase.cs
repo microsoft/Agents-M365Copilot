@@ -86,6 +86,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement
 #else
         public List<string> DataStreams { get; set; }
 #endif
+        /// <summary>The description of the incident case. Nullable. Separate from summary.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Description { get; set; }
+#nullable restore
+#else
+        public string Description { get; set; }
+#endif
         /// <summary>The detection sources that identified the incident. Supports $filter.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -261,6 +269,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement
                 { "cloudScopes", n => { CloudScopes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "dataSensitivityLabels", n => { DataSensitivityLabels = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "dataStreams", n => { DataStreams = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "description", n => { Description = n.GetStringValue(); } },
                 { "detectionSources", n => { DetectionSources = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "determination", n => { Determination = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement.IncidentDetermination>(); } },
                 { "dueDateTime", n => { DueDateTime = n.GetDateTimeOffsetValue(); } },
@@ -306,6 +315,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement
             writer.WriteCollectionOfPrimitiveValues<string>("cloudScopes", CloudScopes);
             writer.WriteCollectionOfPrimitiveValues<string>("dataSensitivityLabels", DataSensitivityLabels);
             writer.WriteCollectionOfPrimitiveValues<string>("dataStreams", DataStreams);
+            writer.WriteStringValue("description", Description);
             writer.WriteCollectionOfPrimitiveValues<string>("detectionSources", DetectionSources);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement.IncidentDetermination>("determination", Determination);
             writer.WriteDateTimeOffsetValue("dueDateTime", DueDateTime);

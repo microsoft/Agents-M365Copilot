@@ -14,7 +14,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The includeDerivedTypes property</summary>
+        /// <summary>Indicates whether applicability includes derived resource types. The default is true for resource targets. Action targets use exact matching; omit includeDerivedTypes from the metadata selector for action targets. Read-only.</summary>
         public bool? IncludeDerivedTypes { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -26,7 +26,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>The operations property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.PolicyApplicableOperations? Operations { get; set; }
-        /// <summary>The resourceName property</summary>
+        /// <summary>The entity type name or fully qualified action name extracted from metadata.selector.resourceName, such as microsoft.graph.application or microsoft.graph.application/microsoft.graph.addPassword. Supports $filter (eq) through rule/appliesTo/resourceName on policy definitions. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ResourceName { get; set; }

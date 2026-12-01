@@ -122,6 +122,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 "#microsoft.graph.windows10MobileCompliancePolicy" => new global::Microsoft.Agents.M365Copilot.Beta.Models.Windows10MobileCompliancePolicy(),
                 "#microsoft.graph.windows81CompliancePolicy" => new global::Microsoft.Agents.M365Copilot.Beta.Models.Windows81CompliancePolicy(),
                 "#microsoft.graph.windowsPhone81CompliancePolicy" => new global::Microsoft.Agents.M365Copilot.Beta.Models.WindowsPhone81CompliancePolicy(),
+                "#microsoft.graph.windowsSoftwareCompliancePolicy" => new global::Microsoft.Agents.M365Copilot.Beta.Models.WindowsSoftwareCompliancePolicy(),
                 _ => new global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceCompliancePolicy(),
             };
         }

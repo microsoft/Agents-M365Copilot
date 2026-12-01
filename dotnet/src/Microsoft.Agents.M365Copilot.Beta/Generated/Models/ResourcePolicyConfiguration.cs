@@ -12,9 +12,9 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     public partial class ResourcePolicyConfiguration : global::Microsoft.Agents.M365Copilot.Beta.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The lastModifiedDateTime property</summary>
+        /// <summary>The date and time the object was last modified, in ISO 8601 format and UTC. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
-        /// <summary>The privilegedReadSetting property</summary>
+        /// <summary>The customer-owned application configuration for fetchAsPolicy().</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Agents.M365Copilot.Beta.Models.PrivilegedReadSetting? PrivilegedReadSetting { get; set; }

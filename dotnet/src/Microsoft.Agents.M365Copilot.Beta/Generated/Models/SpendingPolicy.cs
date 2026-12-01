@@ -13,6 +13,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class SpendingPolicy : global::Microsoft.Agents.M365Copilot.Beta.Models.Entity, IParsable
     {
+        /// <summary>The complete provisioning target for pay-as-you-go billing. Optional at creation; omissionpreserves the existing billing behavior. A supplied object must contain all three billingcoordinates. Null, empty, and partial objects do not select defaults or clear the instrument.Applies only when the resulting billingMethods includes payAsYouGo; otherwise the coordinatesare ignored after schema validation. Required when PATCH changes stored funding fromnon-pay-as-you-go to pay-as-you-go, including combined prepaid and pay-as-you-go funding.Supplying this object does not define a partial-update or already-pay-as-you-go replacement API.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.CostManagementBillingInstrument? BillingInstrument { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.CostManagementBillingInstrument BillingInstrument { get; set; }
+#endif
         /// <summary>How Copilot consumption is billed when more than one method may apply. This is a flags enum,so combined values such as prepaidCredits,payAsYouGo are valid.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.CostManagementBillingMethods? BillingMethods { get; set; }
         /// <summary>The createdBy property</summary>
@@ -101,6 +109,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
+                { "billingInstrument", n => { BillingInstrument = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CostManagementBillingInstrument>(global::Microsoft.Agents.M365Copilot.Beta.Models.CostManagementBillingInstrument.CreateFromDiscriminatorValue); } },
                 { "billingMethods", n => { BillingMethods = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CostManagementBillingMethods>(); } },
                 { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet>(global::Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
@@ -122,6 +131,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
+            writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CostManagementBillingInstrument>("billingInstrument", BillingInstrument);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CostManagementBillingMethods>("billingMethods", BillingMethods);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteStringValue("displayName", DisplayName);

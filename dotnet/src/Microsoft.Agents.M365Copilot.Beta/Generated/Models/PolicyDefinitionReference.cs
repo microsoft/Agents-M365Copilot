@@ -20,7 +20,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyDefinition PolicyDefinition { get; set; }
 #endif
-        /// <summary>The policyUniqueName property</summary>
+        /// <summary>The unique name of the referenced policy definition.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PolicyUniqueName { get; set; }
@@ -28,7 +28,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string PolicyUniqueName { get; set; }
 #endif
-        /// <summary>The version property</summary>
+        /// <summary>The semantic version of the policy definition to assign.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Version { get; set; }

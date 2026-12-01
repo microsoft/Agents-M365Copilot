@@ -37,6 +37,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string CertificationAuthorityName { get; set; }
 #endif
+        /// <summary>Key algorithm requested for the certificate. If omitted, the service uses RSA for backward compatibility. The value cannot be changed after creation.</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm? KeyAlgorithm { get; set; }
         /// <summary>Certificate state for devices. This collection can contain a maximum of 2147483647 elements.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -81,6 +83,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "certificateTemplateName", n => { CertificateTemplateName = n.GetStringValue(); } },
                 { "certificationAuthority", n => { CertificationAuthority = n.GetStringValue(); } },
                 { "certificationAuthorityName", n => { CertificationAuthorityName = n.GetStringValue(); } },
+                { "keyAlgorithm", n => { KeyAlgorithm = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm>(); } },
                 { "managedDeviceCertificateStates", n => { ManagedDeviceCertificateStates = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>(global::Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "subjectAlternativeNameFormatString", n => { SubjectAlternativeNameFormatString = n.GetStringValue(); } },
             };
@@ -96,6 +99,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteStringValue("certificateTemplateName", CertificateTemplateName);
             writer.WriteStringValue("certificationAuthority", CertificationAuthority);
             writer.WriteStringValue("certificationAuthorityName", CertificationAuthorityName);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm>("keyAlgorithm", KeyAlgorithm);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>("managedDeviceCertificateStates", ManagedDeviceCertificateStates);
             writer.WriteStringValue("subjectAlternativeNameFormatString", SubjectAlternativeNameFormatString);
         }

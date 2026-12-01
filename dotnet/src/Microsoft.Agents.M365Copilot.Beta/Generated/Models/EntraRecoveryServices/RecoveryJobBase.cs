@@ -24,6 +24,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices
         public DateTimeOffset? JobCompletionDateTime { get; set; }
         /// <summary>The date and time when the job started.</summary>
         public DateTimeOffset? JobStartDateTime { get; set; }
+        /// <summary>The servicePlan property</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.SnapshotTier? ServicePlan { get; set; }
         /// <summary>The status property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryStatus? Status { get; set; }
         /// <summary>The target snapshot timestamp to which the tenant is being restored. Supports $filter (eq, ne).</summary>
@@ -59,6 +61,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices
                 { "filteringCriteria", n => { FilteringCriteria = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryJobFilteringCriteriaBase>(global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryJobFilteringCriteriaBase.CreateFromDiscriminatorValue); } },
                 { "jobCompletionDateTime", n => { JobCompletionDateTime = n.GetDateTimeOffsetValue(); } },
                 { "jobStartDateTime", n => { JobStartDateTime = n.GetDateTimeOffsetValue(); } },
+                { "servicePlan", n => { ServicePlan = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.SnapshotTier>(); } },
                 { "status", n => { Status = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryStatus>(); } },
                 { "targetStateDateTime", n => { TargetStateDateTime = n.GetDateTimeOffsetValue(); } },
                 { "totalChangedLinksCalculated", n => { TotalChangedLinksCalculated = n.GetIntValue(); } },
@@ -76,6 +79,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryJobFilteringCriteriaBase>("filteringCriteria", FilteringCriteria);
             writer.WriteDateTimeOffsetValue("jobCompletionDateTime", JobCompletionDateTime);
             writer.WriteDateTimeOffsetValue("jobStartDateTime", JobStartDateTime);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.SnapshotTier>("servicePlan", ServicePlan);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryStatus>("status", Status);
             writer.WriteDateTimeOffsetValue("targetStateDateTime", TargetStateDateTime);
             writer.WriteIntValue("totalChangedLinksCalculated", TotalChangedLinksCalculated);

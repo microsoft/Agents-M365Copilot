@@ -14,7 +14,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The assignments property</summary>
+        /// <summary>The assignments for this definition. Read-only. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyAssignment>? Assignments { get; set; }
@@ -24,11 +24,11 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>The category property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.PolicyCategory? Category { get; set; }
-        /// <summary>The createdDateTime property</summary>
+        /// <summary>The date and time the object was created, in ISO 8601 format and UTC. Read-only. Supports $filter (le, gt).</summary>
         public DateTimeOffset? CreatedDateTime { get; private set; }
-        /// <summary>The deletedDateTime property</summary>
+        /// <summary>The date and time the object was deleted, in ISO 8601 format and UTC. Null for an active object. Read-only.</summary>
         public DateTimeOffset? DeletedDateTime { get; private set; }
-        /// <summary>The description property</summary>
+        /// <summary>The description extracted from the Rego policy metadata. Maximum length is 1,024 characters. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Description { get; private set; }
@@ -36,7 +36,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string Description { get; private set; }
 #endif
-        /// <summary>The displayName property</summary>
+        /// <summary>The display name extracted from the Rego policy&apos;s metadata.title. Maximum length is 128 characters. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? DisplayName { get; private set; }
@@ -44,7 +44,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string DisplayName { get; private set; }
 #endif
-        /// <summary>The lastModifiedDateTime property</summary>
+        /// <summary>The date and time the object was last modified, in ISO 8601 format and UTC. Read-only. Supports $filter (le, gt).</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -54,7 +54,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string OdataType { get; set; }
 #endif
-        /// <summary>The paramsSchema property</summary>
+        /// <summary>The JSON parameter schema extracted from the Rego policy&apos;s metadata. Assignment parameter values are validated against this schema. Supports $select. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public UntypedNode? ParamsSchema { get; private set; }
@@ -62,7 +62,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public UntypedNode ParamsSchema { get; private set; }
 #endif
-        /// <summary>The previousVersions property</summary>
+        /// <summary>The previous versions of an active customer-authored or built-in definition. Read-only. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyDefinitionVersion>? PreviousVersions { get; set; }
@@ -70,7 +70,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyDefinitionVersion> PreviousVersions { get; set; }
 #endif
-        /// <summary>The rule property</summary>
+        /// <summary>The Rego policy and its computed applicability information.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyRule? Rule { get; set; }
@@ -78,7 +78,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyRule Rule { get; set; }
 #endif
-        /// <summary>The uniqueName property</summary>
+        /// <summary>The immutable unique name and primary key, matching the name in the Rego package. Required in a JSON create request; derived from the package name in a plain-text create request. Must start with an ASCII letter, contain only ASCII letters, digits, or underscores, and have at most 128 characters. The prefixes microsoft and ms (including msft) and the exact names utils and input are reserved, regardless of case. Hyphens and non-ASCII characters aren&apos;t allowed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? UniqueName { get; set; }
@@ -86,7 +86,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string UniqueName { get; set; }
 #endif
-        /// <summary>The version property</summary>
+        /// <summary>The three-part semantic version extracted from the Rego package name, such as 1.0.0 in package graph.requireapplicationname[&apos;1.0.0&apos;]. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Version { get; private set; }

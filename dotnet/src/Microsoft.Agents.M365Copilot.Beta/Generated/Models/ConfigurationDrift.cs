@@ -54,6 +54,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string ResourceType { get; private set; }
 #endif
+        /// <summary>The processing framework for the baseline resource. A missing value or 0 identifies a DSC-based resource; 1 identifies a V2-framework resource.</summary>
+        public int? ResourceVersion { get; private set; }
         /// <summary>The status property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.DriftStatus? Status { get; set; }
         /// <summary>Globally unique identifier (GUID) of the tenant for which the monitor runs. Fetched automatically by the system. Supports $filter (eq, ne).</summary>
@@ -88,6 +90,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "monitorId", n => { MonitorId = n.GetStringValue(); } },
                 { "resourceInstanceIdentifier", n => { ResourceInstanceIdentifier = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.OpenComplexDictionaryType>(global::Microsoft.Agents.M365Copilot.Beta.Models.OpenComplexDictionaryType.CreateFromDiscriminatorValue); } },
                 { "resourceType", n => { ResourceType = n.GetStringValue(); } },
+                { "resourceVersion", n => { ResourceVersion = n.GetIntValue(); } },
                 { "status", n => { Status = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.DriftStatus>(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
             };
