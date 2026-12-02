@@ -12,7 +12,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     public partial class ResourcePolicyEvaluationEvent : global::Microsoft.Agents.M365Copilot.Beta.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The apiVersion property</summary>
+        /// <summary>The Microsoft Graph API version of the request: v1.0 or beta. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ApiVersion { get; set; }
@@ -20,7 +20,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string ApiVersion { get; set; }
 #endif
-        /// <summary>The appDisplayName property</summary>
+        /// <summary>The display name of the calling application, resolved when the event is read rather than stored in the raw event.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AppDisplayName { get; set; }
@@ -28,7 +28,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string AppDisplayName { get; set; }
 #endif
-        /// <summary>The appId property</summary>
+        /// <summary>The application (client) ID of the caller. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AppId { get; set; }
@@ -36,11 +36,11 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string AppId { get; set; }
 #endif
-        /// <summary>The applicablePoliciesCount property</summary>
+        /// <summary>The number of policies that applied to the request.</summary>
         public int? ApplicablePoliciesCount { get; set; }
-        /// <summary>The auditPoliciesCount property</summary>
+        /// <summary>The number of policies that triggered an audit.</summary>
         public int? AuditPoliciesCount { get; set; }
-        /// <summary>The clientRequestId property</summary>
+        /// <summary>The optional client-provided correlation ID from the client-request-id header, expressed as a GUID. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ClientRequestId { get; set; }
@@ -48,17 +48,17 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string ClientRequestId { get; set; }
 #endif
-        /// <summary>The denyPoliciesCount property</summary>
+        /// <summary>The number of policies that triggered a deny decision.</summary>
         public int? DenyPoliciesCount { get; set; }
-        /// <summary>The durationMs property</summary>
+        /// <summary>The total request duration, in milliseconds.</summary>
         public int? DurationMs { get; set; }
-        /// <summary>The errorPoliciesCount property</summary>
+        /// <summary>The number of policies with evaluation, applicability, or loading errors.</summary>
         public int? ErrorPoliciesCount { get; set; }
-        /// <summary>The evaluatedDateTime property</summary>
+        /// <summary>The date and time of policy evaluation, in UTC. Supports $filter (eq, ge, le) and $orderby. The default sort order is descending.</summary>
         public DateTimeOffset? EvaluatedDateTime { get; set; }
-        /// <summary>The evaluatedPoliciesCount property</summary>
+        /// <summary>The number of policies evaluated.</summary>
         public int? EvaluatedPoliciesCount { get; set; }
-        /// <summary>The location property</summary>
+        /// <summary>The Azure region or datacenter of the Microsoft Graph instance that served the request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Location { get; set; }
@@ -66,7 +66,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string Location { get; set; }
 #endif
-        /// <summary>The operationId property</summary>
+        /// <summary>The parent operation ID for request correlation, expressed as a GUID. Shared across all child operations of a $batch request. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? OperationId { get; set; }
@@ -76,7 +76,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>The policyDecision property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyDecision? PolicyDecision { get; set; }
-        /// <summary>The policyDetails property</summary>
+        /// <summary>The per-policy evaluation results. Not returned by default; request with $select=policyDetails or include policyDetails with other selected properties.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.PolicyEvaluationDetail>? PolicyDetails { get; set; }
@@ -84,7 +84,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.PolicyEvaluationDetail> PolicyDetails { get; set; }
 #endif
-        /// <summary>The requestId property</summary>
+        /// <summary>The server-generated Microsoft Graph request ID, expressed as a GUID, for correlation with directory audit logs and support logs. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? RequestId { get; set; }
@@ -92,7 +92,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string RequestId { get; set; }
 #endif
-        /// <summary>The requestMethod property</summary>
+        /// <summary>The HTTP method of the request, such as GET, POST, PATCH, or DELETE. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? RequestMethod { get; set; }
@@ -100,7 +100,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string RequestMethod { get; set; }
 #endif
-        /// <summary>The requestUri property</summary>
+        /// <summary>The Microsoft Graph request URI with personal data redacted. User identifiers, email addresses, and query parameter values are replaced with {redacted}.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? RequestUri { get; set; }
@@ -108,7 +108,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string RequestUri { get; set; }
 #endif
-        /// <summary>The servicePrincipalId property</summary>
+        /// <summary>The service principal object ID for an app-only request. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ServicePrincipalId { get; set; }
@@ -116,7 +116,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string ServicePrincipalId { get; set; }
 #endif
-        /// <summary>The targetResourceId property</summary>
+        /// <summary>The target resource identifier from the request URI key segment, expressed as a GUID or key=value for an alternate key. Not set when targetResourceName identifies an OData action. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? TargetResourceId { get; set; }
@@ -124,7 +124,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string TargetResourceId { get; set; }
 #endif
-        /// <summary>The targetResourceName property</summary>
+        /// <summary>The resource type short name for a CRUD operation, such as user or application, or the binding type and action name for a bound action, such as application/addKey. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? TargetResourceName { get; set; }
@@ -132,7 +132,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string TargetResourceName { get; set; }
 #endif
-        /// <summary>The tenantId property</summary>
+        /// <summary>The Microsoft Entra tenant ID of the organization that owns the resource, expressed as a GUID.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? TenantId { get; set; }
@@ -140,11 +140,11 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string TenantId { get; set; }
 #endif
-        /// <summary>The totalFetchDurationMs property</summary>
+        /// <summary>The time spent on side-channel Microsoft Graph reads during evaluation, in milliseconds. This metric isn&apos;t currently populated.</summary>
         public int? TotalFetchDurationMs { get; set; }
-        /// <summary>The totalPolicyEvaluationDurationMs property</summary>
+        /// <summary>The end-to-end policy evaluation time, including side-channel reads, in milliseconds.</summary>
         public int? TotalPolicyEvaluationDurationMs { get; set; }
-        /// <summary>The userId property</summary>
+        /// <summary>The user object ID for a delegated request. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? UserId { get; set; }

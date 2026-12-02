@@ -28,7 +28,12 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         public static new global::Microsoft.Agents.M365Copilot.Beta.Models.ClassificationJobResponse CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Agents.M365Copilot.Beta.Models.ClassificationJobResponse();
+            var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
+            return mappingValue switch
+            {
+                "#microsoft.graph.classificationGradingJobResponse" => new global::Microsoft.Agents.M365Copilot.Beta.Models.ClassificationGradingJobResponse(),
+                _ => new global::Microsoft.Agents.M365Copilot.Beta.Models.ClassificationJobResponse(),
+            };
         }
         /// <summary>
         /// The deserialization information for the current model

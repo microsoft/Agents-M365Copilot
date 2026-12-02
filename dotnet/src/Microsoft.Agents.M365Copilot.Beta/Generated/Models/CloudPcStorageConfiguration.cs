@@ -14,7 +14,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The allocatedStorageSizeCategory property</summary>
+        /// <summary>Specifies the allocated storage size category for user settings persistence. The possible values are: fourGB, eightGB, sixteenGB, thirtyTwoGB, sixtyFourGB, unknownFutureValue. The default value is fourGB.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.CloudPcUserSettingsPersistenceStorageSizeCategory? AllocatedStorageSizeCategory { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -24,7 +24,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string OdataType { get; set; }
 #endif
-        /// <summary>The storageSizingType property</summary>
+        /// <summary>Indicates the storage sizing type for user settings persistence. Specifies how per-profile storage is assigned. The possible values are: dynamic, fixed, unknownFutureValue. The default value is fixed.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.CloudPcStorageSizingType? StorageSizingType { get; set; }
         /// <summary>
         /// Instantiates a new <see cref="global::Microsoft.Agents.M365Copilot.Beta.Models.CloudPcStorageConfiguration"/> and sets the default values.

@@ -42,6 +42,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess
                 "#microsoft.graph.networkaccess.tlsInspectionRule" => new global::Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.TlsInspectionRule(),
                 "#microsoft.graph.networkaccess.urlDestinationFilteringRule" => new global::Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.UrlDestinationFilteringRule(),
                 "#microsoft.graph.networkaccess.webCategoryFilteringRule" => new global::Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebCategoryFilteringRule(),
+                "#microsoft.graph.networkaccess.webFilteringRule" => new global::Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringRule(),
                 _ => new global::Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.PolicyRule(),
             };
         }

@@ -60,6 +60,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess
                 "#microsoft.graph.networkaccess.forwardingPolicy" => new global::Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.ForwardingPolicy(),
                 "#microsoft.graph.networkaccess.threatIntelligencePolicy" => new global::Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.ThreatIntelligencePolicy(),
                 "#microsoft.graph.networkaccess.tlsInspectionPolicy" => new global::Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.TlsInspectionPolicy(),
+                "#microsoft.graph.networkaccess.webFilteringPolicy" => new global::Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringPolicy(),
                 _ => new global::Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.Policy(),
             };
         }

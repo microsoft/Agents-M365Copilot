@@ -52,6 +52,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 "#microsoft.graph.channelSharingUpdatedEventMessageDetail" => new global::Microsoft.Agents.M365Copilot.Beta.Models.ChannelSharingUpdatedEventMessageDetail(),
                 "#microsoft.graph.channelUnsetAsFavoriteByDefaultEventMessageDetail" => new global::Microsoft.Agents.M365Copilot.Beta.Models.ChannelUnsetAsFavoriteByDefaultEventMessageDetail(),
                 "#microsoft.graph.chatRenamedEventMessageDetail" => new global::Microsoft.Agents.M365Copilot.Beta.Models.ChatRenamedEventMessageDetail(),
+                "#microsoft.graph.chatToChannelMigrationEventMessageDetail" => new global::Microsoft.Agents.M365Copilot.Beta.Models.ChatToChannelMigrationEventMessageDetail(),
                 "#microsoft.graph.conversationMemberRoleUpdatedEventMessageDetail" => new global::Microsoft.Agents.M365Copilot.Beta.Models.ConversationMemberRoleUpdatedEventMessageDetail(),
                 "#microsoft.graph.meetingPolicyUpdatedEventMessageDetail" => new global::Microsoft.Agents.M365Copilot.Beta.Models.MeetingPolicyUpdatedEventMessageDetail(),
                 "#microsoft.graph.membersAddedEventMessageDetail" => new global::Microsoft.Agents.M365Copilot.Beta.Models.MembersAddedEventMessageDetail(),

@@ -1555,6 +1555,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.accessPackageAssignmentRequest::|public
 Microsoft.Agents.M365Copilot.Beta.Models.accessPackageAssignmentRequest::|public|RequestState:string
 Microsoft.Agents.M365Copilot.Beta.Models.accessPackageAssignmentRequest::|public|RequestStatus:string
 Microsoft.Agents.M365Copilot.Beta.Models.accessPackageAssignmentRequest::|public|RequestType:string
+Microsoft.Agents.M365Copilot.Beta.Models.accessPackageAssignmentRequest::|public|ResourceRoleRiskAnalysisResults:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ResourceRoleRiskAnalysisResult>
 Microsoft.Agents.M365Copilot.Beta.Models.accessPackageAssignmentRequest::|public|Schedule:global.Microsoft.Agents.M365Copilot.Beta.Models.RequestSchedule
 Microsoft.Agents.M365Copilot.Beta.Models.accessPackageAssignmentRequest::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.accessPackageAssignmentRequest::|public|VerifiedCredentialsData:List<global.Microsoft.Agents.M365Copilot.Beta.Models.VerifiedCredentialData>
@@ -2951,12 +2952,15 @@ Microsoft.Agents.M365Copilot.Beta.Models.agenticSecurityRoot::|public|Sessions:L
 Microsoft.Agents.M365Copilot.Beta.Models.agenticSecurityRoot::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.AgenticSecurityRoot
 Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity-->global.Microsoft.Agents.M365Copilot.Beta.Models.ServicePrincipal
 Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity::|public|AgentIdentityBlueprintId:string
+Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity::|public|ClientIdMetadataDocumentUrl:string
 Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity::|public|CommunicationConfiguration:global.Microsoft.Agents.M365Copilot.Beta.Models.AgentCommunicationConfiguration
 Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity::|public|CreatedDateTime:DateTimeOffset?
 Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity::|public|HasClientIdMetadataDocument:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity::|public|InheritedAppRoleAssignments:List<global.Microsoft.Agents.M365Copilot.Beta.Models.AppRoleAssignment>
 Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity::|public|InheritedOauth2PermissionGrants:List<global.Microsoft.Agents.M365Copilot.Beta.Models.OAuth2PermissionGrant>
+Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity::|public|InstanceMode:global.Microsoft.Agents.M365Copilot.Beta.Models.InstanceMode?
 Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity::|public|LifecyclePolicyComplianceState:global.Microsoft.Agents.M365Copilot.Beta.Models.LifecyclePolicyComplianceState?
 Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity::|public|LifecyclePolicyComplianceStateLastModifiedDateTime:DateTimeOffset?
 Microsoft.Agents.M365Copilot.Beta.Models.agentIdentity::|public|LifecyclePolicyComplianceStateReason:string
@@ -3121,7 +3125,6 @@ Microsoft.Agents.M365Copilot.Beta.Models.agentRun::|public|FailureInfo:global.Mi
 Microsoft.Agents.M365Copilot.Beta.Models.agentRun::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Agents.M365Copilot.Beta.Models.agentRun::|public|InitiatedBy:global.Microsoft.Agents.M365Copilot.Beta.Models.InvestigationIdentitySet
 Microsoft.Agents.M365Copilot.Beta.Models.agentRun::|public|LastModifiedDateTime:DateTimeOffset?
-Microsoft.Agents.M365Copilot.Beta.Models.agentRun::|public|Messages:List<global.Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessage>
 Microsoft.Agents.M365Copilot.Beta.Models.agentRun::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.agentRun::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.agentRun::|public|StartedDateTime:DateTimeOffset?
@@ -4165,6 +4168,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerPkcsCertificateProfil
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerPkcsCertificateProfile::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerPkcsCertificateProfile::|public|CustomSubjectAlternativeNames:List<global.Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerPkcsCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerPkcsCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerPkcsCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerPkcsCertificateProfile::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerPkcsCertificateProfile::|public|Serialize(writer:ISerializationWriter):void
@@ -4192,8 +4196,10 @@ Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerScepCertificateProfil
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerScepCertificateProfile::|public|CertificateStore:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateStore?
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerScepCertificateProfile::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerScepCertificateProfile::|public|CustomSubjectAlternativeNames:List<global.Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>
+Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerScepCertificateProfile::|public|EccCurve:global.Microsoft.Agents.M365Copilot.Beta.Models.EccCurve?
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerScepCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerScepCertificateProfile::|public|HashAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.HashAlgorithms?
+Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerScepCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerScepCertificateProfile::|public|KeySize:global.Microsoft.Agents.M365Copilot.Beta.Models.KeySize?
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerScepCertificateProfile::|public|KeyUsage:global.Microsoft.Agents.M365Copilot.Beta.Models.KeyUsages?
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerScepCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
@@ -4289,6 +4295,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerWiFiSecurityType::000
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerWiFiSecurityType::0001-wep
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerWiFiSecurityType::0002-wpaPersonal
 Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerWiFiSecurityType::0003-wpaEnterprise
+Microsoft.Agents.M365Copilot.Beta.Models.androidDeviceOwnerWiFiSecurityType::0004-wpa3Enterprise192Bit
 Microsoft.Agents.M365Copilot.Beta.Models.androidEapType::0000-eapTls
 Microsoft.Agents.M365Copilot.Beta.Models.androidEapType::0001-eapTtls
 Microsoft.Agents.M365Copilot.Beta.Models.androidEapType::0002-peap
@@ -4593,6 +4600,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkPkcsCertificateProfile::|
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkPkcsCertificateProfile::|public|CertificationAuthorityName:string
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkPkcsCertificateProfile::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkPkcsCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkPkcsCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkPkcsCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkPkcsCertificateProfile::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkPkcsCertificateProfile::|public|Serialize(writer:ISerializationWriter):void
@@ -4610,8 +4618,10 @@ Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkScepCertificateProfile-->
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkScepCertificateProfile::|public|CertificateStore:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateStore?
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkScepCertificateProfile::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkScepCertificateProfile::|public|CustomSubjectAlternativeNames:List<global.Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>
+Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkScepCertificateProfile::|public|EccCurve:global.Microsoft.Agents.M365Copilot.Beta.Models.EccCurve?
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkScepCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkScepCertificateProfile::|public|HashAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.HashAlgorithms?
+Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkScepCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkScepCertificateProfile::|public|KeySize:global.Microsoft.Agents.M365Copilot.Beta.Models.KeySize?
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkScepCertificateProfile::|public|KeyUsage:global.Microsoft.Agents.M365Copilot.Beta.Models.KeyUsages?
 Microsoft.Agents.M365Copilot.Beta.Models.androidForWorkScepCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
@@ -4855,6 +4865,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.androidManagedStoreAccountEnterpriseSet
 Microsoft.Agents.M365Copilot.Beta.Models.androidManagedStoreAccountEnterpriseSettings::|public|DeviceOwnerManagementEnabled:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.androidManagedStoreAccountEnterpriseSettings::|public|EnrollmentTarget:global.Microsoft.Agents.M365Copilot.Beta.Models.AndroidManagedStoreAccountEnrollmentTarget?
 Microsoft.Agents.M365Copilot.Beta.Models.androidManagedStoreAccountEnterpriseSettings::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.androidManagedStoreAccountEnterpriseSettings::|public|GoogleEnterpriseId:string
 Microsoft.Agents.M365Copilot.Beta.Models.androidManagedStoreAccountEnterpriseSettings::|public|LastAppSyncDateTime:DateTimeOffset?
 Microsoft.Agents.M365Copilot.Beta.Models.androidManagedStoreAccountEnterpriseSettings::|public|LastAppSyncStatus:global.Microsoft.Agents.M365Copilot.Beta.Models.AndroidManagedStoreAccountAppSyncStatus?
 Microsoft.Agents.M365Copilot.Beta.Models.androidManagedStoreAccountEnterpriseSettings::|public|LastModifiedDateTime:DateTimeOffset?
@@ -5115,6 +5126,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.androidWiFiSecurityType::0002-wpa2Enter
 Microsoft.Agents.M365Copilot.Beta.Models.androidWiFiSecurityType::0003-wep
 Microsoft.Agents.M365Copilot.Beta.Models.androidWiFiSecurityType::0004-wpaPersonal
 Microsoft.Agents.M365Copilot.Beta.Models.androidWiFiSecurityType::0005-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.androidWiFiSecurityType::0006-wpa3Enterprise192Bit
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileAccountUse::0000-allowAllExceptGoogleAccounts
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileAccountUse::0001-blockAll
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileAccountUse::0002-allowAll
@@ -5233,6 +5245,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileGeneralDeviceConfigur
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileGeneralDeviceConfiguration::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileGeneralDeviceConfiguration::|public|VpnAlwaysOnPackageIdentifier:string
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileGeneralDeviceConfiguration::|public|VpnEnableAlwaysOnLockdownMode:bool?
+Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileGeneralDeviceConfiguration::|public|WorkAccountSetupConfigAuthenticationType:global.Microsoft.Agents.M365Copilot.Beta.Models.AndroidWorkProfileWorkAccountSetupConfigAuthenticationType?
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileGeneralDeviceConfiguration::|public|WorkProfileAccountUse:global.Microsoft.Agents.M365Copilot.Beta.Models.AndroidWorkProfileAccountUse?
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileGeneralDeviceConfiguration::|public|WorkProfileAllowAppInstallsFromUnknownSources:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileGeneralDeviceConfiguration::|public|WorkProfileAllowWidgets:bool?
@@ -5289,6 +5302,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfilePkcsCertificateProfil
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfilePkcsCertificateProfile::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfilePkcsCertificateProfile::|public|CustomSubjectAlternativeNames:List<global.Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfilePkcsCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfilePkcsCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfilePkcsCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfilePkcsCertificateProfile::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfilePkcsCertificateProfile::|public|Serialize(writer:ISerializationWriter):void
@@ -5307,8 +5321,10 @@ Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileScepCertificateProfil
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileScepCertificateProfile::|public|CertificateStore:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateStore?
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileScepCertificateProfile::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileScepCertificateProfile::|public|CustomSubjectAlternativeNames:List<global.Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>
+Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileScepCertificateProfile::|public|EccCurve:global.Microsoft.Agents.M365Copilot.Beta.Models.EccCurve?
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileScepCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileScepCertificateProfile::|public|HashAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.HashAlgorithms?
+Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileScepCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileScepCertificateProfile::|public|KeySize:global.Microsoft.Agents.M365Copilot.Beta.Models.KeySize?
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileScepCertificateProfile::|public|KeyUsage:global.Microsoft.Agents.M365Copilot.Beta.Models.KeyUsages?
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileScepCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
@@ -5375,6 +5391,9 @@ Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileWiFiConfiguration::|p
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileWiFiConfiguration::|public|Ssid:string
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileWiFiConfiguration::|public|WiFiSecurityType:global.Microsoft.Agents.M365Copilot.Beta.Models.AndroidWiFiSecurityType?
 Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileWiFiConfiguration::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.AndroidWorkProfileWiFiConfiguration
+Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileWorkAccountSetupConfigAuthenticationType::0000-notEnforced
+Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileWorkAccountSetupConfigAuthenticationType::0001-googleAuthenticated
+Microsoft.Agents.M365Copilot.Beta.Models.androidWorkProfileWorkAccountSetupConfigAuthenticationType::0002-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.anonymousCalendarSharingFreeBusyDetail-->global.Microsoft.Agents.M365Copilot.Beta.Models.M365CapabilityBase
 Microsoft.Agents.M365Copilot.Beta.Models.anonymousCalendarSharingFreeBusyDetail::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.anonymousCalendarSharingFreeBusyDetail::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -5474,6 +5493,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerPkcsCertificateProfile::
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerPkcsCertificateProfile::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerPkcsCertificateProfile::|public|CustomSubjectAlternativeNames:List<global.Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerPkcsCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerPkcsCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerPkcsCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerPkcsCertificateProfile::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerPkcsCertificateProfile::|public|Serialize(writer:ISerializationWriter):void
@@ -5484,8 +5504,10 @@ Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerScepCertificateProfile--
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerScepCertificateProfile::|public|CertificateStore:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateStore?
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerScepCertificateProfile::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerScepCertificateProfile::|public|CustomSubjectAlternativeNames:List<global.Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>
+Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerScepCertificateProfile::|public|EccCurve:global.Microsoft.Agents.M365Copilot.Beta.Models.EccCurve?
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerScepCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerScepCertificateProfile::|public|HashAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.HashAlgorithms?
+Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerScepCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerScepCertificateProfile::|public|KeySize:global.Microsoft.Agents.M365Copilot.Beta.Models.KeySize?
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerScepCertificateProfile::|public|KeyUsage:global.Microsoft.Agents.M365Copilot.Beta.Models.KeyUsages?
 Microsoft.Agents.M365Copilot.Beta.Models.aospDeviceOwnerScepCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
@@ -5906,6 +5928,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.application::|public|IsDeviceOnlyAuthSu
 Microsoft.Agents.M365Copilot.Beta.Models.application::|public|IsDisabled:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.application::|public|IsFallbackPublicClient:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.application::|public|IsHardDeleteProtectionEnabled:bool?
+Microsoft.Agents.M365Copilot.Beta.Models.application::|public|IsSingleInstance:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.application::|public|KeyCredentials:List<global.Microsoft.Agents.M365Copilot.Beta.Models.KeyCredential>
 Microsoft.Agents.M365Copilot.Beta.Models.application::|public|Logo:byte[]
 Microsoft.Agents.M365Copilot.Beta.Models.application::|public|ManagerApplications:List<Guid?>
@@ -6018,6 +6041,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.applicationPermissionsRequired::0006-un
 Microsoft.Agents.M365Copilot.Beta.Models.applicationPermissionType::0000-role
 Microsoft.Agents.M365Copilot.Beta.Models.applicationPermissionType::0001-scope
 Microsoft.Agents.M365Copilot.Beta.Models.applicationPermissionType::0002-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.applicationPermissionType::0003-entraRole
 Microsoft.Agents.M365Copilot.Beta.Models.applicationResourcePermission::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.applicationResourcePermission::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.applicationResourcePermission::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -6287,6 +6311,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.appliedConditionalAccessPolicyResult::0
 Microsoft.Agents.M365Copilot.Beta.Models.appliedConditionalAccessPolicyResult::0009-reportOnlyInterrupted
 Microsoft.Agents.M365Copilot.Beta.Models.appliedConditionalAccessPolicyResult::0010-notAppliedAllAppsExclusion
 Microsoft.Agents.M365Copilot.Beta.Models.appliedConditionalAccessPolicyResult::0011-reportOnlyNotAppliedAllAppsExclusion
+Microsoft.Agents.M365Copilot.Beta.Models.appliedConditionalAccessPolicyResult::0012-notEnoughInformation
 Microsoft.Agents.M365Copilot.Beta.Models.appliedConditionalAccessPolicy~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Beta.Models.appListItem::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.appListItem::|public|AppId:string
@@ -7443,6 +7468,12 @@ Microsoft.Agents.M365Copilot.Beta.Models.authenticationFailureReasonCode::0004-o
 Microsoft.Agents.M365Copilot.Beta.Models.authenticationFailureReasonCode::0005-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.authenticationFailureReasonCode::0006-userError
 Microsoft.Agents.M365Copilot.Beta.Models.authenticationFailureReasonCode::0007-configError
+Microsoft.Agents.M365Copilot.Beta.Models.authenticationFeatureTogglePolicy-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
+Microsoft.Agents.M365Copilot.Beta.Models.authenticationFeatureTogglePolicy::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.authenticationFeatureTogglePolicy::|public|KerberosChannelBinding:global.Microsoft.Agents.M365Copilot.Beta.Models.FeatureToggleState?
+Microsoft.Agents.M365Copilot.Beta.Models.authenticationFeatureTogglePolicy::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.authenticationFeatureTogglePolicy::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.authenticationFeatureTogglePolicy::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationFeatureTogglePolicy
 Microsoft.Agents.M365Copilot.Beta.Models.authenticationFlowsPolicy-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
 Microsoft.Agents.M365Copilot.Beta.Models.authenticationFlowsPolicy::|public|Description:string
 Microsoft.Agents.M365Copilot.Beta.Models.authenticationFlowsPolicy::|public|DisplayName:string
@@ -8604,6 +8635,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.baselineResource::|public|GetFieldDeser
 Microsoft.Agents.M365Copilot.Beta.Models.baselineResource::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.baselineResource::|public|Properties:global.Microsoft.Agents.M365Copilot.Beta.Models.OpenComplexDictionaryType
 Microsoft.Agents.M365Copilot.Beta.Models.baselineResource::|public|ResourceType:string
+Microsoft.Agents.M365Copilot.Beta.Models.baselineResource::|public|ResourceVersion:int?
 Microsoft.Agents.M365Copilot.Beta.Models.baselineResource::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.baselineResource::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.BaselineResource
 Microsoft.Agents.M365Copilot.Beta.Models.baselineResource~~>IAdditionalDataHolder; IParsable
@@ -9433,6 +9465,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.calendar::|public|Name:string
 Microsoft.Agents.M365Copilot.Beta.Models.calendar::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.calendar::|public|Owner:global.Microsoft.Agents.M365Copilot.Beta.Models.EmailAddress
 Microsoft.Agents.M365Copilot.Beta.Models.calendar::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.calendar::|public|SharingLevel:global.Microsoft.Agents.M365Copilot.Beta.Models.SharingLevelOfDetails?
 Microsoft.Agents.M365Copilot.Beta.Models.calendar::|public|SingleValueExtendedProperties:List<global.Microsoft.Agents.M365Copilot.Beta.Models.SingleValueLegacyExtendedProperty>
 Microsoft.Agents.M365Copilot.Beta.Models.calendar::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Calendar
 Microsoft.Agents.M365Copilot.Beta.Models.calendarColor::0000-auto
@@ -10340,6 +10373,10 @@ Microsoft.Agents.M365Copilot.Beta.Models.certificateIssuanceStates::0019-deleteF
 Microsoft.Agents.M365Copilot.Beta.Models.certificateIssuanceStates::0020-deleted
 Microsoft.Agents.M365Copilot.Beta.Models.certificateIssuanceStates::0021-renewalRequested
 Microsoft.Agents.M365Copilot.Beta.Models.certificateIssuanceStates::0022-requested
+Microsoft.Agents.M365Copilot.Beta.Models.certificateProfileKeyAlgorithm::0000-unknown
+Microsoft.Agents.M365Copilot.Beta.Models.certificateProfileKeyAlgorithm::0001-rsa
+Microsoft.Agents.M365Copilot.Beta.Models.certificateProfileKeyAlgorithm::0002-ecc
+Microsoft.Agents.M365Copilot.Beta.Models.certificateProfileKeyAlgorithm::0003-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.certificateRevocationStatus::0000-none
 Microsoft.Agents.M365Copilot.Beta.Models.certificateRevocationStatus::0001-pending
 Microsoft.Agents.M365Copilot.Beta.Models.certificateRevocationStatus::0002-issued
@@ -10552,6 +10589,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.chassisType::0006-tablet
 Microsoft.Agents.M365Copilot.Beta.Models.chassisType::0007-mobileOther
 Microsoft.Agents.M365Copilot.Beta.Models.chassisType::0008-mobileUnknown
 Microsoft.Agents.M365Copilot.Beta.Models.chat-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
+Microsoft.Agents.M365Copilot.Beta.Models.chat::|public|ChannelMigrationDetails:global.Microsoft.Agents.M365Copilot.Beta.Models.ChatToChannelMigrationDetails
 Microsoft.Agents.M365Copilot.Beta.Models.chat::|public|ChatType:global.Microsoft.Agents.M365Copilot.Beta.Models.ChatType?
 Microsoft.Agents.M365Copilot.Beta.Models.chat::|public|CreatedBy:global.Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet
 Microsoft.Agents.M365Copilot.Beta.Models.chat::|public|CreatedDateTime:DateTimeOffset?
@@ -10619,7 +10657,6 @@ Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|Etag:string
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|EventDetail:global.Microsoft.Agents.M365Copilot.Beta.Models.EventMessageDetail
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|From:global.Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageFromIdentitySet
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
-Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|HasReplies:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|HostedContents:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageHostedContent>
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|Importance:global.Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageImportance?
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|LastEditedDateTime:DateTimeOffset?
@@ -10628,6 +10665,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|Locale:string
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|Mentions:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageMention>
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|MessageHistory:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageHistoryItem>
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|MessageType:global.Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageType?
+Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|MigrationDetails:global.Microsoft.Agents.M365Copilot.Beta.Models.MigrationDetails
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|OnBehalfOf:global.Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageFromIdentitySet
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessage::|public|PolicyViolation:global.Microsoft.Agents.M365Copilot.Beta.Models.ChatMessagePolicyViolation
@@ -10747,6 +10785,10 @@ Microsoft.Agents.M365Copilot.Beta.Models.chatMessageMentionedIdentitySet::|publi
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessageMentionedIdentitySet::|public|Tag:global.Microsoft.Agents.M365Copilot.Beta.Models.TeamworkTagIdentity
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessageMentionedIdentitySet::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageMentionedIdentitySet
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessageMention~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.chatMessageMigrationReason::0000-chatToChannelConversion
+Microsoft.Agents.M365Copilot.Beta.Models.chatMessageMigrationReason::0001-import
+Microsoft.Agents.M365Copilot.Beta.Models.chatMessageMigrationReason::0002-moveToChannel
+Microsoft.Agents.M365Copilot.Beta.Models.chatMessageMigrationReason::0003-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessagePolicyViolation::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessagePolicyViolation::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessagePolicyViolation::|public|DlpAction:global.Microsoft.Agents.M365Copilot.Beta.Models.ChatMessagePolicyViolationDlpActionTypes?
@@ -10813,6 +10855,13 @@ Microsoft.Agents.M365Copilot.Beta.Models.chatMessageType::0001-chatEvent
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessageType::0002-typing
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessageType::0003-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.chatMessageType::0004-systemEventMessage
+Microsoft.Agents.M365Copilot.Beta.Models.chatMigrationSource-->global.Microsoft.Agents.M365Copilot.Beta.Models.MigrationSource
+Microsoft.Agents.M365Copilot.Beta.Models.chatMigrationSource::|public|ChatId:string
+Microsoft.Agents.M365Copilot.Beta.Models.chatMigrationSource::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.chatMigrationSource::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.chatMigrationSource::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.chatMigrationSource::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.chatMigrationSource::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ChatMigrationSource
 Microsoft.Agents.M365Copilot.Beta.Models.chatReaction::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.chatReaction::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.chatReaction::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -10839,6 +10888,26 @@ Microsoft.Agents.M365Copilot.Beta.Models.chatRestrictions::|public|OdataType:str
 Microsoft.Agents.M365Copilot.Beta.Models.chatRestrictions::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.chatRestrictions::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ChatRestrictions
 Microsoft.Agents.M365Copilot.Beta.Models.chatRestrictions~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationDetails::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationDetails::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationDetails::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationDetails::|public|Initiator:global.Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationDetails::|public|MigratedAtDateTime:DateTimeOffset?
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationDetails::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationDetails::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationDetails::|public|TargetChannel:global.Microsoft.Agents.M365Copilot.Beta.Models.ChannelIdentity
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationDetails::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ChatToChannelMigrationDetails
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationDetails~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationEventMessageDetail-->global.Microsoft.Agents.M365Copilot.Beta.Models.EventMessageDetail
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationEventMessageDetail::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationEventMessageDetail::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationEventMessageDetail::|public|Initiator:global.Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationEventMessageDetail::|public|MigratedAtDateTime:DateTimeOffset?
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationEventMessageDetail::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationEventMessageDetail::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationEventMessageDetail::|public|SourceChatId:string
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationEventMessageDetail::|public|TargetChannel:global.Microsoft.Agents.M365Copilot.Beta.Models.ChannelIdentity
+Microsoft.Agents.M365Copilot.Beta.Models.chatToChannelMigrationEventMessageDetail::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ChatToChannelMigrationEventMessageDetail
 Microsoft.Agents.M365Copilot.Beta.Models.chatType::0000-oneOnOne
 Microsoft.Agents.M365Copilot.Beta.Models.chatType::0001-group
 Microsoft.Agents.M365Copilot.Beta.Models.chatType::0002-meeting
@@ -11008,6 +11077,17 @@ Microsoft.Agents.M365Copilot.Beta.Models.classificationError::|public|GetFieldDe
 Microsoft.Agents.M365Copilot.Beta.Models.classificationError::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.classificationError::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.classificationError::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ClassificationError
+Microsoft.Agents.M365Copilot.Beta.Models.classificationGradingContentLocation-->global.Microsoft.Agents.M365Copilot.Beta.Models.SensitiveContentLocation
+Microsoft.Agents.M365Copilot.Beta.Models.classificationGradingContentLocation::|public|ContextText:string
+Microsoft.Agents.M365Copilot.Beta.Models.classificationGradingContentLocation::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.classificationGradingContentLocation::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.classificationGradingContentLocation::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.classificationGradingContentLocation::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ClassificationGradingContentLocation
+Microsoft.Agents.M365Copilot.Beta.Models.classificationGradingJobResponse-->global.Microsoft.Agents.M365Copilot.Beta.Models.ClassificationJobResponse
+Microsoft.Agents.M365Copilot.Beta.Models.classificationGradingJobResponse::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.classificationGradingJobResponse::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.classificationGradingJobResponse::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.classificationGradingJobResponse::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ClassificationGradingJobResponse
 Microsoft.Agents.M365Copilot.Beta.Models.classificationInnerError::|public|ActivityId:string
 Microsoft.Agents.M365Copilot.Beta.Models.classificationInnerError::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.classificationInnerError::|public|ClientRequestId:string
@@ -12361,64 +12441,65 @@ Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckE
 Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0017-endpointConnectivityCheckAzureADUrlNotAllowListed
 Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0018-endpointConnectivityCheckLocaleUrlNotAllowListed
 Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0019-endpointConnectivityCheckVMAgentEndPointCommunicationError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0020-endpointConnectivityCheckUnknownError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0021-azureAdDeviceSyncCheckDeviceNotFound
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0022-azureAdDeviceSyncCheckLongSyncCircle
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0023-azureAdDeviceSyncCheckConnectDisabled
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0024-azureAdDeviceSyncCheckDurationExceeded
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0025-azureAdDeviceSyncCheckScpNotConfigured
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0026-azureAdDeviceSyncCheckTransientServiceError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0027-azureAdDeviceSyncCheckUnknownError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0028-resourceAvailabilityCheckNoSubnetIP
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0029-resourceAvailabilityCheckSubscriptionDisabled
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0030-resourceAvailabilityCheckAzurePolicyViolation
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0031-resourceAvailabilityCheckSubscriptionNotFound
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0032-resourceAvailabilityCheckSubscriptionTransferred
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0033-resourceAvailabilityCheckGeneralSubscriptionError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0034-resourceAvailabilityCheckUnsupportedVNetRegion
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0035-resourceAvailabilityCheckResourceGroupInvalid
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0036-resourceAvailabilityCheckVNetInvalid
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0037-resourceAvailabilityCheckSubnetInvalid
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0038-resourceAvailabilityCheckResourceGroupBeingDeleted
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0039-resourceAvailabilityCheckVNetBeingMoved
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0040-resourceAvailabilityCheckSubnetDelegationFailed
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0041-resourceAvailabilityCheckSubnetWithExternalResources
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0042-resourceAvailabilityCheckResourceGroupLockedForReadonly
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0043-resourceAvailabilityCheckResourceGroupLockedForDelete
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0044-resourceAvailabilityCheckNoIntuneReaderRoleError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0045-resourceAvailabilityCheckIntuneDefaultWindowsRestrictionViolation
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0046-resourceAvailabilityCheckIntuneCustomWindowsRestrictionViolation
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0047-resourceAvailabilityCheckDeploymentQuotaLimitReached
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0048-resourceAvailabilityCheckMissingRegistrationForLocation
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0049-resourceAvailabilityCheckTransientServiceError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0050-resourceAvailabilityCheckUnknownError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0051-permissionCheckNoSubscriptionReaderRole
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0052-permissionCheckNoResourceGroupOwnerRole
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0053-permissionCheckNoVNetContributorRole
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0054-permissionCheckNoResourceGroupNetworkContributorRole
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0055-permissionCheckNoWindows365NetworkUserRole
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0056-permissionCheckNoWindows365NetworkInterfaceContributorRole
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0057-permissionCheckTransientServiceError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0058-permissionCheckUnknownError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0059-keyVaultSecretCheckAccessDenied
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0060-keyVaultSecretCheckVaultNotReachable
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0061-keyVaultSecretCheckNotFound
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0062-keyVaultSecretCheckDisabled
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0063-keyVaultSecretCheckExpired
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0064-keyVaultSecretCheckEmptyValue
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0065-keyVaultSecretCheckTransientServiceError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0066-keyVaultSecretCheckUnknownError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0067-udpConnectivityCheckStunUrlNotAllowListed
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0068-udpConnectivityCheckTurnUrlNotAllowListed
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0069-udpConnectivityCheckUrlsNotAllowListed
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0070-udpConnectivityCheckUnknownError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0071-internalServerErrorDeploymentCanceled
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0072-internalServerErrorAllocateResourceFailed
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0073-internalServerErrorVMDeploymentTimeout
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0074-internalServerErrorUnableToRunDscScript
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0075-ssoCheckKerberosConfigurationError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0076-internalServerUnknownError
-Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0077-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0020-endpointConnectivityCheckAllEndpointChecksFailed
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0021-endpointConnectivityCheckUnknownError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0022-azureAdDeviceSyncCheckDeviceNotFound
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0023-azureAdDeviceSyncCheckLongSyncCircle
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0024-azureAdDeviceSyncCheckConnectDisabled
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0025-azureAdDeviceSyncCheckDurationExceeded
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0026-azureAdDeviceSyncCheckScpNotConfigured
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0027-azureAdDeviceSyncCheckTransientServiceError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0028-azureAdDeviceSyncCheckUnknownError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0029-resourceAvailabilityCheckNoSubnetIP
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0030-resourceAvailabilityCheckSubscriptionDisabled
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0031-resourceAvailabilityCheckAzurePolicyViolation
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0032-resourceAvailabilityCheckSubscriptionNotFound
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0033-resourceAvailabilityCheckSubscriptionTransferred
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0034-resourceAvailabilityCheckGeneralSubscriptionError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0035-resourceAvailabilityCheckUnsupportedVNetRegion
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0036-resourceAvailabilityCheckResourceGroupInvalid
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0037-resourceAvailabilityCheckVNetInvalid
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0038-resourceAvailabilityCheckSubnetInvalid
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0039-resourceAvailabilityCheckResourceGroupBeingDeleted
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0040-resourceAvailabilityCheckVNetBeingMoved
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0041-resourceAvailabilityCheckSubnetDelegationFailed
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0042-resourceAvailabilityCheckSubnetWithExternalResources
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0043-resourceAvailabilityCheckResourceGroupLockedForReadonly
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0044-resourceAvailabilityCheckResourceGroupLockedForDelete
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0045-resourceAvailabilityCheckNoIntuneReaderRoleError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0046-resourceAvailabilityCheckIntuneDefaultWindowsRestrictionViolation
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0047-resourceAvailabilityCheckIntuneCustomWindowsRestrictionViolation
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0048-resourceAvailabilityCheckDeploymentQuotaLimitReached
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0049-resourceAvailabilityCheckMissingRegistrationForLocation
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0050-resourceAvailabilityCheckTransientServiceError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0051-resourceAvailabilityCheckUnknownError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0052-permissionCheckNoSubscriptionReaderRole
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0053-permissionCheckNoResourceGroupOwnerRole
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0054-permissionCheckNoVNetContributorRole
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0055-permissionCheckNoResourceGroupNetworkContributorRole
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0056-permissionCheckNoWindows365NetworkUserRole
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0057-permissionCheckNoWindows365NetworkInterfaceContributorRole
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0058-permissionCheckTransientServiceError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0059-permissionCheckUnknownError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0060-keyVaultSecretCheckAccessDenied
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0061-keyVaultSecretCheckVaultNotReachable
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0062-keyVaultSecretCheckNotFound
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0063-keyVaultSecretCheckDisabled
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0064-keyVaultSecretCheckExpired
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0065-keyVaultSecretCheckEmptyValue
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0066-keyVaultSecretCheckTransientServiceError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0067-keyVaultSecretCheckUnknownError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0068-udpConnectivityCheckStunUrlNotAllowListed
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0069-udpConnectivityCheckTurnUrlNotAllowListed
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0070-udpConnectivityCheckUrlsNotAllowListed
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0071-udpConnectivityCheckUnknownError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0072-internalServerErrorDeploymentCanceled
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0073-internalServerErrorAllocateResourceFailed
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0074-internalServerErrorVMDeploymentTimeout
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0075-internalServerErrorUnableToRunDscScript
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0076-ssoCheckKerberosConfigurationError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0077-internalServerUnknownError
+Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheckErrorType::0078-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionHealthCheck~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionStatus::0000-pending
 Microsoft.Agents.M365Copilot.Beta.Models.cloudPcOnPremisesConnectionStatus::0001-running
@@ -13520,6 +13601,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.conditionalAccessGrantControl::0005-com
 Microsoft.Agents.M365Copilot.Beta.Models.conditionalAccessGrantControl::0006-passwordChange
 Microsoft.Agents.M365Copilot.Beta.Models.conditionalAccessGrantControl::0007-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.conditionalAccessGrantControl::0008-riskRemediation
+Microsoft.Agents.M365Copilot.Beta.Models.conditionalAccessGrantControl::0009-verifiedID
 Microsoft.Agents.M365Copilot.Beta.Models.conditionalAccessGrantControls::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.conditionalAccessGrantControls::|public|AuthenticationStrength:global.Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationStrengthPolicy
 Microsoft.Agents.M365Copilot.Beta.Models.conditionalAccessGrantControls::|public|BuiltInControls:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessGrantControl?>
@@ -13764,6 +13846,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.configurationDrift::|public|MonitorId:s
 Microsoft.Agents.M365Copilot.Beta.Models.configurationDrift::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.configurationDrift::|public|ResourceInstanceIdentifier:global.Microsoft.Agents.M365Copilot.Beta.Models.OpenComplexDictionaryType
 Microsoft.Agents.M365Copilot.Beta.Models.configurationDrift::|public|ResourceType:string
+Microsoft.Agents.M365Copilot.Beta.Models.configurationDrift::|public|ResourceVersion:int?
 Microsoft.Agents.M365Copilot.Beta.Models.configurationDrift::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.configurationDrift::|public|Status:global.Microsoft.Agents.M365Copilot.Beta.Models.DriftStatus?
 Microsoft.Agents.M365Copilot.Beta.Models.configurationDrift::|public|TenantId:string
@@ -13774,6 +13857,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.configurationManagement::|public|Config
 Microsoft.Agents.M365Copilot.Beta.Models.configurationManagement::|public|ConfigurationMonitors:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationMonitor>
 Microsoft.Agents.M365Copilot.Beta.Models.configurationManagement::|public|ConfigurationSnapshotJobs:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationSnapshotJob>
 Microsoft.Agents.M365Copilot.Beta.Models.configurationManagement::|public|ConfigurationSnapshots:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationBaseline>
+Microsoft.Agents.M365Copilot.Beta.Models.configurationManagement::|public|ConfigurationTemplates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplate>
 Microsoft.Agents.M365Copilot.Beta.Models.configurationManagement::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Agents.M365Copilot.Beta.Models.configurationManagement::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.configurationManagement::|public|Serialize(writer:ISerializationWriter):void
@@ -13852,12 +13936,16 @@ Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitor::|public|Mode:glob
 Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitor::|public|MonitorRunFrequencyInHours:int?
 Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitor::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitor::|public|Parameters:global.Microsoft.Agents.M365Copilot.Beta.Models.OpenComplexDictionaryType
+Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitor::|public|RunningOnBehalfOf:global.Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet
 Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitor::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitor::|public|Status:global.Microsoft.Agents.M365Copilot.Beta.Models.MonitorStatus?
+Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitor::|public|Template:global.Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplateVersion
+Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitor::|public|TemplateOwnerTenantId:string
 Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitor::|public|TenantId:string
 Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitor::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationMonitor
 Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitoringResult-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
 Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitoringResult::|public|DriftsCount:int?
+Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitoringResult::|public|DriftsFixed:int?
 Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitoringResult::|public|ErrorDetails:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ErrorDetail>
 Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitoringResult::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Agents.M365Copilot.Beta.Models.configurationMonitoringResult::|public|MonitorId:string
@@ -13883,6 +13971,33 @@ Microsoft.Agents.M365Copilot.Beta.Models.configurationSnapshotJob::|public|Seria
 Microsoft.Agents.M365Copilot.Beta.Models.configurationSnapshotJob::|public|Status:global.Microsoft.Agents.M365Copilot.Beta.Models.SnapshotJobStatus?
 Microsoft.Agents.M365Copilot.Beta.Models.configurationSnapshotJob::|public|TenantId:string
 Microsoft.Agents.M365Copilot.Beta.Models.configurationSnapshotJob::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationSnapshotJob
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplate-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplate::|public|CreatedBy:global.Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplate::|public|CreatedDateTime:DateTimeOffset?
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplate::|public|Description:string
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplate::|public|DisplayName:string
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplate::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplate::|public|LastModifiedBy:global.Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplate::|public|LastModifiedDateTime:DateTimeOffset?
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplate::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplate::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplate::|public|TenantId:string
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplate::|public|Versions:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplateVersion>
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplate::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplate
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion::|public|Baseline:global.Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationBaseline
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion::|public|CreatedBy:global.Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion::|public|CreatedDateTime:DateTimeOffset?
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion::|public|ReferencedExternalMonitors:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ExternalTenantMonitors>
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion::|public|ReferencedInternalMonitors:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationMonitor>
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion::|public|TemplateId:string
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion::|public|Version:string
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplateVersion
+Microsoft.Agents.M365Copilot.Beta.Models.configurationTemplateVersion~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Beta.Models.configurationUri::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.configurationUri::|public|AppliesToSingleSignOnMode:string
 Microsoft.Agents.M365Copilot.Beta.Models.configurationUri::|public|constructor():void
@@ -14566,6 +14681,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.copilotPackage::|public|ManifestId:stri
 Microsoft.Agents.M365Copilot.Beta.Models.copilotPackage::|public|ManifestVersion:string
 Microsoft.Agents.M365Copilot.Beta.Models.copilotPackage::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.copilotPackage::|public|OwnerId:string
+Microsoft.Agents.M365Copilot.Beta.Models.copilotPackage::|public|Owners:List<global.Microsoft.Agents.M365Copilot.Beta.Models.PackageAccessEntity>
 Microsoft.Agents.M365Copilot.Beta.Models.copilotPackage::|public|Platform:string
 Microsoft.Agents.M365Copilot.Beta.Models.copilotPackage::|public|Publisher:string
 Microsoft.Agents.M365Copilot.Beta.Models.copilotPackage::|public|RequestStatus:global.Microsoft.Agents.M365Copilot.Beta.Models.CopilotPackageRequestStatus?
@@ -14868,6 +14984,22 @@ Microsoft.Agents.M365Copilot.Beta.Models.costManagementAlertThreshold::|public|S
 Microsoft.Agents.M365Copilot.Beta.Models.costManagementAlertThreshold::|public|Value:double?
 Microsoft.Agents.M365Copilot.Beta.Models.costManagementAlertThreshold::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.CostManagementAlertThreshold
 Microsoft.Agents.M365Copilot.Beta.Models.costManagementAlertThreshold~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrument::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrument::|public|BillingRegion:string
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrument::|public|BillingResourceGroup:string
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrument::|public|BillingResourceId:string
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrument::|public|BillingSubscriptionId:string
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrument::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrument::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrument::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrument::|public|ProvisioningStatus:global.Microsoft.Agents.M365Copilot.Beta.Models.CostManagementBillingInstrumentProvisioningStatus?
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrument::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrument::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.CostManagementBillingInstrument
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrumentProvisioningStatus::0000-succeeded
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrumentProvisioningStatus::0001-inProgress
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrumentProvisioningStatus::0002-failed
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrumentProvisioningStatus::0003-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingInstrument~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingMethods::0000-notSpecified
 Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingMethods::0001-prepaidCredits
 Microsoft.Agents.M365Copilot.Beta.Models.costManagementBillingMethods::0002-payAsYouGo
@@ -17721,6 +17853,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.deviceEnrollmentPlatformRestriction::|p
 Microsoft.Agents.M365Copilot.Beta.Models.deviceEnrollmentPlatformRestriction::|public|BlockedSkus:List<string>
 Microsoft.Agents.M365Copilot.Beta.Models.deviceEnrollmentPlatformRestriction::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.deviceEnrollmentPlatformRestriction::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.deviceEnrollmentPlatformRestriction::|public|IsServerEnrollmentBlocked:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.deviceEnrollmentPlatformRestriction::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.deviceEnrollmentPlatformRestriction::|public|OsMaximumVersion:string
 Microsoft.Agents.M365Copilot.Beta.Models.deviceEnrollmentPlatformRestriction::|public|OsMinimumVersion:string
@@ -19043,6 +19176,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationPolicyTemp
 Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationPolicyTemplate::|public|SettingTemplates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationSettingTemplate>
 Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationPolicyTemplate::|public|Technologies:global.Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationTechnologies?
 Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationPolicyTemplate::|public|TemplateFamily:global.Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationTemplateFamily?
+Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationPolicyTemplate::|public|TemplatePublisher:string
 Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationPolicyTemplate::|public|Version:int?
 Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationPolicyTemplate::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationPolicyTemplate
 Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationPolicyTemplateReference::|public|AdditionalData:IDictionary<string, object>
@@ -19407,6 +19541,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationTemplateFa
 Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationTemplateFamily::0016-companyPortal
 Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationTemplateFamily::0017-windowsRecoveryAndRemediationConfiguration
 Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationTemplateFamily::0018-maintenanceWindows
+Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationTemplateFamily::0019-endpointSecurityShieldingExclusions
 Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationWindowsSettingApplicability-->global.Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationSettingApplicability
 Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationWindowsSettingApplicability::|public|ConfigurationServiceProviderVersion:string
 Microsoft.Agents.M365Copilot.Beta.Models.deviceManagementConfigurationWindowsSettingApplicability::|public|constructor():void
@@ -21122,6 +21257,10 @@ Microsoft.Agents.M365Copilot.Beta.Models.eBookInstallSummary::|public|NotInstall
 Microsoft.Agents.M365Copilot.Beta.Models.eBookInstallSummary::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.eBookInstallSummary::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.eBookInstallSummary::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.EBookInstallSummary
+Microsoft.Agents.M365Copilot.Beta.Models.eccCurve::0000-p256
+Microsoft.Agents.M365Copilot.Beta.Models.eccCurve::0001-p384
+Microsoft.Agents.M365Copilot.Beta.Models.eccCurve::0002-p521
+Microsoft.Agents.M365Copilot.Beta.Models.eccCurve::0003-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.edge-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
 Microsoft.Agents.M365Copilot.Beta.Models.edge::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Agents.M365Copilot.Beta.Models.edge::|public|InternetExplorerMode:global.Microsoft.Agents.M365Copilot.Beta.Models.InternetExplorerMode
@@ -22995,7 +23134,22 @@ Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.entityTypeAndIds:
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.entityTypeAndIds::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.entityTypeAndIds::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.EntityTypeAndIds
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.entityTypeAndIds~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanConfiguration::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanConfiguration::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanConfiguration::|public|EnabledDateTime:DateTimeOffset?
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanConfiguration::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanConfiguration::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanConfiguration::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanConfiguration::|public|Status:global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.PremiumPlanStatus?
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanConfiguration::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.PremiumPlanConfiguration
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanConfiguration~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanStatus::0000-disabled
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanStatus::0001-enabled
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanStatus::0002-protectionPaused
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanStatus::0003-billingStopped
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.premiumPlanStatus::0004-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recovery-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recovery::|public|Configuration:global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryConfiguration
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recovery::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recovery::|public|Jobs:List<global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryJobBase>
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recovery::|public|OdataType:string
@@ -23015,6 +23169,13 @@ Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryChangeObj
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryChangeObjectBase::|public|RecoveryAction:global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryAction?
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryChangeObjectBase::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryChangeObjectBase::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryChangeObjectBase
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryConfiguration-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryConfiguration::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryConfiguration::|public|LastModifiedDateTime:DateTimeOffset?
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryConfiguration::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryConfiguration::|public|PremiumPlan:global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.PremiumPlanConfiguration
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryConfiguration::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryConfiguration::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryConfiguration
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryJob-->global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryJobBase
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryJob::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryJob::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -23031,6 +23192,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryJobBase::
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryJobBase::|public|JobStartDateTime:DateTimeOffset?
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryJobBase::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryJobBase::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryJobBase::|public|ServicePlan:global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.SnapshotTier?
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryJobBase::|public|Status:global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryStatus?
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryJobBase::|public|TargetStateDateTime:DateTimeOffset?
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.recoveryJobBase::|public|TotalChangedLinksCalculated:int?
@@ -23091,8 +23253,12 @@ Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.snapshot::|public
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.snapshot::|public|RecoveryJobs:List<global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryJob>
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.snapshot::|public|RecoveryPreviewJobs:List<global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryPreviewJob>
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.snapshot::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.snapshot::|public|ServicePlan:global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.SnapshotTier?
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.snapshot::|public|TotalChangedObjects:int?
 Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.snapshot::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.Snapshot
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.snapshotTier::0000-basic
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.snapshotTier::0001-premium
+Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.snapshotTier::0002-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.enumeratedAccountsWithAccess-->global.Microsoft.Agents.M365Copilot.Beta.Models.AccountsWithAccess
 Microsoft.Agents.M365Copilot.Beta.Models.enumeratedAccountsWithAccess::|public|Accounts:List<global.Microsoft.Agents.M365Copilot.Beta.Models.AuthorizationSystem>
 Microsoft.Agents.M365Copilot.Beta.Models.enumeratedAccountsWithAccess::|public|constructor():void
@@ -24217,6 +24383,15 @@ Microsoft.Agents.M365Copilot.Beta.Models.externalSponsors::|static|public|Create
 Microsoft.Agents.M365Copilot.Beta.Models.externalSystemAccessMethods::0000-direct
 Microsoft.Agents.M365Copilot.Beta.Models.externalSystemAccessMethods::0001-roleChaining
 Microsoft.Agents.M365Copilot.Beta.Models.externalSystemAccessMethods::0002-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.externalTenantMonitors::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.externalTenantMonitors::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.externalTenantMonitors::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.externalTenantMonitors::|public|Monitors:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationMonitor>
+Microsoft.Agents.M365Copilot.Beta.Models.externalTenantMonitors::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.externalTenantMonitors::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.externalTenantMonitors::|public|TenantId:string
+Microsoft.Agents.M365Copilot.Beta.Models.externalTenantMonitors::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ExternalTenantMonitors
+Microsoft.Agents.M365Copilot.Beta.Models.externalTenantMonitors~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Beta.Models.externalTokenBasedSapIagConnectionInfo-->global.Microsoft.Agents.M365Copilot.Beta.Models.ConnectionInfo
 Microsoft.Agents.M365Copilot.Beta.Models.externalTokenBasedSapIagConnectionInfo::|public|AccessTokenUrl:string
 Microsoft.Agents.M365Copilot.Beta.Models.externalTokenBasedSapIagConnectionInfo::|public|ClientId:string
@@ -24325,6 +24500,11 @@ Microsoft.Agents.M365Copilot.Beta.Models.featureTargetType::0001-administrativeU
 Microsoft.Agents.M365Copilot.Beta.Models.featureTargetType::0002-role
 Microsoft.Agents.M365Copilot.Beta.Models.featureTargetType::0003-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.featureTarget~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.featureToggleState::0000-enabled
+Microsoft.Agents.M365Copilot.Beta.Models.featureToggleState::0001-disabled
+Microsoft.Agents.M365Copilot.Beta.Models.featureToggleState::0002-reportOnly
+Microsoft.Agents.M365Copilot.Beta.Models.featureToggleState::0003-notConfigured
+Microsoft.Agents.M365Copilot.Beta.Models.featureToggleState::0004-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.featureType::0000-registration
 Microsoft.Agents.M365Copilot.Beta.Models.featureType::0001-reset
 Microsoft.Agents.M365Copilot.Beta.Models.featureType::0002-unknownFutureValue
@@ -26129,6 +26309,8 @@ Microsoft.Agents.M365Copilot.Beta.Models.hardwarePasswordInfo::|public|SerialNum
 Microsoft.Agents.M365Copilot.Beta.Models.hardwarePasswordInfo::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.HardwarePasswordInfo
 Microsoft.Agents.M365Copilot.Beta.Models.hashAlgorithms::0000-sha1
 Microsoft.Agents.M365Copilot.Beta.Models.hashAlgorithms::0001-sha2
+Microsoft.Agents.M365Copilot.Beta.Models.hashAlgorithms::0002-sha384
+Microsoft.Agents.M365Copilot.Beta.Models.hashAlgorithms::0003-sha512
 Microsoft.Agents.M365Copilot.Beta.Models.hashes::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.hashes::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.hashes::|public|Crc32Hash:string
@@ -28576,6 +28758,9 @@ Microsoft.Agents.M365Copilot.Beta.Models.installState::0002-failed
 Microsoft.Agents.M365Copilot.Beta.Models.installState::0003-notInstalled
 Microsoft.Agents.M365Copilot.Beta.Models.installState::0004-uninstallFailed
 Microsoft.Agents.M365Copilot.Beta.Models.installState::0005-unknown
+Microsoft.Agents.M365Copilot.Beta.Models.instanceMode::0000-multiInstance
+Microsoft.Agents.M365Copilot.Beta.Models.instanceMode::0001-singleInstance
+Microsoft.Agents.M365Copilot.Beta.Models.instanceMode::0002-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.institutionData::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.institutionData::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.institutionData::|public|Description:string
@@ -28808,39 +28993,16 @@ Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0003-azureSubsc
 Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0004-azureIdentityId
 Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0005-keyword
 Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0006-unknownFutureValue
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessage-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessage::|public|AgentTurnId:string
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessage::|public|Author:global.Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessageAuthor
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessage::|public|Content:string
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessage::|public|CreatedDateTime:DateTimeOffset?
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessage::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessage::|public|Kind:global.Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessageType?
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessage::|public|OdataType:string
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessage::|public|Role:global.Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessageRole?
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessage::|public|SequenceId:string
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessage::|public|Serialize(writer:ISerializationWriter):void
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessage::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessage
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageAuthor::|public|AdditionalData:IDictionary<string, object>
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageAuthor::|public|constructor():void
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageAuthor::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageAuthor::|public|Key:string
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageAuthor::|public|OdataType:string
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageAuthor::|public|Role:global.Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessageRole?
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageAuthor::|public|Serialize(writer:ISerializationWriter):void
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageAuthor::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessageAuthor
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageAuthor~~>IAdditionalDataHolder; IParsable
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageRole::0000-user
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageRole::0001-agent
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageRole::0002-system
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageRole::0003-tool
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageRole::0004-unknownFutureValue
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageType::0000-userMessage
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageType::0001-agentMessage
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageType::0002-toolRequest
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageType::0003-toolOutput
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageType::0004-permissionRequest
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageType::0005-permissionResponse
-Microsoft.Agents.M365Copilot.Beta.Models.investigationMessageType::0006-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0007-defenderTriageAlertId
+Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0008-entraUserId
+Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0009-target
+Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0010-targetExclusions
+Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0011-breakGlassExclusions
+Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0012-attackCategory
+Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0013-actionApproval
+Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0014-codeAnalysis
+Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0015-authentication
+Microsoft.Agents.M365Copilot.Beta.Models.investigationInputType::0016-customHeader
 Microsoft.Agents.M365Copilot.Beta.Models.investigationOutput-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
 Microsoft.Agents.M365Copilot.Beta.Models.investigationOutput::|public|Content:byte[]
 Microsoft.Agents.M365Copilot.Beta.Models.investigationOutput::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -28868,7 +29030,6 @@ Microsoft.Agents.M365Copilot.Beta.Models.investigationSession::|public|GetFieldD
 Microsoft.Agents.M365Copilot.Beta.Models.investigationSession::|public|InitiatedBy:global.Microsoft.Agents.M365Copilot.Beta.Models.InvestigationIdentitySet
 Microsoft.Agents.M365Copilot.Beta.Models.investigationSession::|public|Inputs:List<global.Microsoft.Agents.M365Copilot.Beta.Models.InvestigationInput>
 Microsoft.Agents.M365Copilot.Beta.Models.investigationSession::|public|LastModifiedDateTime:DateTimeOffset?
-Microsoft.Agents.M365Copilot.Beta.Models.investigationSession::|public|Messages:List<global.Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessage>
 Microsoft.Agents.M365Copilot.Beta.Models.investigationSession::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.investigationSession::|public|Outputs:List<global.Microsoft.Agents.M365Copilot.Beta.Models.InvestigationOutput>
 Microsoft.Agents.M365Copilot.Beta.Models.investigationSession::|public|PlaybookDefinition:global.Microsoft.Agents.M365Copilot.Beta.Models.PlaybookDefinition
@@ -29680,6 +29841,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.iosPkcsCertificateProfile::|public|Cert
 Microsoft.Agents.M365Copilot.Beta.Models.iosPkcsCertificateProfile::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.iosPkcsCertificateProfile::|public|CustomSubjectAlternativeNames:List<global.Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>
 Microsoft.Agents.M365Copilot.Beta.Models.iosPkcsCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.iosPkcsCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.iosPkcsCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
 Microsoft.Agents.M365Copilot.Beta.Models.iosPkcsCertificateProfile::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.iosPkcsCertificateProfile::|public|Serialize(writer:ISerializationWriter):void
@@ -29700,8 +29862,11 @@ Microsoft.Agents.M365Copilot.Beta.Models.iosScepCertificateProfile-->global.Micr
 Microsoft.Agents.M365Copilot.Beta.Models.iosScepCertificateProfile::|public|CertificateStore:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateStore?
 Microsoft.Agents.M365Copilot.Beta.Models.iosScepCertificateProfile::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.iosScepCertificateProfile::|public|CustomSubjectAlternativeNames:List<global.Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>
+Microsoft.Agents.M365Copilot.Beta.Models.iosScepCertificateProfile::|public|EccCurve:global.Microsoft.Agents.M365Copilot.Beta.Models.EccCurve?
 Microsoft.Agents.M365Copilot.Beta.Models.iosScepCertificateProfile::|public|ExtendedKeyUsages:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ExtendedKeyUsage>
 Microsoft.Agents.M365Copilot.Beta.Models.iosScepCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.iosScepCertificateProfile::|public|HashAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.HashAlgorithms?
+Microsoft.Agents.M365Copilot.Beta.Models.iosScepCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.iosScepCertificateProfile::|public|KeySize:global.Microsoft.Agents.M365Copilot.Beta.Models.KeySize?
 Microsoft.Agents.M365Copilot.Beta.Models.iosScepCertificateProfile::|public|KeyUsage:global.Microsoft.Agents.M365Copilot.Beta.Models.KeyUsages?
 Microsoft.Agents.M365Copilot.Beta.Models.iosScepCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
@@ -30483,6 +30648,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.keyRealValuePair::|static|public|Create
 Microsoft.Agents.M365Copilot.Beta.Models.keySize::0000-size1024
 Microsoft.Agents.M365Copilot.Beta.Models.keySize::0001-size2048
 Microsoft.Agents.M365Copilot.Beta.Models.keySize::0002-size4096
+Microsoft.Agents.M365Copilot.Beta.Models.keySize::0003-size3072
 Microsoft.Agents.M365Copilot.Beta.Models.keyStorageProviderOption::0000-useTpmKspOtherwiseUseSoftwareKsp
 Microsoft.Agents.M365Copilot.Beta.Models.keyStorageProviderOption::0001-useTpmKspOtherwiseFail
 Microsoft.Agents.M365Copilot.Beta.Models.keyStorageProviderOption::0002-usePassportForWorkKspOtherwiseFail
@@ -30752,6 +30918,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.lifecyclePolicyComplianceState::0000-co
 Microsoft.Agents.M365Copilot.Beta.Models.lifecyclePolicyComplianceState::0001-warning
 Microsoft.Agents.M365Copilot.Beta.Models.lifecyclePolicyComplianceState::0002-warningNotify
 Microsoft.Agents.M365Copilot.Beta.Models.lifecyclePolicyComplianceState::0003-nonCompliant
+Microsoft.Agents.M365Copilot.Beta.Models.lifecyclePolicyComplianceState::0004-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.limitedCostManagementQuantity-->global.Microsoft.Agents.M365Copilot.Beta.Models.CostManagementQuantity
 Microsoft.Agents.M365Copilot.Beta.Models.limitedCostManagementQuantity::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.limitedCostManagementQuantity::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -31698,6 +31865,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.macOSPkcsCertificateProfile::|public|co
 Microsoft.Agents.M365Copilot.Beta.Models.macOSPkcsCertificateProfile::|public|CustomSubjectAlternativeNames:List<global.Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>
 Microsoft.Agents.M365Copilot.Beta.Models.macOSPkcsCertificateProfile::|public|DeploymentChannel:global.Microsoft.Agents.M365Copilot.Beta.Models.AppleDeploymentChannel?
 Microsoft.Agents.M365Copilot.Beta.Models.macOSPkcsCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.macOSPkcsCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.macOSPkcsCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
 Microsoft.Agents.M365Copilot.Beta.Models.macOSPkcsCertificateProfile::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.macOSPkcsCertificateProfile::|public|Serialize(writer:ISerializationWriter):void
@@ -31771,9 +31939,11 @@ Microsoft.Agents.M365Copilot.Beta.Models.macOSScepCertificateProfile::|public|Ce
 Microsoft.Agents.M365Copilot.Beta.Models.macOSScepCertificateProfile::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.macOSScepCertificateProfile::|public|CustomSubjectAlternativeNames:List<global.Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>
 Microsoft.Agents.M365Copilot.Beta.Models.macOSScepCertificateProfile::|public|DeploymentChannel:global.Microsoft.Agents.M365Copilot.Beta.Models.AppleDeploymentChannel?
+Microsoft.Agents.M365Copilot.Beta.Models.macOSScepCertificateProfile::|public|EccCurve:global.Microsoft.Agents.M365Copilot.Beta.Models.EccCurve?
 Microsoft.Agents.M365Copilot.Beta.Models.macOSScepCertificateProfile::|public|ExtendedKeyUsages:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ExtendedKeyUsage>
 Microsoft.Agents.M365Copilot.Beta.Models.macOSScepCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Agents.M365Copilot.Beta.Models.macOSScepCertificateProfile::|public|HashAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.HashAlgorithms?
+Microsoft.Agents.M365Copilot.Beta.Models.macOSScepCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.macOSScepCertificateProfile::|public|KeySize:global.Microsoft.Agents.M365Copilot.Beta.Models.KeySize?
 Microsoft.Agents.M365Copilot.Beta.Models.macOSScepCertificateProfile::|public|KeyUsage:global.Microsoft.Agents.M365Copilot.Beta.Models.KeyUsages?
 Microsoft.Agents.M365Copilot.Beta.Models.macOSScepCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
@@ -35053,9 +35223,27 @@ Microsoft.Agents.M365Copilot.Beta.Models.microsoftTunnelSite::|public|UpgradeWin
 Microsoft.Agents.M365Copilot.Beta.Models.microsoftTunnelSite::|public|UpgradeWindowStartTime:Time?
 Microsoft.Agents.M365Copilot.Beta.Models.microsoftTunnelSite::|public|UpgradeWindowUtcOffsetInMinutes:int?
 Microsoft.Agents.M365Copilot.Beta.Models.microsoftTunnelSite::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.MicrosoftTunnelSite
+Microsoft.Agents.M365Copilot.Beta.Models.migrationDetails::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.migrationDetails::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.migrationDetails::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.migrationDetails::|public|MigratedAtDateTime:DateTimeOffset?
+Microsoft.Agents.M365Copilot.Beta.Models.migrationDetails::|public|MigrationReason:global.Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageMigrationReason?
+Microsoft.Agents.M365Copilot.Beta.Models.migrationDetails::|public|MigrationSource:global.Microsoft.Agents.M365Copilot.Beta.Models.MigrationSource
+Microsoft.Agents.M365Copilot.Beta.Models.migrationDetails::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.migrationDetails::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.migrationDetails::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.MigrationDetails
+Microsoft.Agents.M365Copilot.Beta.Models.migrationDetails~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Beta.Models.migrationMode::0000-inProgress
 Microsoft.Agents.M365Copilot.Beta.Models.migrationMode::0001-completed
 Microsoft.Agents.M365Copilot.Beta.Models.migrationMode::0002-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.migrationSource::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.migrationSource::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.migrationSource::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.migrationSource::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.migrationSource::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.migrationSource::|public|TenantId:string
+Microsoft.Agents.M365Copilot.Beta.Models.migrationSource::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.MigrationSource
+Microsoft.Agents.M365Copilot.Beta.Models.migrationSource~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Beta.Models.migrationsRoot-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
 Microsoft.Agents.M365Copilot.Beta.Models.migrationsRoot::|public|CrossTenantMigrationJobs:List<global.Microsoft.Agents.M365Copilot.Beta.Models.CrossTenantMigrationJob>
 Microsoft.Agents.M365Copilot.Beta.Models.migrationsRoot::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -35547,7 +35735,8 @@ Microsoft.Agents.M365Copilot.Beta.Models.modifiedProperty::|public|Serialize(wri
 Microsoft.Agents.M365Copilot.Beta.Models.modifiedProperty::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ModifiedProperty
 Microsoft.Agents.M365Copilot.Beta.Models.modifiedProperty~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Beta.Models.monitorMode::0000-monitorOnly
-Microsoft.Agents.M365Copilot.Beta.Models.monitorMode::0001-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.monitorMode::0001-applyOnce
+Microsoft.Agents.M365Copilot.Beta.Models.monitorMode::0002-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.monitorRunStatus::0000-successful
 Microsoft.Agents.M365Copilot.Beta.Models.monitorRunStatus::0001-partiallySuccessful
 Microsoft.Agents.M365Copilot.Beta.Models.monitorRunStatus::0002-failed
@@ -36401,6 +36590,12 @@ Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.httpMethod::0006-connect
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.httpMethod::0007-patch
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.httpMethod::0008-trace
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.httpMethod::0009-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.httpRequestMethod::0000-get
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.httpRequestMethod::0001-post
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.httpRequestMethod::0002-patch
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.httpRequestMethod::0003-put
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.httpRequestMethod::0004-delete
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.httpRequestMethod::0005-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.ikeEncryption::0000-aes128
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.ikeEncryption::0001-aes192
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.ikeEncryption::0002-aes256
@@ -36571,6 +36766,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.networkAccessRoot::|publi
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.networkAccessRoot::|public|ThreatIntelligencePolicies:List<global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.ThreatIntelligencePolicy>
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.networkAccessRoot::|public|Tls:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.TlsTermination
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.networkAccessRoot::|public|TlsInspectionPolicies:List<global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.TlsInspectionPolicy>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.networkAccessRoot::|public|WebFilteringPolicies:List<global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringPolicy>
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.networkAccessRoot::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.NetworkAccessRoot
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.networkAccessTraffic::|public|Action:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.FilteringPolicyAction?
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.networkAccessTraffic::|public|AdditionalData:IDictionary<string, object>
@@ -36959,6 +37155,9 @@ Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.securityRuleStatus::0000-
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.securityRuleStatus::0001-disabled
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.securityRuleStatus::0002-reportOnly
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.securityRuleStatus::0003-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.sessionType::0000-user
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.sessionType::0001-agent
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.sessionType::0002-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.settings-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.settings::|public|ConditionalAccess:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.ConditionalAccessSettings
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.settings::|public|CrossTenantAccess:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.CrossTenantAccessSettings
@@ -37223,6 +37422,113 @@ Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webCategoryFilteringRule:
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webCategoryFilteringRule::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webCategoryFilteringRule::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webCategoryFilteringRule::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebCategoryFilteringRule
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringAction::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringAction::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringAction::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringAction::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringAction::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringAction::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringAction
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringActionAllow-->global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringAction
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringActionAllow::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringActionAllow::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringActionAllow::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringActionAllow::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringActionAllow::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringActionAllow
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringActionBlock-->global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringAction
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringActionBlock::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringActionBlock::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringActionBlock::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringActionBlock::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringActionBlock::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringActionBlock
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringAction~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationMatching::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationMatching::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationMatching::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationMatching::|public|HttpRequestMethod:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.HttpRequestMethod?
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationMatching::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationMatching::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationMatching::|public|Targets:List<global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringDestinationTarget>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationMatching::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringDestinationMatching
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationMatching~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationTarget::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationTarget::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationTarget::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationTarget::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationTarget::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationTarget::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringDestinationTarget
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringDestinationTarget~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringMatchingConditions::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringMatchingConditions::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringMatchingConditions::|public|Destinations:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringDestinationMatching
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringMatchingConditions::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringMatchingConditions::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringMatchingConditions::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringMatchingConditions::|public|Sources:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringSourceMatching
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringMatchingConditions::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringMatchingConditions
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringMatchingConditions~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicy-->global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.Policy
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicy::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicy::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicy::|public|LastModifiedDateTime:DateTimeOffset?
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicy::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicy::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicy::|public|Settings:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringPolicySettings
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicy::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringPolicy
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicyLink-->global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.PolicyLink
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicyLink::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicyLink::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicyLink::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicyLink::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicyLink::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringPolicyLink
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicySettings::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicySettings::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicySettings::|public|DefaultAction:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringAction
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicySettings::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicySettings::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicySettings::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicySettings::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringPolicySettings
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringPolicySettings~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRule-->global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.PolicyRule
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRule::|public|Action:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringAction
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRule::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRule::|public|Description:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRule::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRule::|public|MatchingConditions:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringMatchingConditions
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRule::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRule::|public|Priority:long?
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRule::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRule::|public|Settings:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringRuleSettings
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRule::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringRule
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRuleSettings::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRuleSettings::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRuleSettings::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRuleSettings::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRuleSettings::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRuleSettings::|public|Status:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.SecurityRuleStatus?
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRuleSettings::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringRuleSettings
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringRuleSettings~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringSourceMatching::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringSourceMatching::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringSourceMatching::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringSourceMatching::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringSourceMatching::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringSourceMatching::|public|SessionType:global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.SessionType?
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringSourceMatching::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringSourceMatching
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringSourceMatching~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringUrlDestination-->global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringDestinationTarget
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringUrlDestination::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringUrlDestination::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringUrlDestination::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringUrlDestination::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringUrlDestination::|public|Values:List<string>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringUrlDestination::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringUrlDestination
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringWebCategoryDestination-->global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringDestinationTarget
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringWebCategoryDestination::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringWebCategoryDestination::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringWebCategoryDestination::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringWebCategoryDestination::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringWebCategoryDestination::|public|Values:List<string>
+Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.webFilteringWebCategoryDestination::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess.WebFilteringWebCategoryDestination
 Microsoft.Agents.M365Copilot.Beta.Models.networkConnection::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.networkConnection::|public|ApplicationName:string
 Microsoft.Agents.M365Copilot.Beta.Models.networkConnection::|public|constructor():void
@@ -41901,6 +42207,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.policyRoot::|public|AccessReviewPolicy:
 Microsoft.Agents.M365Copilot.Beta.Models.policyRoot::|public|ActivityBasedTimeoutPolicies:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ActivityBasedTimeoutPolicy>
 Microsoft.Agents.M365Copilot.Beta.Models.policyRoot::|public|AdminConsentRequestPolicy:global.Microsoft.Agents.M365Copilot.Beta.Models.AdminConsentRequestPolicy
 Microsoft.Agents.M365Copilot.Beta.Models.policyRoot::|public|AppManagementPolicies:List<global.Microsoft.Agents.M365Copilot.Beta.Models.AppManagementPolicy>
+Microsoft.Agents.M365Copilot.Beta.Models.policyRoot::|public|AuthenticationFeatureTogglePolicy:global.Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationFeatureTogglePolicy
 Microsoft.Agents.M365Copilot.Beta.Models.policyRoot::|public|AuthenticationFlowsPolicy:global.Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationFlowsPolicy
 Microsoft.Agents.M365Copilot.Beta.Models.policyRoot::|public|AuthenticationMethodsPolicy:global.Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationMethodsPolicy
 Microsoft.Agents.M365Copilot.Beta.Models.policyRoot::|public|AuthenticationStrengthPolicies:List<global.Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationStrengthPolicy>
@@ -42167,6 +42474,8 @@ Microsoft.Agents.M365Copilot.Beta.Models.printer::|public|HasPhysicalDevice:bool
 Microsoft.Agents.M365Copilot.Beta.Models.printer::|public|IsShared:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.printer::|public|LastSeenDateTime:DateTimeOffset?
 Microsoft.Agents.M365Copilot.Beta.Models.printer::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.printer::|public|PrinterProvidedReleaseSupport:global.Microsoft.Agents.M365Copilot.Beta.Models.PrinterProvidedReleaseSupport
+Microsoft.Agents.M365Copilot.Beta.Models.printer::|public|PullPrintPrinters:List<global.Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter>
 Microsoft.Agents.M365Copilot.Beta.Models.printer::|public|RegisteredDateTime:DateTimeOffset?
 Microsoft.Agents.M365Copilot.Beta.Models.printer::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.printer::|public|Share:global.Microsoft.Agents.M365Copilot.Beta.Models.PrinterShare
@@ -43195,6 +43504,15 @@ Microsoft.Agents.M365Copilot.Beta.Models.printerProcessingStateReason::0031-deve
 Microsoft.Agents.M365Copilot.Beta.Models.printerProcessingStateReason::0032-developerEmpty
 Microsoft.Agents.M365Copilot.Beta.Models.printerProcessingStateReason::0033-interpreterResourceUnavailable
 Microsoft.Agents.M365Copilot.Beta.Models.printerProcessingStateReason::0034-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.printerProvidedReleaseSupport::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.printerProvidedReleaseSupport::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.printerProvidedReleaseSupport::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.printerProvidedReleaseSupport::|public|IsPullPrintEnabled:bool?
+Microsoft.Agents.M365Copilot.Beta.Models.printerProvidedReleaseSupport::|public|JobReleaseMethods:global.Microsoft.Agents.M365Copilot.Beta.Models.PrintJobReleaseMethods?
+Microsoft.Agents.M365Copilot.Beta.Models.printerProvidedReleaseSupport::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.printerProvidedReleaseSupport::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.printerProvidedReleaseSupport::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.PrinterProvidedReleaseSupport
+Microsoft.Agents.M365Copilot.Beta.Models.printerProvidedReleaseSupport~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Beta.Models.printerShare-->global.Microsoft.Agents.M365Copilot.Beta.Models.PrinterBase
 Microsoft.Agents.M365Copilot.Beta.Models.printerShare::|public|AllowAllUsers:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.printerShare::|public|AllowedGroups:List<global.Microsoft.Agents.M365Copilot.Beta.Models.Group>
@@ -43202,8 +43520,10 @@ Microsoft.Agents.M365Copilot.Beta.Models.printerShare::|public|AllowedUsers:List
 Microsoft.Agents.M365Copilot.Beta.Models.printerShare::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.printerShare::|public|CreatedDateTime:DateTimeOffset?
 Microsoft.Agents.M365Copilot.Beta.Models.printerShare::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.printerShare::|public|HoldJobsForSecureRelease:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.printerShare::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.printerShare::|public|Printer:global.Microsoft.Agents.M365Copilot.Beta.Models.Printer
+Microsoft.Agents.M365Copilot.Beta.Models.printerShare::|public|PullPrintPrinter:global.Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter
 Microsoft.Agents.M365Copilot.Beta.Models.printerShare::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.printerShare::|public|ViewPoint:global.Microsoft.Agents.M365Copilot.Beta.Models.PrinterShareViewpoint
 Microsoft.Agents.M365Copilot.Beta.Models.printerShare::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.PrinterShare
@@ -43310,6 +43630,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.printJob::|public|IsFetchable:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.printJob::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.printJob::|public|RedirectedFrom:string
 Microsoft.Agents.M365Copilot.Beta.Models.printJob::|public|RedirectedTo:string
+Microsoft.Agents.M365Copilot.Beta.Models.printJob::|public|ReleasedDateTime:DateTimeOffset?
 Microsoft.Agents.M365Copilot.Beta.Models.printJob::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.printJob::|public|Status:global.Microsoft.Agents.M365Copilot.Beta.Models.PrintJobStatus
 Microsoft.Agents.M365Copilot.Beta.Models.printJob::|public|Tasks:List<global.Microsoft.Agents.M365Copilot.Beta.Models.PrintTask>
@@ -43349,6 +43670,12 @@ Microsoft.Agents.M365Copilot.Beta.Models.printJobProcessingState::0005-completed
 Microsoft.Agents.M365Copilot.Beta.Models.printJobProcessingState::0006-canceled
 Microsoft.Agents.M365Copilot.Beta.Models.printJobProcessingState::0007-aborted
 Microsoft.Agents.M365Copilot.Beta.Models.printJobProcessingState::0008-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.printJobReleaseMethods::0000-none
+Microsoft.Agents.M365Copilot.Beta.Models.printJobReleaseMethods::0001-unknown
+Microsoft.Agents.M365Copilot.Beta.Models.printJobReleaseMethods::0002-badge
+Microsoft.Agents.M365Copilot.Beta.Models.printJobReleaseMethods::0003-biometrics
+Microsoft.Agents.M365Copilot.Beta.Models.printJobReleaseMethods::0004-usernamePassword
+Microsoft.Agents.M365Copilot.Beta.Models.printJobReleaseMethods::0005-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.printJobStateDetail::0000-uploadPending
 Microsoft.Agents.M365Copilot.Beta.Models.printJobStateDetail::0001-transforming
 Microsoft.Agents.M365Copilot.Beta.Models.printJobStateDetail::0002-completedSuccessfully
@@ -44635,6 +44962,23 @@ Microsoft.Agents.M365Copilot.Beta.Models.publishedResource::|public|PublishingTy
 Microsoft.Agents.M365Copilot.Beta.Models.publishedResource::|public|ResourceName:string
 Microsoft.Agents.M365Copilot.Beta.Models.publishedResource::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.publishedResource::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.PublishedResource
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinter-->global.Microsoft.Agents.M365Copilot.Beta.Models.PrinterBase
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinter::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinter::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinter::|public|IncludeAllPrinters:bool?
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinter::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinter::|public|Printers:List<global.Microsoft.Agents.M365Copilot.Beta.Models.Printer>
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinter::|public|RegisteredDateTime:DateTimeOffset?
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinter::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinter::|public|Shares:List<global.Microsoft.Agents.M365Copilot.Beta.Models.PrinterShare>
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinter::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinterCreateOperation-->global.Microsoft.Agents.M365Copilot.Beta.Models.PrintOperation
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinterCreateOperation::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinterCreateOperation::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinterCreateOperation::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinterCreateOperation::|public|PullPrintPrinter:global.Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinter
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinterCreateOperation::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.pullPrintPrinterCreateOperation::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinterCreateOperation
 Microsoft.Agents.M365Copilot.Beta.Models.purchaseInvoiceLine-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
 Microsoft.Agents.M365Copilot.Beta.Models.purchaseInvoiceLine::|public|Account:global.Microsoft.Agents.M365Copilot.Beta.Models.Account
 Microsoft.Agents.M365Copilot.Beta.Models.purchaseInvoiceLine::|public|AccountId:Guid?
@@ -46192,6 +46536,15 @@ Microsoft.Agents.M365Copilot.Beta.Models.resourceReference::|public|Type:string
 Microsoft.Agents.M365Copilot.Beta.Models.resourceReference::|public|WebUrl:string
 Microsoft.Agents.M365Copilot.Beta.Models.resourceReference::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ResourceReference
 Microsoft.Agents.M365Copilot.Beta.Models.resourceReference~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.resourceRoleRiskAnalysisResult::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.resourceRoleRiskAnalysisResult::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.resourceRoleRiskAnalysisResult::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.resourceRoleRiskAnalysisResult::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.resourceRoleRiskAnalysisResult::|public|ResourceRole:global.Microsoft.Agents.M365Copilot.Beta.Models.AccessPackageResourceRole
+Microsoft.Agents.M365Copilot.Beta.Models.resourceRoleRiskAnalysisResult::|public|RiskAnalysisResults:List<global.Microsoft.Agents.M365Copilot.Beta.Models.RiskAnalysisResult>
+Microsoft.Agents.M365Copilot.Beta.Models.resourceRoleRiskAnalysisResult::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.resourceRoleRiskAnalysisResult::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.ResourceRoleRiskAnalysisResult
+Microsoft.Agents.M365Copilot.Beta.Models.resourceRoleRiskAnalysisResult~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Beta.Models.resourceScopeType::0000-group
 Microsoft.Agents.M365Copilot.Beta.Models.resourceScopeType::0001-chat
 Microsoft.Agents.M365Copilot.Beta.Models.resourceScopeType::0002-tenant
@@ -46676,6 +47029,24 @@ Microsoft.Agents.M365Copilot.Beta.Models.riskAlert::|public|Severity:global.Micr
 Microsoft.Agents.M365Copilot.Beta.Models.riskAlert::|public|Source:string
 Microsoft.Agents.M365Copilot.Beta.Models.riskAlert::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.RiskAlert
 Microsoft.Agents.M365Copilot.Beta.Models.riskAlert~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisResult::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisResult::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisResult::|public|ExternalReferenceUrl:string
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisResult::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisResult::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisResult::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisResult::|public|Violations:List<global.Microsoft.Agents.M365Copilot.Beta.Models.RiskAnalysisViolation>
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisResult::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.RiskAnalysisResult
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisResult~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisViolation::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisViolation::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisViolation::|public|Description:string
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisViolation::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisViolation::|public|Level:string
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisViolation::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisViolation::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisViolation::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.RiskAnalysisViolation
+Microsoft.Agents.M365Copilot.Beta.Models.riskAnalysisViolation~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Beta.Models.riskDetail::0000-none
 Microsoft.Agents.M365Copilot.Beta.Models.riskDetail::0001-adminGeneratedTemporaryPassword
 Microsoft.Agents.M365Copilot.Beta.Models.riskDetail::0002-userPerformedSecuredPasswordChange
@@ -46752,6 +47123,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.riskLevel::0002-high
 Microsoft.Agents.M365Copilot.Beta.Models.riskLevel::0003-hidden
 Microsoft.Agents.M365Copilot.Beta.Models.riskLevel::0004-none
 Microsoft.Agents.M365Copilot.Beta.Models.riskLevel::0005-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.riskLevel::0006-notEvaluated
 Microsoft.Agents.M365Copilot.Beta.Models.riskProfile::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.riskProfile::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.riskProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -46800,6 +47172,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.riskyAgent-->global.Microsoft.Agents.M3
 Microsoft.Agents.M365Copilot.Beta.Models.riskyAgent::|public|AdditionalInfo:string
 Microsoft.Agents.M365Copilot.Beta.Models.riskyAgent::|public|AgentDisplayName:string
 Microsoft.Agents.M365Copilot.Beta.Models.riskyAgent::|public|AgentPlatform:string
+Microsoft.Agents.M365Copilot.Beta.Models.riskyAgent::|public|AgentTypeId:string
 Microsoft.Agents.M365Copilot.Beta.Models.riskyAgent::|public|AssociatedUserId:string
 Microsoft.Agents.M365Copilot.Beta.Models.riskyAgent::|public|BlastRadiusRisk:global.Microsoft.Agents.M365Copilot.Beta.Models.BlastRadiusRisk
 Microsoft.Agents.M365Copilot.Beta.Models.riskyAgent::|public|BlueprintId:string
@@ -49629,6 +50002,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement.incidentCase::|
 Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement.incidentCase::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement.incidentCase::|public|DataSensitivityLabels:List<string>
 Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement.incidentCase::|public|DataStreams:List<string>
+Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement.incidentCase::|public|Description:string
 Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement.incidentCase::|public|DetectionSources:List<string>
 Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement.incidentCase::|public|Determination:global.Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement.IncidentDetermination?
 Microsoft.Agents.M365Copilot.Beta.Models.Security.CaseManagement.incidentCase::|public|DueDateTime:DateTimeOffset?
@@ -52631,6 +53005,11 @@ Microsoft.Agents.M365Copilot.Beta.Models.Security.hrSignalAuditRecord::|public|G
 Microsoft.Agents.M365Copilot.Beta.Models.Security.hrSignalAuditRecord::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.Security.hrSignalAuditRecord::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.Security.hrSignalAuditRecord::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Security.HrSignalAuditRecord
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingFunctionType::0000-defenderBuiltinFunction
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingFunctionType::0001-logAnalyticsBuiltinFunction
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingFunctionType::0002-defenderSavedFunction
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingFunctionType::0003-logAnalyticsSavedFunction
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingFunctionType::0004-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingRuleErrorCode::0000-queryExecutionFailed
 Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingRuleErrorCode::0001-queryExecutionThrottling
 Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingRuleErrorCode::0002-queryExceededResultSize
@@ -52646,6 +53025,44 @@ Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingRuleRunStatus::0001-com
 Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingRuleRunStatus::0002-failed
 Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingRuleRunStatus::0003-partiallyFailed
 Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingRuleRunStatus::0004-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|Body:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|CreatedBy:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|Description:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|FunctionType:global.Microsoft.Agents.M365Copilot.Beta.Models.Security.HuntingFunctionType?
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|InputParameters:List<global.Microsoft.Agents.M365Copilot.Beta.Models.Security.HuntingSchemaFunctionParameter>
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|IsReadOnly:bool?
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|IsShared:bool?
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|LastModifiedBy:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|LastModifiedDateTime:DateTimeOffset?
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|Name:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|OutputColumns:List<global.Microsoft.Agents.M365Copilot.Beta.Models.Security.HuntingSchemaTableColumn>
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|Path:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|ResourceId:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSavedFunction::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Security.HuntingSavedFunction
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaFunctionParameter::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaFunctionParameter::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaFunctionParameter::|public|CslType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaFunctionParameter::|public|DefaultValue:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaFunctionParameter::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaFunctionParameter::|public|Name:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaFunctionParameter::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaFunctionParameter::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaFunctionParameter::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Security.HuntingSchemaFunctionParameter
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaFunctionParameter~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaTableColumn::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaTableColumn::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaTableColumn::|public|DataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaTableColumn::|public|Description:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaTableColumn::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaTableColumn::|public|Name:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaTableColumn::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaTableColumn::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaTableColumn::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.Security.HuntingSchemaTableColumn
+Microsoft.Agents.M365Copilot.Beta.Models.Security.huntingSchemaTableColumn~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Beta.Models.Security.hygieneEventRecord-->global.Microsoft.Agents.M365Copilot.Beta.Models.Security.AuditData
 Microsoft.Agents.M365Copilot.Beta.Models.Security.hygieneEventRecord::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.Security.hygieneEventRecord::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -57509,6 +57926,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.severity::0001-low
 Microsoft.Agents.M365Copilot.Beta.Models.severity::0002-medium
 Microsoft.Agents.M365Copilot.Beta.Models.severity::0003-high
 Microsoft.Agents.M365Copilot.Beta.Models.severity::0004-unknownFutureValue
+Microsoft.Agents.M365Copilot.Beta.Models.severity::0005-informational
 Microsoft.Agents.M365Copilot.Beta.Models.shareAction::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.shareAction::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.shareAction::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -58034,6 +58452,12 @@ Microsoft.Agents.M365Copilot.Beta.Models.sharingInvitation::|public|Serialize(wr
 Microsoft.Agents.M365Copilot.Beta.Models.sharingInvitation::|public|SignInRequired:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.sharingInvitation::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.SharingInvitation
 Microsoft.Agents.M365Copilot.Beta.Models.sharingInvitation~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.sharingLevelOfDetails::0000-unknown
+Microsoft.Agents.M365Copilot.Beta.Models.sharingLevelOfDetails::0001-none
+Microsoft.Agents.M365Copilot.Beta.Models.sharingLevelOfDetails::0002-availability
+Microsoft.Agents.M365Copilot.Beta.Models.sharingLevelOfDetails::0003-limited
+Microsoft.Agents.M365Copilot.Beta.Models.sharingLevelOfDetails::0004-full
+Microsoft.Agents.M365Copilot.Beta.Models.sharingLevelOfDetails::0005-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.sharingLink::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.sharingLink::|public|Application:global.Microsoft.Agents.M365Copilot.Beta.Models.Identity
 Microsoft.Agents.M365Copilot.Beta.Models.sharingLink::|public|ConfiguratorUrl:string
@@ -58940,6 +59364,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.specifiedCaptiveNetworkPlugins::|public
 Microsoft.Agents.M365Copilot.Beta.Models.specifiedCaptiveNetworkPlugins::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.SpecifiedCaptiveNetworkPlugins
 Microsoft.Agents.M365Copilot.Beta.Models.specifiedCaptiveNetworkPlugins~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Beta.Models.spendingPolicy-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
+Microsoft.Agents.M365Copilot.Beta.Models.spendingPolicy::|public|BillingInstrument:global.Microsoft.Agents.M365Copilot.Beta.Models.CostManagementBillingInstrument
 Microsoft.Agents.M365Copilot.Beta.Models.spendingPolicy::|public|BillingMethods:global.Microsoft.Agents.M365Copilot.Beta.Models.CostManagementBillingMethods?
 Microsoft.Agents.M365Copilot.Beta.Models.spendingPolicy::|public|CreatedBy:global.Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet
 Microsoft.Agents.M365Copilot.Beta.Models.spendingPolicy::|public|CreatedDateTime:DateTimeOffset?
@@ -65546,6 +65971,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.wiFiSecurityType::0004-wpa2Personal
 Microsoft.Agents.M365Copilot.Beta.Models.wiFiSecurityType::0005-wpa2Enterprise
 Microsoft.Agents.M365Copilot.Beta.Models.wiFiSecurityType::0006-unknownFutureValue
 Microsoft.Agents.M365Copilot.Beta.Models.wiFiSecurityType::0007-wpa3Personal
+Microsoft.Agents.M365Copilot.Beta.Models.wiFiSecurityType::0008-wpa3Enterprise192Bit
 Microsoft.Agents.M365Copilot.Beta.Models.win32CatalogApp-->global.Microsoft.Agents.M365Copilot.Beta.Models.Win32LobApp
 Microsoft.Agents.M365Copilot.Beta.Models.win32CatalogApp::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.win32CatalogApp::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -66699,6 +67125,7 @@ Microsoft.Agents.M365Copilot.Beta.Models.windows10PkcsCertificateProfile::|publi
 Microsoft.Agents.M365Copilot.Beta.Models.windows10PkcsCertificateProfile::|public|CustomSubjectAlternativeNames:List<global.Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>
 Microsoft.Agents.M365Copilot.Beta.Models.windows10PkcsCertificateProfile::|public|ExtendedKeyUsages:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ExtendedKeyUsage>
 Microsoft.Agents.M365Copilot.Beta.Models.windows10PkcsCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.windows10PkcsCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.windows10PkcsCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
 Microsoft.Agents.M365Copilot.Beta.Models.windows10PkcsCertificateProfile::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.windows10PkcsCertificateProfile::|public|Serialize(writer:ISerializationWriter):void
@@ -66933,8 +67360,10 @@ Microsoft.Agents.M365Copilot.Beta.Models.windows81GeneralConfiguration::|static|
 Microsoft.Agents.M365Copilot.Beta.Models.windows81SCEPCertificateProfile-->global.Microsoft.Agents.M365Copilot.Beta.Models.Windows81CertificateProfileBase
 Microsoft.Agents.M365Copilot.Beta.Models.windows81SCEPCertificateProfile::|public|CertificateStore:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateStore?
 Microsoft.Agents.M365Copilot.Beta.Models.windows81SCEPCertificateProfile::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.windows81SCEPCertificateProfile::|public|EccCurve:global.Microsoft.Agents.M365Copilot.Beta.Models.EccCurve?
 Microsoft.Agents.M365Copilot.Beta.Models.windows81SCEPCertificateProfile::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Agents.M365Copilot.Beta.Models.windows81SCEPCertificateProfile::|public|HashAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.HashAlgorithms?
+Microsoft.Agents.M365Copilot.Beta.Models.windows81SCEPCertificateProfile::|public|KeyAlgorithm:global.Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm?
 Microsoft.Agents.M365Copilot.Beta.Models.windows81SCEPCertificateProfile::|public|KeySize:global.Microsoft.Agents.M365Copilot.Beta.Models.KeySize?
 Microsoft.Agents.M365Copilot.Beta.Models.windows81SCEPCertificateProfile::|public|KeyUsage:global.Microsoft.Agents.M365Copilot.Beta.Models.KeyUsages?
 Microsoft.Agents.M365Copilot.Beta.Models.windows81SCEPCertificateProfile::|public|ManagedDeviceCertificateStates:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>
@@ -68241,6 +68670,13 @@ Microsoft.Agents.M365Copilot.Beta.Models.windowsMobileMSI::|public|ProductVersio
 Microsoft.Agents.M365Copilot.Beta.Models.windowsMobileMSI::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.windowsMobileMSI::|public|UseDeviceContext:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.windowsMobileMSI::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsMobileMSI
+Microsoft.Agents.M365Copilot.Beta.Models.windowsMsiProductCodeDiscovery-->global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsSoftwareDiscovery
+Microsoft.Agents.M365Copilot.Beta.Models.windowsMsiProductCodeDiscovery::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.windowsMsiProductCodeDiscovery::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.windowsMsiProductCodeDiscovery::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.windowsMsiProductCodeDiscovery::|public|ProductCode:string
+Microsoft.Agents.M365Copilot.Beta.Models.windowsMsiProductCodeDiscovery::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.windowsMsiProductCodeDiscovery::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsMsiProductCodeDiscovery
 Microsoft.Agents.M365Copilot.Beta.Models.windowsNetworkIsolationPolicy::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.windowsNetworkIsolationPolicy::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.windowsNetworkIsolationPolicy::|public|EnterpriseCloudResources:List<global.Microsoft.Agents.M365Copilot.Beta.Models.ProxiedDomain>
@@ -68256,6 +68692,13 @@ Microsoft.Agents.M365Copilot.Beta.Models.windowsNetworkIsolationPolicy::|public|
 Microsoft.Agents.M365Copilot.Beta.Models.windowsNetworkIsolationPolicy::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.windowsNetworkIsolationPolicy::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsNetworkIsolationPolicy
 Microsoft.Agents.M365Copilot.Beta.Models.windowsNetworkIsolationPolicy~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Beta.Models.windowsPackageFullNameDiscovery-->global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsSoftwareDiscovery
+Microsoft.Agents.M365Copilot.Beta.Models.windowsPackageFullNameDiscovery::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.windowsPackageFullNameDiscovery::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.windowsPackageFullNameDiscovery::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.windowsPackageFullNameDiscovery::|public|PackageFullName:string
+Microsoft.Agents.M365Copilot.Beta.Models.windowsPackageFullNameDiscovery::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.windowsPackageFullNameDiscovery::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsPackageFullNameDiscovery
 Microsoft.Agents.M365Copilot.Beta.Models.windowsPackageInformation::|public|AdditionalData:IDictionary<string, object>
 Microsoft.Agents.M365Copilot.Beta.Models.windowsPackageInformation::|public|ApplicableArchitecture:global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsArchitecture?
 Microsoft.Agents.M365Copilot.Beta.Models.windowsPackageInformation::|public|constructor():void
@@ -68628,6 +69071,13 @@ Microsoft.Agents.M365Copilot.Beta.Models.windowsRestoreDeviceEnrollmentConfigura
 Microsoft.Agents.M365Copilot.Beta.Models.windowsRestoreDeviceEnrollmentConfiguration::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Agents.M365Copilot.Beta.Models.windowsRestoreDeviceEnrollmentConfiguration::|public|State:global.Microsoft.Agents.M365Copilot.Beta.Models.Enablement?
 Microsoft.Agents.M365Copilot.Beta.Models.windowsRestoreDeviceEnrollmentConfiguration::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsRestoreDeviceEnrollmentConfiguration
+Microsoft.Agents.M365Copilot.Beta.Models.windowsRestrictedSoftware-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
+Microsoft.Agents.M365Copilot.Beta.Models.windowsRestrictedSoftware::|public|DiscoveryInstances:List<global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsSoftwareDiscovery>
+Microsoft.Agents.M365Copilot.Beta.Models.windowsRestrictedSoftware::|public|DisplayName:string
+Microsoft.Agents.M365Copilot.Beta.Models.windowsRestrictedSoftware::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.windowsRestrictedSoftware::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.windowsRestrictedSoftware::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.windowsRestrictedSoftware::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsRestrictedSoftware
 Microsoft.Agents.M365Copilot.Beta.Models.windowsSetting-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
 Microsoft.Agents.M365Copilot.Beta.Models.windowsSetting::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Agents.M365Copilot.Beta.Models.windowsSetting::|public|Instances:List<global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsSettingInstance>
@@ -68652,6 +69102,18 @@ Microsoft.Agents.M365Copilot.Beta.Models.windowsSettingType::0002-unknownFutureV
 Microsoft.Agents.M365Copilot.Beta.Models.windowsSModeConfiguration::0000-noRestriction
 Microsoft.Agents.M365Copilot.Beta.Models.windowsSModeConfiguration::0001-block
 Microsoft.Agents.M365Copilot.Beta.Models.windowsSModeConfiguration::0002-unlock
+Microsoft.Agents.M365Copilot.Beta.Models.windowsSoftwareCompliancePolicy-->global.Microsoft.Agents.M365Copilot.Beta.Models.DeviceCompliancePolicy
+Microsoft.Agents.M365Copilot.Beta.Models.windowsSoftwareCompliancePolicy::|public|constructor():void
+Microsoft.Agents.M365Copilot.Beta.Models.windowsSoftwareCompliancePolicy::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.windowsSoftwareCompliancePolicy::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.windowsSoftwareCompliancePolicy::|public|RestrictedSoftwareItems:List<global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsRestrictedSoftware>
+Microsoft.Agents.M365Copilot.Beta.Models.windowsSoftwareCompliancePolicy::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.windowsSoftwareCompliancePolicy::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsSoftwareCompliancePolicy
+Microsoft.Agents.M365Copilot.Beta.Models.windowsSoftwareDiscovery-->global.Microsoft.Agents.M365Copilot.Beta.Models.Entity
+Microsoft.Agents.M365Copilot.Beta.Models.windowsSoftwareDiscovery::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Beta.Models.windowsSoftwareDiscovery::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Beta.Models.windowsSoftwareDiscovery::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Beta.Models.windowsSoftwareDiscovery::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsSoftwareDiscovery
 Microsoft.Agents.M365Copilot.Beta.Models.windowsSpotlightEnablementSettings::0000-notConfigured
 Microsoft.Agents.M365Copilot.Beta.Models.windowsSpotlightEnablementSettings::0001-disabled
 Microsoft.Agents.M365Copilot.Beta.Models.windowsSpotlightEnablementSettings::0002-enabled
@@ -68726,6 +69188,8 @@ Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::
 Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|constructor():void
 Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|DeadlineForFeatureUpdatesInDays:int?
 Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|DeadlineForQualityUpdatesInDays:int?
+Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|DeadlineGracePeriodForFeatureUpdatesInDays:int?
+Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|DeadlineGracePeriodForQualityUpdatesInDays:int?
 Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|DeadlineGracePeriodInDays:int?
 Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|DeliveryOptimizationMode:global.Microsoft.Agents.M365Copilot.Beta.Models.WindowsDeliveryOptimizationMode?
 Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|DriversExcluded:bool?
@@ -68744,6 +69208,8 @@ Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::
 Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|MicrosoftUpdateServiceAllowed:bool?
 Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|PostponeRebootUntilAfterDeadline:bool?
+Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|PostponeRebootUntilAfterDeadlineForFeatureUpdates:global.Microsoft.Agents.M365Copilot.Beta.Models.Enablement?
+Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|PostponeRebootUntilAfterDeadlineForQualityUpdates:global.Microsoft.Agents.M365Copilot.Beta.Models.Enablement?
 Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|PrereleaseFeatures:global.Microsoft.Agents.M365Copilot.Beta.Models.PrereleaseFeatures?
 Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|QualityUpdatesDeferralPeriodInDays:int?
 Microsoft.Agents.M365Copilot.Beta.Models.windowsUpdateForBusinessConfiguration::|public|QualityUpdatesPaused:bool?

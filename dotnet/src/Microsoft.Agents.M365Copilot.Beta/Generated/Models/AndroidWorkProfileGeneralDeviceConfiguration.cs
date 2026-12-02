@@ -57,6 +57,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>Enable lockdown mode for always-on VPN.</summary>
         public bool? VpnEnableAlwaysOnLockdownMode { get; set; }
+        /// <summary>Indicates the authentication requirement for the user&apos;s Google Workspace account on an Android Work Profile device.</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.AndroidWorkProfileWorkAccountSetupConfigAuthenticationType? WorkAccountSetupConfigAuthenticationType { get; set; }
         /// <summary>An enum representing possible values for account use in work profile.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.AndroidWorkProfileAccountUse? WorkProfileAccountUse { get; set; }
         /// <summary>Indicates whether to allow installation of apps from unknown sources.</summary>
@@ -162,6 +164,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "securityRequireVerifyApps", n => { SecurityRequireVerifyApps = n.GetBoolValue(); } },
                 { "vpnAlwaysOnPackageIdentifier", n => { VpnAlwaysOnPackageIdentifier = n.GetStringValue(); } },
                 { "vpnEnableAlwaysOnLockdownMode", n => { VpnEnableAlwaysOnLockdownMode = n.GetBoolValue(); } },
+                { "workAccountSetupConfigAuthenticationType", n => { WorkAccountSetupConfigAuthenticationType = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AndroidWorkProfileWorkAccountSetupConfigAuthenticationType>(); } },
                 { "workProfileAccountUse", n => { WorkProfileAccountUse = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AndroidWorkProfileAccountUse>(); } },
                 { "workProfileAllowAppInstallsFromUnknownSources", n => { WorkProfileAllowAppInstallsFromUnknownSources = n.GetBoolValue(); } },
                 { "workProfileAllowWidgets", n => { WorkProfileAllowWidgets = n.GetBoolValue(); } },
@@ -220,6 +223,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteBoolValue("securityRequireVerifyApps", SecurityRequireVerifyApps);
             writer.WriteStringValue("vpnAlwaysOnPackageIdentifier", VpnAlwaysOnPackageIdentifier);
             writer.WriteBoolValue("vpnEnableAlwaysOnLockdownMode", VpnEnableAlwaysOnLockdownMode);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AndroidWorkProfileWorkAccountSetupConfigAuthenticationType>("workAccountSetupConfigAuthenticationType", WorkAccountSetupConfigAuthenticationType);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AndroidWorkProfileAccountUse>("workProfileAccountUse", WorkProfileAccountUse);
             writer.WriteBoolValue("workProfileAllowAppInstallsFromUnknownSources", WorkProfileAllowAppInstallsFromUnknownSources);
             writer.WriteBoolValue("workProfileAllowWidgets", WorkProfileAllowWidgets);

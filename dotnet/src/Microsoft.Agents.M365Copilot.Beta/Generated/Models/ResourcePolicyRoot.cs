@@ -12,7 +12,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     public partial class ResourcePolicyRoot : global::Microsoft.Agents.M365Copilot.Beta.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The assignments property</summary>
+        /// <summary>The policy assignments in the tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyAssignment>? Assignments { get; set; }
@@ -20,7 +20,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyAssignment> Assignments { get; set; }
 #endif
-        /// <summary>The builtInDefinitions property</summary>
+        /// <summary>The read-only Microsoft-authored policy definitions available to the tenant. Built-in definitions and their previous versions can&apos;t be created, updated, or deleted by callers.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyDefinition>? BuiltInDefinitions { get; set; }
@@ -28,7 +28,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyDefinition> BuiltInDefinitions { get; set; }
 #endif
-        /// <summary>The configuration property</summary>
+        /// <summary>The tenant-wide resource policy configuration singleton.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyConfiguration? Configuration { get; set; }
@@ -36,7 +36,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyConfiguration Configuration { get; set; }
 #endif
-        /// <summary>The definitions property</summary>
+        /// <summary>The customer-authored policy definitions.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyDefinition>? Definitions { get; set; }
@@ -44,7 +44,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyDefinition> Definitions { get; set; }
 #endif
-        /// <summary>The deletedItems property</summary>
+        /// <summary>The container for deleted definitions and assignments.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Agents.M365Copilot.Beta.Models.ResourcePolicyDeletableRoot? DeletedItems { get; set; }

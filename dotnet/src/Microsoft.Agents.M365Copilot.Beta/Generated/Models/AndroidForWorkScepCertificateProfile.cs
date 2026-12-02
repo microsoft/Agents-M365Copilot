@@ -23,9 +23,13 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName> CustomSubjectAlternativeNames { get; set; }
 #endif
+        /// <summary>Elliptic curve requested when keyAlgorithm is ecc. The property must be null for RSA certificates.</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.EccCurve? EccCurve { get; set; }
         /// <summary>Hash Algorithm Options.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.HashAlgorithms? HashAlgorithm { get; set; }
-        /// <summary>Key Size Options.</summary>
+        /// <summary>Key algorithm requested for the certificate. If omitted, the service uses RSA for backward compatibility. The value cannot be changed after creation.</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm? KeyAlgorithm { get; set; }
+        /// <summary>SCEP Key Size. Possible values are: size1024, size2048, size4096.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.KeySize? KeySize { get; set; }
         /// <summary>Key Usage Options.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.KeyUsages? KeyUsage { get; set; }
@@ -88,7 +92,9 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             {
                 { "certificateStore", n => { CertificateStore = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CertificateStore>(); } },
                 { "customSubjectAlternativeNames", n => { CustomSubjectAlternativeNames = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>(global::Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "eccCurve", n => { EccCurve = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EccCurve>(); } },
                 { "hashAlgorithm", n => { HashAlgorithm = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.HashAlgorithms>(); } },
+                { "keyAlgorithm", n => { KeyAlgorithm = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm>(); } },
                 { "keySize", n => { KeySize = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.KeySize>(); } },
                 { "keyUsage", n => { KeyUsage = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.KeyUsages>(); } },
                 { "managedDeviceCertificateStates", n => { ManagedDeviceCertificateStates = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>(global::Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -107,7 +113,9 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             base.Serialize(writer);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CertificateStore>("certificateStore", CertificateStore);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>("customSubjectAlternativeNames", CustomSubjectAlternativeNames);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EccCurve>("eccCurve", EccCurve);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.HashAlgorithms>("hashAlgorithm", HashAlgorithm);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm>("keyAlgorithm", KeyAlgorithm);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.KeySize>("keySize", KeySize);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.KeyUsages>("keyUsage", KeyUsage);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>("managedDeviceCertificateStates", ManagedDeviceCertificateStates);
