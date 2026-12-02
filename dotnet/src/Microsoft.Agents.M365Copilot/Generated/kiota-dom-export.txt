@@ -684,6 +684,7 @@ Microsoft.Agents.M365Copilot.Models.copilotPackage::|public|ManifestId:string
 Microsoft.Agents.M365Copilot.Models.copilotPackage::|public|ManifestVersion:string
 Microsoft.Agents.M365Copilot.Models.copilotPackage::|public|OdataType:string
 Microsoft.Agents.M365Copilot.Models.copilotPackage::|public|OwnerId:string
+Microsoft.Agents.M365Copilot.Models.copilotPackage::|public|Owners:List<global.Microsoft.Agents.M365Copilot.Models.PackageAccessEntity>
 Microsoft.Agents.M365Copilot.Models.copilotPackage::|public|Platform:string
 Microsoft.Agents.M365Copilot.Models.copilotPackage::|public|Publisher:string
 Microsoft.Agents.M365Copilot.Models.copilotPackage::|public|RequestStatus:global.Microsoft.Agents.M365Copilot.Models.CopilotPackageRequestStatus?
