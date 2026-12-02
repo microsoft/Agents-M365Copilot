@@ -98,6 +98,8 @@ class Application(DirectoryObject, Parsable):
     is_fallback_public_client: Optional[bool] = None
     # Indicates whether hard deletion protection is enabled for the application. When true, permanent deletion is blocked for seven days after soft deletion. The application can still be soft deleted and restored. Once enabled, protection can't be disabled or set to null. Enable protection on an existing application by using Update application; enabling it during creation isn't supported. Setting this property to true requires the Microsoft Entra Backup Administrator role. Nullable. Requires $select to retrieve. Supports $filter (eq).
     is_hard_delete_protection_enabled: Optional[bool] = None
+    # Specifies whether an agentIdentityBlueprint supports a single agent identity per tenant without an agent identity blueprint principal. Defaults to false. Immutable after creation, whether set to true or false. Not nullable. Supports $filter (eq) with the ConsistencyLevel: eventual header and $count=true.
+    is_single_instance: Optional[bool] = None
     # The collection of key credentials associated with the application. Not nullable. Supports $filter (eq, not, ge, le).
     key_credentials: Optional[list[KeyCredential]] = None
     # The main logo for the application. Not nullable.
@@ -134,7 +136,7 @@ class Application(DirectoryObject, Parsable):
     service_principal_lock_configuration: Optional[ServicePrincipalLockConfiguration] = None
     # Specifies the Microsoft accounts that are supported for the current application. The possible values are: AzureADMyOrg (default), AzureADMultipleOrgs, AzureADandPersonalMicrosoftAccount, and PersonalMicrosoftAccount. See more in the table. The value of this object also limits the number of permissions an app can request. For more information, see Limits on requested permissions per app. The value for this property has implications on other app object properties. As a result, if you change this property, you may need to change other properties first. For more information, see Validation differences for signInAudience.Supports $filter (eq, ne, not).
     sign_in_audience: Optional[str] = None
-    # The signInAudienceRestrictions property
+    # Specifies restrictions on the supported account types where signInAudience is AzureADMultipleOrgs. The value type determines the restrictions that can be applied:unrestrictedAudience: There are no additional restrictions on the supported account types allowed by signInAudience.allowedTenantsAudience: The application can only be used in the specified Entra tenants. Only supported when signInAudience is AzureADMultipleOrgs. Default is a value of type unrestrictedAudience. Requires $select to retrieve.
     sign_in_audience_restrictions: Optional[SignInAudienceRestrictionsBase] = None
     # Specifies settings for a single-page application, including sign out URLs and redirect URIs for authorization codes and access tokens.
     spa: Optional[SpaApplication] = None
@@ -277,6 +279,7 @@ class Application(DirectoryObject, Parsable):
             "isDisabled": lambda n : setattr(self, 'is_disabled', n.get_bool_value()),
             "isFallbackPublicClient": lambda n : setattr(self, 'is_fallback_public_client', n.get_bool_value()),
             "isHardDeleteProtectionEnabled": lambda n : setattr(self, 'is_hard_delete_protection_enabled', n.get_bool_value()),
+            "isSingleInstance": lambda n : setattr(self, 'is_single_instance', n.get_bool_value()),
             "keyCredentials": lambda n : setattr(self, 'key_credentials', n.get_collection_of_object_values(KeyCredential)),
             "logo": lambda n : setattr(self, 'logo', n.get_bytes_value()),
             "managerApplications": lambda n : setattr(self, 'manager_applications', n.get_collection_of_primitive_values(UUID)),
@@ -346,6 +349,7 @@ class Application(DirectoryObject, Parsable):
         writer.write_bool_value("isDisabled", self.is_disabled)
         writer.write_bool_value("isFallbackPublicClient", self.is_fallback_public_client)
         writer.write_bool_value("isHardDeleteProtectionEnabled", self.is_hard_delete_protection_enabled)
+        writer.write_bool_value("isSingleInstance", self.is_single_instance)
         writer.write_collection_of_object_values("keyCredentials", self.key_credentials)
         writer.write_bytes_value("logo", self.logo)
         writer.write_collection_of_primitive_values("managerApplications", self.manager_applications)

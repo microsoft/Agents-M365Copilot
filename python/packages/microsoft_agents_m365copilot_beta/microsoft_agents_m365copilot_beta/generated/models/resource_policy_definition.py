@@ -16,29 +16,29 @@ class ResourcePolicyDefinition(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # The assignments property
+    # The assignments for this definition. Read-only. Supports $expand.
     assignments: Optional[list[ResourcePolicyAssignment]] = None
     # The category property
     category: Optional[PolicyCategory] = None
-    # The createdDateTime property
+    # The date and time the object was created, in ISO 8601 format and UTC. Read-only. Supports $filter (le, gt).
     created_date_time: Optional[datetime.datetime] = None
-    # The deletedDateTime property
+    # The date and time the object was deleted, in ISO 8601 format and UTC. Null for an active object. Read-only.
     deleted_date_time: Optional[datetime.datetime] = None
-    # The description property
+    # The description extracted from the Rego policy metadata. Maximum length is 1,024 characters. Read-only.
     description: Optional[str] = None
-    # The displayName property
+    # The display name extracted from the Rego policy's metadata.title. Maximum length is 128 characters. Read-only.
     display_name: Optional[str] = None
-    # The lastModifiedDateTime property
+    # The date and time the object was last modified, in ISO 8601 format and UTC. Read-only. Supports $filter (le, gt).
     last_modified_date_time: Optional[datetime.datetime] = None
     # The OdataType property
     odata_type: Optional[str] = None
-    # The previousVersions property
+    # The previous versions of an active customer-authored or built-in definition. Read-only. Supports $expand.
     previous_versions: Optional[list[ResourcePolicyDefinitionVersion]] = None
-    # The rule property
+    # The Rego policy and its computed applicability information.
     rule: Optional[ResourcePolicyRule] = None
-    # The uniqueName property
+    # The immutable unique name and primary key, matching the name in the Rego package. Required in a JSON create request; derived from the package name in a plain-text create request. Must start with an ASCII letter, contain only ASCII letters, digits, or underscores, and have at most 128 characters. The prefixes microsoft and ms (including msft) and the exact names utils and input are reserved, regardless of case. Hyphens and non-ASCII characters aren't allowed.
     unique_name: Optional[str] = None
-    # The version property
+    # The three-part semantic version extracted from the Rego package name, such as 1.0.0 in package graph.requireapplicationname['1.0.0']. Read-only.
     version: Optional[str] = None
     
     @staticmethod

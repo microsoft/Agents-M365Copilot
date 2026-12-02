@@ -13,9 +13,9 @@ from .entity import Entity
 
 @dataclass
 class ResourcePolicyDeletableRoot(Entity, Parsable):
-    # The assignments property
+    # The deleted assignments retained for 30 days, during which they can be restored.
     assignments: Optional[list[ResourcePolicyAssignment]] = None
-    # The definitions property
+    # The deleted definitions retained for 30 days, during which they can be restored.
     definitions: Optional[list[ResourcePolicyDefinition]] = None
     # The OdataType property
     odata_type: Optional[str] = None

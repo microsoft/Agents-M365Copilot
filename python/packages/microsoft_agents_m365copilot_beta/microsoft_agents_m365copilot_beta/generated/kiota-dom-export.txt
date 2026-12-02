@@ -1978,6 +1978,8 @@ microsoft_agents_m365copilot_beta.generated.models.AccessPackageAssignmentReques
 microsoft_agents_m365copilot_beta.generated.models.AccessPackageAssignmentRequest::|public|request_status(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.AccessPackageAssignmentRequest::|public|request_type():str
 microsoft_agents_m365copilot_beta.generated.models.AccessPackageAssignmentRequest::|public|request_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.AccessPackageAssignmentRequest::|public|resource_role_risk_analysis_results():list[ResourceRoleRiskAnalysisResult]
+microsoft_agents_m365copilot_beta.generated.models.AccessPackageAssignmentRequest::|public|resource_role_risk_analysis_results(value:list[ResourceRoleRiskAnalysisResult]):None
 microsoft_agents_m365copilot_beta.generated.models.AccessPackageAssignmentRequest::|public|schedule():RequestSchedule
 microsoft_agents_m365copilot_beta.generated.models.AccessPackageAssignmentRequest::|public|schedule(value:RequestSchedule):None
 microsoft_agents_m365copilot_beta.generated.models.AccessPackageAssignmentRequest::|public|serialize(writer:SerializationWriter):None
@@ -4023,16 +4025,22 @@ microsoft_agents_m365copilot_beta.generated.models.AgenticSecurityRoot::|static|
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity-->ServicePrincipal
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|agent_identity_blueprint_id():str
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|agent_identity_blueprint_id(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|client_id_metadata_document_url():str
+microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|client_id_metadata_document_url(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|communication_configuration():AgentCommunicationConfiguration
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|communication_configuration(value:AgentCommunicationConfiguration):None
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|created_date_time():datetime.datetime
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|created_date_time(value:datetime.datetime):None
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|has_client_id_metadata_document():bool
+microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|has_client_id_metadata_document(value:bool):None
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|inherited_app_role_assignments():list[AppRoleAssignment]
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|inherited_app_role_assignments(value:list[AppRoleAssignment]):None
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|inherited_oauth2_permission_grants():list[OAuth2PermissionGrant]
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|inherited_oauth2_permission_grants(value:list[OAuth2PermissionGrant]):None
+microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|instance_mode():InstanceMode
+microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|instance_mode(value:InstanceMode):None
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|lifecycle_policy_compliance_state():LifecyclePolicyComplianceState
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|lifecycle_policy_compliance_state(value:LifecyclePolicyComplianceState):None
 microsoft_agents_m365copilot_beta.generated.models.AgentIdentity::|public|lifecycle_policy_compliance_state_last_modified_date_time():datetime.datetime
@@ -4296,8 +4304,6 @@ microsoft_agents_m365copilot_beta.generated.models.AgentRun::|public|initiated_b
 microsoft_agents_m365copilot_beta.generated.models.AgentRun::|public|initiated_by(value:InvestigationIdentitySet):None
 microsoft_agents_m365copilot_beta.generated.models.AgentRun::|public|last_modified_date_time():datetime.datetime
 microsoft_agents_m365copilot_beta.generated.models.AgentRun::|public|last_modified_date_time(value:datetime.datetime):None
-microsoft_agents_m365copilot_beta.generated.models.AgentRun::|public|messages():list[InvestigationMessage]
-microsoft_agents_m365copilot_beta.generated.models.AgentRun::|public|messages(value:list[InvestigationMessage]):None
 microsoft_agents_m365copilot_beta.generated.models.AgentRun::|public|odata_type:str
 microsoft_agents_m365copilot_beta.generated.models.AgentRun::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.AgentRun::|public|started_date_time():datetime.datetime
@@ -5859,6 +5865,8 @@ microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerPkcsCertifi
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerPkcsCertificateProfile::|public|custom_subject_alternative_names():list[CustomSubjectAlternativeName]
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerPkcsCertificateProfile::|public|custom_subject_alternative_names(value:list[CustomSubjectAlternativeName]):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerPkcsCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerPkcsCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerPkcsCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerPkcsCertificateProfile::|public|managed_device_certificate_states():list[ManagedDeviceCertificateState]
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerPkcsCertificateProfile::|public|managed_device_certificate_states(value:list[ManagedDeviceCertificateState]):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerPkcsCertificateProfile::|public|odata_type:str
@@ -5893,9 +5901,13 @@ microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertifi
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertificateProfile::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertificateProfile::|public|custom_subject_alternative_names():list[CustomSubjectAlternativeName]
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertificateProfile::|public|custom_subject_alternative_names(value:list[CustomSubjectAlternativeName]):None
+microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertificateProfile::|public|ecc_curve():EccCurve
+microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertificateProfile::|public|ecc_curve(value:EccCurve):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertificateProfile::|public|hash_algorithm():HashAlgorithms
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertificateProfile::|public|hash_algorithm(value:HashAlgorithms):None
+microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertificateProfile::|public|key_size():KeySize
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertificateProfile::|public|key_size(value:KeySize):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerScepCertificateProfile::|public|key_usage():KeyUsages
@@ -6039,6 +6051,7 @@ microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerWiFiSecurit
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerWiFiSecurityType::0001-Wep
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerWiFiSecurityType::0002-WpaPersonal
 microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerWiFiSecurityType::0003-WpaEnterprise
+microsoft_agents_m365copilot_beta.generated.models.AndroidDeviceOwnerWiFiSecurityType::0004-Wpa3Enterprise192Bit
 microsoft_agents_m365copilot_beta.generated.models.AndroidEapType::0000-EapTls
 microsoft_agents_m365copilot_beta.generated.models.AndroidEapType::0001-EapTtls
 microsoft_agents_m365copilot_beta.generated.models.AndroidEapType::0002-Peap
@@ -6521,6 +6534,8 @@ microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkPkcsCertificate
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkPkcsCertificateProfile::|public|certification_authority_name(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkPkcsCertificateProfile::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkPkcsCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkPkcsCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkPkcsCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkPkcsCertificateProfile::|public|managed_device_certificate_states():list[ManagedDeviceCertificateState]
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkPkcsCertificateProfile::|public|managed_device_certificate_states(value:list[ManagedDeviceCertificateState]):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkPkcsCertificateProfile::|public|odata_type:str
@@ -6542,9 +6557,13 @@ microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificate
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificateProfile::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificateProfile::|public|custom_subject_alternative_names():list[CustomSubjectAlternativeName]
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificateProfile::|public|custom_subject_alternative_names(value:list[CustomSubjectAlternativeName]):None
+microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificateProfile::|public|ecc_curve():EccCurve
+microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificateProfile::|public|ecc_curve(value:EccCurve):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificateProfile::|public|hash_algorithm():HashAlgorithms
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificateProfile::|public|hash_algorithm(value:HashAlgorithms):None
+microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificateProfile::|public|key_size():KeySize
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificateProfile::|public|key_size(value:KeySize):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidForWorkScepCertificateProfile::|public|key_usage():KeyUsages
@@ -6931,6 +6950,8 @@ microsoft_agents_m365copilot_beta.generated.models.AndroidManagedStoreAccountEnt
 microsoft_agents_m365copilot_beta.generated.models.AndroidManagedStoreAccountEnterpriseSettings::|public|enrollment_target():AndroidManagedStoreAccountEnrollmentTarget
 microsoft_agents_m365copilot_beta.generated.models.AndroidManagedStoreAccountEnterpriseSettings::|public|enrollment_target(value:AndroidManagedStoreAccountEnrollmentTarget):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidManagedStoreAccountEnterpriseSettings::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.AndroidManagedStoreAccountEnterpriseSettings::|public|google_enterprise_id():str
+microsoft_agents_m365copilot_beta.generated.models.AndroidManagedStoreAccountEnterpriseSettings::|public|google_enterprise_id(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidManagedStoreAccountEnterpriseSettings::|public|last_app_sync_date_time():datetime.datetime
 microsoft_agents_m365copilot_beta.generated.models.AndroidManagedStoreAccountEnterpriseSettings::|public|last_app_sync_date_time(value:datetime.datetime):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidManagedStoreAccountEnterpriseSettings::|public|last_app_sync_status():AndroidManagedStoreAccountAppSyncStatus
@@ -7298,6 +7319,7 @@ microsoft_agents_m365copilot_beta.generated.models.AndroidWiFiSecurityType::0002
 microsoft_agents_m365copilot_beta.generated.models.AndroidWiFiSecurityType::0003-Wep
 microsoft_agents_m365copilot_beta.generated.models.AndroidWiFiSecurityType::0004-WpaPersonal
 microsoft_agents_m365copilot_beta.generated.models.AndroidWiFiSecurityType::0005-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.AndroidWiFiSecurityType::0006-Wpa3Enterprise192Bit
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileAccountUse::0000-AllowAllExceptGoogleAccounts
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileAccountUse::0001-BlockAll
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileAccountUse::0002-AllowAll
@@ -7487,6 +7509,8 @@ microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileGeneralDevi
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|vpn_always_on_package_identifier(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|vpn_enable_always_on_lockdown_mode():bool
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|vpn_enable_always_on_lockdown_mode(value:bool):None
+microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|work_account_setup_config_authentication_type():AndroidWorkProfileWorkAccountSetupConfigAuthenticationType
+microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|work_account_setup_config_authentication_type(value:AndroidWorkProfileWorkAccountSetupConfigAuthenticationType):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|work_profile_account_use():AndroidWorkProfileAccountUse
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|work_profile_account_use(value:AndroidWorkProfileAccountUse):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|work_profile_allow_app_installs_from_unknown_sources():bool
@@ -7583,6 +7607,8 @@ microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfilePkcsCertifi
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfilePkcsCertificateProfile::|public|custom_subject_alternative_names():list[CustomSubjectAlternativeName]
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfilePkcsCertificateProfile::|public|custom_subject_alternative_names(value:list[CustomSubjectAlternativeName]):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfilePkcsCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfilePkcsCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfilePkcsCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfilePkcsCertificateProfile::|public|managed_device_certificate_states():list[ManagedDeviceCertificateState]
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfilePkcsCertificateProfile::|public|managed_device_certificate_states(value:list[ManagedDeviceCertificateState]):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfilePkcsCertificateProfile::|public|odata_type:str
@@ -7606,9 +7632,13 @@ microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertifi
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertificateProfile::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertificateProfile::|public|custom_subject_alternative_names():list[CustomSubjectAlternativeName]
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertificateProfile::|public|custom_subject_alternative_names(value:list[CustomSubjectAlternativeName]):None
+microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertificateProfile::|public|ecc_curve():EccCurve
+microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertificateProfile::|public|ecc_curve(value:EccCurve):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertificateProfile::|public|hash_algorithm():HashAlgorithms
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertificateProfile::|public|hash_algorithm(value:HashAlgorithms):None
+microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertificateProfile::|public|key_size():KeySize
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertificateProfile::|public|key_size(value:KeySize):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileScepCertificateProfile::|public|key_usage():KeyUsages
@@ -7710,6 +7740,9 @@ microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileWiFiConfigu
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileWiFiConfiguration::|public|wi_fi_security_type():AndroidWiFiSecurityType
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileWiFiConfiguration::|public|wi_fi_security_type(value:AndroidWiFiSecurityType):None
 microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileWiFiConfiguration::|static|public|create_from_discriminator_value(parse_node:ParseNode):AndroidWorkProfileWiFiConfiguration
+microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileWorkAccountSetupConfigAuthenticationType::0000-NotEnforced
+microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileWorkAccountSetupConfigAuthenticationType::0001-GoogleAuthenticated
+microsoft_agents_m365copilot_beta.generated.models.AndroidWorkProfileWorkAccountSetupConfigAuthenticationType::0002-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.AnonymousCalendarSharingFreeBusyDetail-->M365CapabilityBase
 microsoft_agents_m365copilot_beta.generated.models.AnonymousCalendarSharingFreeBusyDetail::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.AnonymousCalendarSharingFreeBusyDetail::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
@@ -7854,6 +7887,8 @@ microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerPkcsCertificat
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerPkcsCertificateProfile::|public|custom_subject_alternative_names():list[CustomSubjectAlternativeName]
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerPkcsCertificateProfile::|public|custom_subject_alternative_names(value:list[CustomSubjectAlternativeName]):None
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerPkcsCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerPkcsCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerPkcsCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerPkcsCertificateProfile::|public|managed_device_certificate_states():list[ManagedDeviceCertificateState]
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerPkcsCertificateProfile::|public|managed_device_certificate_states(value:list[ManagedDeviceCertificateState]):None
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerPkcsCertificateProfile::|public|odata_type:str
@@ -7869,9 +7904,13 @@ microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificat
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificateProfile::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificateProfile::|public|custom_subject_alternative_names():list[CustomSubjectAlternativeName]
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificateProfile::|public|custom_subject_alternative_names(value:list[CustomSubjectAlternativeName]):None
+microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificateProfile::|public|ecc_curve():EccCurve
+microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificateProfile::|public|ecc_curve(value:EccCurve):None
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificateProfile::|public|hash_algorithm():HashAlgorithms
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificateProfile::|public|hash_algorithm(value:HashAlgorithms):None
+microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificateProfile::|public|key_size():KeySize
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificateProfile::|public|key_size(value:KeySize):None
 microsoft_agents_m365copilot_beta.generated.models.AospDeviceOwnerScepCertificateProfile::|public|key_usage():KeyUsages
@@ -8470,6 +8509,8 @@ microsoft_agents_m365copilot_beta.generated.models.Application::|public|is_fallb
 microsoft_agents_m365copilot_beta.generated.models.Application::|public|is_fallback_public_client(value:bool):None
 microsoft_agents_m365copilot_beta.generated.models.Application::|public|is_hard_delete_protection_enabled():bool
 microsoft_agents_m365copilot_beta.generated.models.Application::|public|is_hard_delete_protection_enabled(value:bool):None
+microsoft_agents_m365copilot_beta.generated.models.Application::|public|is_single_instance():bool
+microsoft_agents_m365copilot_beta.generated.models.Application::|public|is_single_instance(value:bool):None
 microsoft_agents_m365copilot_beta.generated.models.Application::|public|key_credentials():list[KeyCredential]
 microsoft_agents_m365copilot_beta.generated.models.Application::|public|key_credentials(value:list[KeyCredential]):None
 microsoft_agents_m365copilot_beta.generated.models.Application::|public|logo():bytes
@@ -8619,6 +8660,7 @@ microsoft_agents_m365copilot_beta.generated.models.ApplicationPermissionsRequire
 microsoft_agents_m365copilot_beta.generated.models.ApplicationPermissionType::0000-Role
 microsoft_agents_m365copilot_beta.generated.models.ApplicationPermissionType::0001-Scope
 microsoft_agents_m365copilot_beta.generated.models.ApplicationPermissionType::0002-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.ApplicationPermissionType::0003-EntraRole
 microsoft_agents_m365copilot_beta.generated.models.ApplicationResourcePermission::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.ApplicationResourcePermission::|public|additional_data(value:dict[str, Any]):None
 microsoft_agents_m365copilot_beta.generated.models.ApplicationResourcePermission::|public|constructor():None
@@ -9063,6 +9105,7 @@ microsoft_agents_m365copilot_beta.generated.models.AppliedConditionalAccessPolic
 microsoft_agents_m365copilot_beta.generated.models.AppliedConditionalAccessPolicyResult::0009-ReportOnlyInterrupted
 microsoft_agents_m365copilot_beta.generated.models.AppliedConditionalAccessPolicyResult::0010-NotAppliedAllAppsExclusion
 microsoft_agents_m365copilot_beta.generated.models.AppliedConditionalAccessPolicyResult::0011-ReportOnlyNotAppliedAllAppsExclusion
+microsoft_agents_m365copilot_beta.generated.models.AppliedConditionalAccessPolicyResult::0012-NotEnoughInformation
 microsoft_agents_m365copilot_beta.generated.models.AppliedConditionalAccessPolicy~~>AdditionalDataHolder; Parsable
 microsoft_agents_m365copilot_beta.generated.models.AppListItem::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.AppListItem::|public|additional_data(value:dict[str, Any]):None
@@ -10727,6 +10770,14 @@ microsoft_agents_m365copilot_beta.generated.models.AuthenticationFailureReasonCo
 microsoft_agents_m365copilot_beta.generated.models.AuthenticationFailureReasonCode::0005-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.AuthenticationFailureReasonCode::0006-UserError
 microsoft_agents_m365copilot_beta.generated.models.AuthenticationFailureReasonCode::0007-ConfigError
+microsoft_agents_m365copilot_beta.generated.models.AuthenticationFeatureTogglePolicy-->Entity
+microsoft_agents_m365copilot_beta.generated.models.AuthenticationFeatureTogglePolicy::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.AuthenticationFeatureTogglePolicy::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.AuthenticationFeatureTogglePolicy::|public|kerberos_channel_binding():FeatureToggleState
+microsoft_agents_m365copilot_beta.generated.models.AuthenticationFeatureTogglePolicy::|public|kerberos_channel_binding(value:FeatureToggleState):None
+microsoft_agents_m365copilot_beta.generated.models.AuthenticationFeatureTogglePolicy::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.AuthenticationFeatureTogglePolicy::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.AuthenticationFeatureTogglePolicy::|static|public|create_from_discriminator_value(parse_node:ParseNode):AuthenticationFeatureTogglePolicy
 microsoft_agents_m365copilot_beta.generated.models.AuthenticationFlowsPolicy-->Entity
 microsoft_agents_m365copilot_beta.generated.models.AuthenticationFlowsPolicy::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.AuthenticationFlowsPolicy::|public|description():str
@@ -12308,6 +12359,8 @@ microsoft_agents_m365copilot_beta.generated.models.BaselineResource::|public|pro
 microsoft_agents_m365copilot_beta.generated.models.BaselineResource::|public|properties(value:OpenComplexDictionaryType):None
 microsoft_agents_m365copilot_beta.generated.models.BaselineResource::|public|resource_type():str
 microsoft_agents_m365copilot_beta.generated.models.BaselineResource::|public|resource_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.BaselineResource::|public|resource_version():int
+microsoft_agents_m365copilot_beta.generated.models.BaselineResource::|public|resource_version(value:int):None
 microsoft_agents_m365copilot_beta.generated.models.BaselineResource::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.BaselineResource::|static|public|create_from_discriminator_value(parse_node:ParseNode):BaselineResource
 microsoft_agents_m365copilot_beta.generated.models.BaselineResource~~>AdditionalDataHolder; Parsable
@@ -13558,6 +13611,8 @@ microsoft_agents_m365copilot_beta.generated.models.Calendar::|public|odata_type:
 microsoft_agents_m365copilot_beta.generated.models.Calendar::|public|owner():EmailAddress
 microsoft_agents_m365copilot_beta.generated.models.Calendar::|public|owner(value:EmailAddress):None
 microsoft_agents_m365copilot_beta.generated.models.Calendar::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.Calendar::|public|sharing_level():SharingLevelOfDetails
+microsoft_agents_m365copilot_beta.generated.models.Calendar::|public|sharing_level(value:SharingLevelOfDetails):None
 microsoft_agents_m365copilot_beta.generated.models.Calendar::|public|single_value_extended_properties():list[SingleValueLegacyExtendedProperty]
 microsoft_agents_m365copilot_beta.generated.models.Calendar::|public|single_value_extended_properties(value:list[SingleValueLegacyExtendedProperty]):None
 microsoft_agents_m365copilot_beta.generated.models.Calendar::|static|public|create_from_discriminator_value(parse_node:ParseNode):Calendar
@@ -14839,6 +14894,10 @@ microsoft_agents_m365copilot_beta.generated.models.CertificateIssuanceStates::00
 microsoft_agents_m365copilot_beta.generated.models.CertificateIssuanceStates::0020-Deleted
 microsoft_agents_m365copilot_beta.generated.models.CertificateIssuanceStates::0021-RenewalRequested
 microsoft_agents_m365copilot_beta.generated.models.CertificateIssuanceStates::0022-Requested
+microsoft_agents_m365copilot_beta.generated.models.CertificateProfileKeyAlgorithm::0000-Unknown
+microsoft_agents_m365copilot_beta.generated.models.CertificateProfileKeyAlgorithm::0001-Rsa
+microsoft_agents_m365copilot_beta.generated.models.CertificateProfileKeyAlgorithm::0002-Ecc
+microsoft_agents_m365copilot_beta.generated.models.CertificateProfileKeyAlgorithm::0003-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.CertificateRevocationStatus::0000-None_
 microsoft_agents_m365copilot_beta.generated.models.CertificateRevocationStatus::0001-Pending
 microsoft_agents_m365copilot_beta.generated.models.CertificateRevocationStatus::0002-Issued
@@ -15135,6 +15194,8 @@ microsoft_agents_m365copilot_beta.generated.models.ChassisType::0006-Tablet
 microsoft_agents_m365copilot_beta.generated.models.ChassisType::0007-MobileOther
 microsoft_agents_m365copilot_beta.generated.models.ChassisType::0008-MobileUnknown
 microsoft_agents_m365copilot_beta.generated.models.Chat-->Entity
+microsoft_agents_m365copilot_beta.generated.models.Chat::|public|channel_migration_details():ChatToChannelMigrationDetails
+microsoft_agents_m365copilot_beta.generated.models.Chat::|public|channel_migration_details(value:ChatToChannelMigrationDetails):None
 microsoft_agents_m365copilot_beta.generated.models.Chat::|public|chat_type():ChatType
 microsoft_agents_m365copilot_beta.generated.models.Chat::|public|chat_type(value:ChatType):None
 microsoft_agents_m365copilot_beta.generated.models.Chat::|public|constructor():None
@@ -15246,8 +15307,6 @@ microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|event_de
 microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|from_():ChatMessageFromIdentitySet
 microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|from_(value:ChatMessageFromIdentitySet):None
 microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
-microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|has_replies():bool
-microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|has_replies(value:bool):None
 microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|hosted_contents():list[ChatMessageHostedContent]
 microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|hosted_contents(value:list[ChatMessageHostedContent]):None
 microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|importance():ChatMessageImportance
@@ -15264,6 +15323,8 @@ microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|message_
 microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|message_history(value:list[ChatMessageHistoryItem]):None
 microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|message_type():ChatMessageType
 microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|message_type(value:ChatMessageType):None
+microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|migration_details():MigrationDetails
+microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|migration_details(value:MigrationDetails):None
 microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|odata_type:str
 microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|on_behalf_of():ChatMessageFromIdentitySet
 microsoft_agents_m365copilot_beta.generated.models.ChatMessage::|public|on_behalf_of(value:ChatMessageFromIdentitySet):None
@@ -15436,6 +15497,10 @@ microsoft_agents_m365copilot_beta.generated.models.ChatMessageMentionedIdentityS
 microsoft_agents_m365copilot_beta.generated.models.ChatMessageMentionedIdentitySet::|public|tag(value:TeamworkTagIdentity):None
 microsoft_agents_m365copilot_beta.generated.models.ChatMessageMentionedIdentitySet::|static|public|create_from_discriminator_value(parse_node:ParseNode):ChatMessageMentionedIdentitySet
 microsoft_agents_m365copilot_beta.generated.models.ChatMessageMention~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.ChatMessageMigrationReason::0000-ChatToChannelConversion
+microsoft_agents_m365copilot_beta.generated.models.ChatMessageMigrationReason::0001-Import_
+microsoft_agents_m365copilot_beta.generated.models.ChatMessageMigrationReason::0002-MoveToChannel
+microsoft_agents_m365copilot_beta.generated.models.ChatMessageMigrationReason::0003-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.ChatMessagePolicyViolation::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.ChatMessagePolicyViolation::|public|additional_data(value:dict[str, Any]):None
 microsoft_agents_m365copilot_beta.generated.models.ChatMessagePolicyViolation::|public|constructor():None
@@ -15526,6 +15591,14 @@ microsoft_agents_m365copilot_beta.generated.models.ChatMessageType::0001-ChatEve
 microsoft_agents_m365copilot_beta.generated.models.ChatMessageType::0002-Typing
 microsoft_agents_m365copilot_beta.generated.models.ChatMessageType::0003-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.ChatMessageType::0004-SystemEventMessage
+microsoft_agents_m365copilot_beta.generated.models.ChatMigrationSource-->MigrationSource
+microsoft_agents_m365copilot_beta.generated.models.ChatMigrationSource::|public|chat_id():str
+microsoft_agents_m365copilot_beta.generated.models.ChatMigrationSource::|public|chat_id(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ChatMigrationSource::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.ChatMigrationSource::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.ChatMigrationSource::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.ChatMigrationSource::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.ChatMigrationSource::|static|public|create_from_discriminator_value(parse_node:ParseNode):ChatMigrationSource
 microsoft_agents_m365copilot_beta.generated.models.ChatReaction::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.ChatReaction::|public|additional_data(value:dict[str, Any]):None
 microsoft_agents_m365copilot_beta.generated.models.ChatReaction::|public|constructor():None
@@ -15562,6 +15635,35 @@ microsoft_agents_m365copilot_beta.generated.models.ChatRestrictions::|public|oda
 microsoft_agents_m365copilot_beta.generated.models.ChatRestrictions::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.ChatRestrictions::|static|public|create_from_discriminator_value(parse_node:ParseNode):ChatRestrictions
 microsoft_agents_m365copilot_beta.generated.models.ChatRestrictions~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|public|initiator():IdentitySet
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|public|initiator(value:IdentitySet):None
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|public|migrated_at_date_time():datetime.datetime
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|public|migrated_at_date_time(value:datetime.datetime):None
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|public|target_channel():ChannelIdentity
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|public|target_channel(value:ChannelIdentity):None
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails::|static|public|create_from_discriminator_value(parse_node:ParseNode):ChatToChannelMigrationDetails
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationDetails~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail-->EventMessageDetail
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail::|public|initiator():IdentitySet
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail::|public|initiator(value:IdentitySet):None
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail::|public|migrated_at_date_time():datetime.datetime
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail::|public|migrated_at_date_time(value:datetime.datetime):None
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail::|public|source_chat_id():str
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail::|public|source_chat_id(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail::|public|target_channel():ChannelIdentity
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail::|public|target_channel(value:ChannelIdentity):None
+microsoft_agents_m365copilot_beta.generated.models.ChatToChannelMigrationEventMessageDetail::|static|public|create_from_discriminator_value(parse_node:ParseNode):ChatToChannelMigrationEventMessageDetail
 microsoft_agents_m365copilot_beta.generated.models.ChatType::0000-OneOnOne
 microsoft_agents_m365copilot_beta.generated.models.ChatType::0001-Group
 microsoft_agents_m365copilot_beta.generated.models.ChatType::0002-Meeting
@@ -15806,6 +15908,20 @@ microsoft_agents_m365copilot_beta.generated.models.ClassificationError::|public|
 microsoft_agents_m365copilot_beta.generated.models.ClassificationError::|public|odata_type:str
 microsoft_agents_m365copilot_beta.generated.models.ClassificationError::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.ClassificationError::|static|public|create_from_discriminator_value(parse_node:ParseNode):ClassificationError
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingContentLocation-->SensitiveContentLocation
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingContentLocation::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingContentLocation::|public|context_text():str
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingContentLocation::|public|context_text(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingContentLocation::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingContentLocation::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingContentLocation::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingContentLocation::|static|public|create_from_discriminator_value(parse_node:ParseNode):ClassificationGradingContentLocation
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingJobResponse-->ClassificationJobResponse
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingJobResponse::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingJobResponse::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingJobResponse::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingJobResponse::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.ClassificationGradingJobResponse::|static|public|create_from_discriminator_value(parse_node:ParseNode):ClassificationGradingJobResponse
 microsoft_agents_m365copilot_beta.generated.models.ClassificationInnerError::|public|activity_id():str
 microsoft_agents_m365copilot_beta.generated.models.ClassificationInnerError::|public|activity_id(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.ClassificationInnerError::|public|additional_data():dict[str, Any]
@@ -17732,64 +17848,65 @@ microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHe
 microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0017-EndpointConnectivityCheckAzureADUrlNotAllowListed
 microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0018-EndpointConnectivityCheckLocaleUrlNotAllowListed
 microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0019-EndpointConnectivityCheckVMAgentEndPointCommunicationError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0020-EndpointConnectivityCheckUnknownError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0021-AzureAdDeviceSyncCheckDeviceNotFound
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0022-AzureAdDeviceSyncCheckLongSyncCircle
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0023-AzureAdDeviceSyncCheckConnectDisabled
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0024-AzureAdDeviceSyncCheckDurationExceeded
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0025-AzureAdDeviceSyncCheckScpNotConfigured
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0026-AzureAdDeviceSyncCheckTransientServiceError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0027-AzureAdDeviceSyncCheckUnknownError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0028-ResourceAvailabilityCheckNoSubnetIP
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0029-ResourceAvailabilityCheckSubscriptionDisabled
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0030-ResourceAvailabilityCheckAzurePolicyViolation
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0031-ResourceAvailabilityCheckSubscriptionNotFound
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0032-ResourceAvailabilityCheckSubscriptionTransferred
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0033-ResourceAvailabilityCheckGeneralSubscriptionError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0034-ResourceAvailabilityCheckUnsupportedVNetRegion
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0035-ResourceAvailabilityCheckResourceGroupInvalid
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0036-ResourceAvailabilityCheckVNetInvalid
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0037-ResourceAvailabilityCheckSubnetInvalid
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0038-ResourceAvailabilityCheckResourceGroupBeingDeleted
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0039-ResourceAvailabilityCheckVNetBeingMoved
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0040-ResourceAvailabilityCheckSubnetDelegationFailed
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0041-ResourceAvailabilityCheckSubnetWithExternalResources
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0042-ResourceAvailabilityCheckResourceGroupLockedForReadonly
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0043-ResourceAvailabilityCheckResourceGroupLockedForDelete
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0044-ResourceAvailabilityCheckNoIntuneReaderRoleError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0045-ResourceAvailabilityCheckIntuneDefaultWindowsRestrictionViolation
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0046-ResourceAvailabilityCheckIntuneCustomWindowsRestrictionViolation
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0047-ResourceAvailabilityCheckDeploymentQuotaLimitReached
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0048-ResourceAvailabilityCheckMissingRegistrationForLocation
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0049-ResourceAvailabilityCheckTransientServiceError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0050-ResourceAvailabilityCheckUnknownError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0051-PermissionCheckNoSubscriptionReaderRole
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0052-PermissionCheckNoResourceGroupOwnerRole
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0053-PermissionCheckNoVNetContributorRole
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0054-PermissionCheckNoResourceGroupNetworkContributorRole
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0055-PermissionCheckNoWindows365NetworkUserRole
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0056-PermissionCheckNoWindows365NetworkInterfaceContributorRole
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0057-PermissionCheckTransientServiceError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0058-PermissionCheckUnknownError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0059-KeyVaultSecretCheckAccessDenied
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0060-KeyVaultSecretCheckVaultNotReachable
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0061-KeyVaultSecretCheckNotFound
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0062-KeyVaultSecretCheckDisabled
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0063-KeyVaultSecretCheckExpired
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0064-KeyVaultSecretCheckEmptyValue
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0065-KeyVaultSecretCheckTransientServiceError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0066-KeyVaultSecretCheckUnknownError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0067-UdpConnectivityCheckStunUrlNotAllowListed
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0068-UdpConnectivityCheckTurnUrlNotAllowListed
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0069-UdpConnectivityCheckUrlsNotAllowListed
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0070-UdpConnectivityCheckUnknownError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0071-InternalServerErrorDeploymentCanceled
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0072-InternalServerErrorAllocateResourceFailed
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0073-InternalServerErrorVMDeploymentTimeout
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0074-InternalServerErrorUnableToRunDscScript
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0075-SsoCheckKerberosConfigurationError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0076-InternalServerUnknownError
-microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0077-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0020-EndpointConnectivityCheckAllEndpointChecksFailed
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0021-EndpointConnectivityCheckUnknownError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0022-AzureAdDeviceSyncCheckDeviceNotFound
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0023-AzureAdDeviceSyncCheckLongSyncCircle
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0024-AzureAdDeviceSyncCheckConnectDisabled
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0025-AzureAdDeviceSyncCheckDurationExceeded
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0026-AzureAdDeviceSyncCheckScpNotConfigured
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0027-AzureAdDeviceSyncCheckTransientServiceError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0028-AzureAdDeviceSyncCheckUnknownError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0029-ResourceAvailabilityCheckNoSubnetIP
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0030-ResourceAvailabilityCheckSubscriptionDisabled
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0031-ResourceAvailabilityCheckAzurePolicyViolation
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0032-ResourceAvailabilityCheckSubscriptionNotFound
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0033-ResourceAvailabilityCheckSubscriptionTransferred
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0034-ResourceAvailabilityCheckGeneralSubscriptionError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0035-ResourceAvailabilityCheckUnsupportedVNetRegion
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0036-ResourceAvailabilityCheckResourceGroupInvalid
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0037-ResourceAvailabilityCheckVNetInvalid
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0038-ResourceAvailabilityCheckSubnetInvalid
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0039-ResourceAvailabilityCheckResourceGroupBeingDeleted
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0040-ResourceAvailabilityCheckVNetBeingMoved
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0041-ResourceAvailabilityCheckSubnetDelegationFailed
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0042-ResourceAvailabilityCheckSubnetWithExternalResources
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0043-ResourceAvailabilityCheckResourceGroupLockedForReadonly
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0044-ResourceAvailabilityCheckResourceGroupLockedForDelete
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0045-ResourceAvailabilityCheckNoIntuneReaderRoleError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0046-ResourceAvailabilityCheckIntuneDefaultWindowsRestrictionViolation
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0047-ResourceAvailabilityCheckIntuneCustomWindowsRestrictionViolation
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0048-ResourceAvailabilityCheckDeploymentQuotaLimitReached
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0049-ResourceAvailabilityCheckMissingRegistrationForLocation
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0050-ResourceAvailabilityCheckTransientServiceError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0051-ResourceAvailabilityCheckUnknownError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0052-PermissionCheckNoSubscriptionReaderRole
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0053-PermissionCheckNoResourceGroupOwnerRole
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0054-PermissionCheckNoVNetContributorRole
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0055-PermissionCheckNoResourceGroupNetworkContributorRole
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0056-PermissionCheckNoWindows365NetworkUserRole
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0057-PermissionCheckNoWindows365NetworkInterfaceContributorRole
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0058-PermissionCheckTransientServiceError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0059-PermissionCheckUnknownError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0060-KeyVaultSecretCheckAccessDenied
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0061-KeyVaultSecretCheckVaultNotReachable
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0062-KeyVaultSecretCheckNotFound
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0063-KeyVaultSecretCheckDisabled
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0064-KeyVaultSecretCheckExpired
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0065-KeyVaultSecretCheckEmptyValue
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0066-KeyVaultSecretCheckTransientServiceError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0067-KeyVaultSecretCheckUnknownError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0068-UdpConnectivityCheckStunUrlNotAllowListed
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0069-UdpConnectivityCheckTurnUrlNotAllowListed
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0070-UdpConnectivityCheckUrlsNotAllowListed
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0071-UdpConnectivityCheckUnknownError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0072-InternalServerErrorDeploymentCanceled
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0073-InternalServerErrorAllocateResourceFailed
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0074-InternalServerErrorVMDeploymentTimeout
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0075-InternalServerErrorUnableToRunDscScript
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0076-SsoCheckKerberosConfigurationError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0077-InternalServerUnknownError
+microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheckErrorType::0078-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionHealthCheck~~>AdditionalDataHolder; Parsable
 microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionStatus::0000-Pending
 microsoft_agents_m365copilot_beta.generated.models.CloudPcOnPremisesConnectionStatus::0001-Running
@@ -19336,6 +19453,7 @@ microsoft_agents_m365copilot_beta.generated.models.ConditionalAccessGrantControl
 microsoft_agents_m365copilot_beta.generated.models.ConditionalAccessGrantControl::0006-PasswordChange
 microsoft_agents_m365copilot_beta.generated.models.ConditionalAccessGrantControl::0007-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.ConditionalAccessGrantControl::0008-RiskRemediation
+microsoft_agents_m365copilot_beta.generated.models.ConditionalAccessGrantControl::0009-VerifiedID
 microsoft_agents_m365copilot_beta.generated.models.ConditionalAccessGrantControls::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.ConditionalAccessGrantControls::|public|additional_data(value:dict[str, Any]):None
 microsoft_agents_m365copilot_beta.generated.models.ConditionalAccessGrantControls::|public|authentication_strength():AuthenticationStrengthPolicy
@@ -19682,6 +19800,8 @@ microsoft_agents_m365copilot_beta.generated.models.ConfigurationDrift::|public|r
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationDrift::|public|resource_instance_identifier(value:OpenComplexDictionaryType):None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationDrift::|public|resource_type():str
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationDrift::|public|resource_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationDrift::|public|resource_version():int
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationDrift::|public|resource_version(value:int):None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationDrift::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationDrift::|public|status():DriftStatus
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationDrift::|public|status(value:DriftStatus):None
@@ -19699,6 +19819,8 @@ microsoft_agents_m365copilot_beta.generated.models.ConfigurationManagement::|pub
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationManagement::|public|configuration_snapshots(value:list[ConfigurationBaseline]):None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationManagement::|public|configuration_snapshot_jobs():list[ConfigurationSnapshotJob]
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationManagement::|public|configuration_snapshot_jobs(value:list[ConfigurationSnapshotJob]):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationManagement::|public|configuration_templates():list[ConfigurationTemplate]
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationManagement::|public|configuration_templates(value:list[ConfigurationTemplate]):None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationManagement::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationManagement::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationManagement::|public|odata_type:str
@@ -19814,9 +19936,15 @@ microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|odata_type:str
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|parameters():OpenComplexDictionaryType
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|parameters(value:OpenComplexDictionaryType):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|running_on_behalf_of():IdentitySet
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|running_on_behalf_of(value:IdentitySet):None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|status():MonitorStatus
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|status(value:MonitorStatus):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|template():ConfigurationTemplateVersion
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|template(value:ConfigurationTemplateVersion):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|template_owner_tenant_id():str
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|template_owner_tenant_id(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|tenant_id():str
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|public|tenant_id(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitor::|static|public|create_from_discriminator_value(parse_node:ParseNode):ConfigurationMonitor
@@ -19824,6 +19952,8 @@ microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitoringResult
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitoringResult::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitoringResult::|public|drifts_count():int
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitoringResult::|public|drifts_count(value:int):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitoringResult::|public|drifts_fixed():int
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitoringResult::|public|drifts_fixed(value:int):None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitoringResult::|public|error_details():list[ErrorDetail]
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitoringResult::|public|error_details(value:list[ErrorDetail]):None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationMonitoringResult::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
@@ -19866,6 +19996,51 @@ microsoft_agents_m365copilot_beta.generated.models.ConfigurationSnapshotJob::|pu
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationSnapshotJob::|public|tenant_id():str
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationSnapshotJob::|public|tenant_id(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationSnapshotJob::|static|public|create_from_discriminator_value(parse_node:ParseNode):ConfigurationSnapshotJob
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate-->Entity
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|created_by():IdentitySet
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|created_by(value:IdentitySet):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|created_date_time():datetime.datetime
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|created_date_time(value:datetime.datetime):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|description():str
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|description(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|display_name():str
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|display_name(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|last_modified_by():IdentitySet
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|last_modified_by(value:IdentitySet):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|last_modified_date_time():datetime.datetime
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|last_modified_date_time(value:datetime.datetime):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|tenant_id():str
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|tenant_id(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|versions():list[ConfigurationTemplateVersion]
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|public|versions(value:list[ConfigurationTemplateVersion]):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplate::|static|public|create_from_discriminator_value(parse_node:ParseNode):ConfigurationTemplate
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|baseline():ConfigurationBaseline
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|baseline(value:ConfigurationBaseline):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|created_by():IdentitySet
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|created_by(value:IdentitySet):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|created_date_time():datetime.datetime
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|created_date_time(value:datetime.datetime):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|referenced_external_monitors():list[ExternalTenantMonitors]
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|referenced_external_monitors(value:list[ExternalTenantMonitors]):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|referenced_internal_monitors():list[ConfigurationMonitor]
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|referenced_internal_monitors(value:list[ConfigurationMonitor]):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|template_id():str
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|template_id(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|version():str
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|public|version(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion::|static|public|create_from_discriminator_value(parse_node:ParseNode):ConfigurationTemplateVersion
+microsoft_agents_m365copilot_beta.generated.models.ConfigurationTemplateVersion~~>AdditionalDataHolder; Parsable
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationUri::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationUri::|public|additional_data(value:dict[str, Any]):None
 microsoft_agents_m365copilot_beta.generated.models.ConfigurationUri::|public|applies_to_single_sign_on_mode():str
@@ -20856,6 +21031,8 @@ microsoft_agents_m365copilot_beta.generated.models.CopilotPackage::|public|manif
 microsoft_agents_m365copilot_beta.generated.models.CopilotPackage::|public|manifest_version():str
 microsoft_agents_m365copilot_beta.generated.models.CopilotPackage::|public|manifest_version(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.CopilotPackage::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.CopilotPackage::|public|owners():list[PackageAccessEntity]
+microsoft_agents_m365copilot_beta.generated.models.CopilotPackage::|public|owners(value:list[PackageAccessEntity]):None
 microsoft_agents_m365copilot_beta.generated.models.CopilotPackage::|public|owner_id():str
 microsoft_agents_m365copilot_beta.generated.models.CopilotPackage::|public|owner_id(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.CopilotPackage::|public|platform():str
@@ -21284,6 +21461,29 @@ microsoft_agents_m365copilot_beta.generated.models.CostManagementAlertThreshold:
 microsoft_agents_m365copilot_beta.generated.models.CostManagementAlertThreshold::|public|value(value:float):None
 microsoft_agents_m365copilot_beta.generated.models.CostManagementAlertThreshold::|static|public|create_from_discriminator_value(parse_node:ParseNode):CostManagementAlertThreshold
 microsoft_agents_m365copilot_beta.generated.models.CostManagementAlertThreshold~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|billing_region():str
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|billing_region(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|billing_resource_group():str
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|billing_resource_group(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|billing_resource_id():str
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|billing_resource_id(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|billing_subscription_id():str
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|billing_subscription_id(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|provisioning_status():CostManagementBillingInstrumentProvisioningStatus
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|provisioning_status(value:CostManagementBillingInstrumentProvisioningStatus):None
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument::|static|public|create_from_discriminator_value(parse_node:ParseNode):CostManagementBillingInstrument
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrumentProvisioningStatus::0000-Succeeded
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrumentProvisioningStatus::0001-InProgress
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrumentProvisioningStatus::0002-Failed
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrumentProvisioningStatus::0003-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingInstrument~~>AdditionalDataHolder; Parsable
 microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingMethods::0000-NotSpecified
 microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingMethods::0001-PrepaidCredits
 microsoft_agents_m365copilot_beta.generated.models.CostManagementBillingMethods::0002-PayAsYouGo
@@ -25448,6 +25648,8 @@ microsoft_agents_m365copilot_beta.generated.models.DeviceEnrollmentPlatformRestr
 microsoft_agents_m365copilot_beta.generated.models.DeviceEnrollmentPlatformRestriction::|public|blocked_skus(value:list[str]):None
 microsoft_agents_m365copilot_beta.generated.models.DeviceEnrollmentPlatformRestriction::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.DeviceEnrollmentPlatformRestriction::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.DeviceEnrollmentPlatformRestriction::|public|is_server_enrollment_blocked():bool
+microsoft_agents_m365copilot_beta.generated.models.DeviceEnrollmentPlatformRestriction::|public|is_server_enrollment_blocked(value:bool):None
 microsoft_agents_m365copilot_beta.generated.models.DeviceEnrollmentPlatformRestriction::|public|odata_type():str
 microsoft_agents_m365copilot_beta.generated.models.DeviceEnrollmentPlatformRestriction::|public|odata_type(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.DeviceEnrollmentPlatformRestriction::|public|os_maximum_version():str
@@ -27439,6 +27641,8 @@ microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfiguration
 microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationPolicyTemplate::|public|technologies(value:DeviceManagementConfigurationTechnologies):None
 microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationPolicyTemplate::|public|template_family():DeviceManagementConfigurationTemplateFamily
 microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationPolicyTemplate::|public|template_family(value:DeviceManagementConfigurationTemplateFamily):None
+microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationPolicyTemplate::|public|template_publisher():str
+microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationPolicyTemplate::|public|template_publisher(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationPolicyTemplate::|public|version():int
 microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationPolicyTemplate::|public|version(value:int):None
 microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationPolicyTemplate::|static|public|create_from_discriminator_value(parse_node:ParseNode):DeviceManagementConfigurationPolicyTemplate
@@ -27915,6 +28119,7 @@ microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfiguration
 microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationTemplateFamily::0016-CompanyPortal
 microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationTemplateFamily::0017-WindowsRecoveryAndRemediationConfiguration
 microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationTemplateFamily::0018-MaintenanceWindows
+microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationTemplateFamily::0019-EndpointSecurityShieldingExclusions
 microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationWindowsSettingApplicability-->DeviceManagementConfigurationSettingApplicability
 microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationWindowsSettingApplicability::|public|configuration_service_provider_version():str
 microsoft_agents_m365copilot_beta.generated.models.DeviceManagementConfigurationWindowsSettingApplicability::|public|configuration_service_provider_version(value:str):None
@@ -30348,6 +30553,10 @@ microsoft_agents_m365copilot_beta.generated.models.EBookInstallSummary::|public|
 microsoft_agents_m365copilot_beta.generated.models.EBookInstallSummary::|public|odata_type:str
 microsoft_agents_m365copilot_beta.generated.models.EBookInstallSummary::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.EBookInstallSummary::|static|public|create_from_discriminator_value(parse_node:ParseNode):EBookInstallSummary
+microsoft_agents_m365copilot_beta.generated.models.EccCurve::0000-P256
+microsoft_agents_m365copilot_beta.generated.models.EccCurve::0001-P384
+microsoft_agents_m365copilot_beta.generated.models.EccCurve::0002-P521
+microsoft_agents_m365copilot_beta.generated.models.EccCurve::0003-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.Edge-->Entity
 microsoft_agents_m365copilot_beta.generated.models.Edge::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.Edge::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
@@ -32986,7 +33195,27 @@ microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.EntityT
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.EntityTypeAndIds::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.EntityTypeAndIds::|static|public|create_from_discriminator_value(parse_node:ParseNode):EntityTypeAndIds
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.EntityTypeAndIds~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanConfiguration::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanConfiguration::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanConfiguration::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanConfiguration::|public|enabled_date_time():datetime.datetime
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanConfiguration::|public|enabled_date_time(value:datetime.datetime):None
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanConfiguration::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanConfiguration::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanConfiguration::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanConfiguration::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanConfiguration::|public|status():PremiumPlanStatus
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanConfiguration::|public|status(value:PremiumPlanStatus):None
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanConfiguration::|static|public|create_from_discriminator_value(parse_node:ParseNode):PremiumPlanConfiguration
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanConfiguration~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanStatus::0000-Disabled
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanStatus::0001-Enabled
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanStatus::0002-ProtectionPaused
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanStatus::0003-BillingStopped
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.PremiumPlanStatus::0004-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Recovery-->Entity
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Recovery::|public|configuration():RecoveryConfiguration
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Recovery::|public|configuration(value:RecoveryConfiguration):None
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Recovery::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Recovery::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Recovery::|public|jobs():list[RecoveryJobBase]
@@ -33014,6 +33243,16 @@ microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Recover
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryChangeObjectBase::|public|recovery_action(value:RecoveryAction):None
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryChangeObjectBase::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryChangeObjectBase::|static|public|create_from_discriminator_value(parse_node:ParseNode):RecoveryChangeObjectBase
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryConfiguration-->Entity
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryConfiguration::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryConfiguration::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryConfiguration::|public|last_modified_date_time():datetime.datetime
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryConfiguration::|public|last_modified_date_time(value:datetime.datetime):None
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryConfiguration::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryConfiguration::|public|premium_plan():PremiumPlanConfiguration
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryConfiguration::|public|premium_plan(value:PremiumPlanConfiguration):None
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryConfiguration::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryConfiguration::|static|public|create_from_discriminator_value(parse_node:ParseNode):RecoveryConfiguration
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryJob-->RecoveryJobBase
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryJob::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryJob::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
@@ -33037,6 +33276,8 @@ microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Recover
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryJobBase::|public|job_start_date_time(value:datetime.datetime):None
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryJobBase::|public|odata_type:str
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryJobBase::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryJobBase::|public|service_plan():SnapshotTier
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryJobBase::|public|service_plan(value:SnapshotTier):None
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryJobBase::|public|status():RecoveryStatus
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryJobBase::|public|status(value:RecoveryStatus):None
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.RecoveryJobBase::|public|target_state_date_time():datetime.datetime
@@ -33109,9 +33350,14 @@ microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Snapsho
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Snapshot::|public|recovery_preview_jobs():list[RecoveryPreviewJob]
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Snapshot::|public|recovery_preview_jobs(value:list[RecoveryPreviewJob]):None
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Snapshot::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Snapshot::|public|service_plan():SnapshotTier
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Snapshot::|public|service_plan(value:SnapshotTier):None
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Snapshot::|public|total_changed_objects():int
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Snapshot::|public|total_changed_objects(value:int):None
 microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.Snapshot::|static|public|create_from_discriminator_value(parse_node:ParseNode):Snapshot
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.SnapshotTier::0000-Basic
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.SnapshotTier::0001-Premium
+microsoft_agents_m365copilot_beta.generated.models.entraRecoveryServices.SnapshotTier::0002-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.EnumeratedAccountsWithAccess-->AccountsWithAccess
 microsoft_agents_m365copilot_beta.generated.models.EnumeratedAccountsWithAccess::|public|accounts():list[AuthorizationSystem]
 microsoft_agents_m365copilot_beta.generated.models.EnumeratedAccountsWithAccess::|public|accounts(value:list[AuthorizationSystem]):None
@@ -34675,6 +34921,19 @@ microsoft_agents_m365copilot_beta.generated.models.ExternalSponsors::|static|pub
 microsoft_agents_m365copilot_beta.generated.models.ExternalSystemAccessMethods::0000-Direct
 microsoft_agents_m365copilot_beta.generated.models.ExternalSystemAccessMethods::0001-RoleChaining
 microsoft_agents_m365copilot_beta.generated.models.ExternalSystemAccessMethods::0002-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.ExternalTenantMonitors::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.ExternalTenantMonitors::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.ExternalTenantMonitors::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.ExternalTenantMonitors::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.ExternalTenantMonitors::|public|monitors():list[ConfigurationMonitor]
+microsoft_agents_m365copilot_beta.generated.models.ExternalTenantMonitors::|public|monitors(value:list[ConfigurationMonitor]):None
+microsoft_agents_m365copilot_beta.generated.models.ExternalTenantMonitors::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.ExternalTenantMonitors::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ExternalTenantMonitors::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.ExternalTenantMonitors::|public|tenant_id():str
+microsoft_agents_m365copilot_beta.generated.models.ExternalTenantMonitors::|public|tenant_id(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ExternalTenantMonitors::|static|public|create_from_discriminator_value(parse_node:ParseNode):ExternalTenantMonitors
+microsoft_agents_m365copilot_beta.generated.models.ExternalTenantMonitors~~>AdditionalDataHolder; Parsable
 microsoft_agents_m365copilot_beta.generated.models.ExternalTokenBasedSapIagConnectionInfo-->ConnectionInfo
 microsoft_agents_m365copilot_beta.generated.models.ExternalTokenBasedSapIagConnectionInfo::|public|access_token_url():str
 microsoft_agents_m365copilot_beta.generated.models.ExternalTokenBasedSapIagConnectionInfo::|public|access_token_url(value:str):None
@@ -34820,6 +35079,11 @@ microsoft_agents_m365copilot_beta.generated.models.FeatureTargetType::0001-Admin
 microsoft_agents_m365copilot_beta.generated.models.FeatureTargetType::0002-Role
 microsoft_agents_m365copilot_beta.generated.models.FeatureTargetType::0003-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.FeatureTarget~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.FeatureToggleState::0000-Enabled
+microsoft_agents_m365copilot_beta.generated.models.FeatureToggleState::0001-Disabled
+microsoft_agents_m365copilot_beta.generated.models.FeatureToggleState::0002-ReportOnly
+microsoft_agents_m365copilot_beta.generated.models.FeatureToggleState::0003-NotConfigured
+microsoft_agents_m365copilot_beta.generated.models.FeatureToggleState::0004-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.FeatureType::0000-Registration
 microsoft_agents_m365copilot_beta.generated.models.FeatureType::0001-Reset
 microsoft_agents_m365copilot_beta.generated.models.FeatureType::0002-UnknownFutureValue
@@ -37494,6 +37758,8 @@ microsoft_agents_m365copilot_beta.generated.models.HardwarePasswordInfo::|public
 microsoft_agents_m365copilot_beta.generated.models.HardwarePasswordInfo::|static|public|create_from_discriminator_value(parse_node:ParseNode):HardwarePasswordInfo
 microsoft_agents_m365copilot_beta.generated.models.HashAlgorithms::0000-Sha1
 microsoft_agents_m365copilot_beta.generated.models.HashAlgorithms::0001-Sha2
+microsoft_agents_m365copilot_beta.generated.models.HashAlgorithms::0002-Sha384
+microsoft_agents_m365copilot_beta.generated.models.HashAlgorithms::0003-Sha512
 microsoft_agents_m365copilot_beta.generated.models.Hashes::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.Hashes::|public|additional_data(value:dict[str, Any]):None
 microsoft_agents_m365copilot_beta.generated.models.Hashes::|public|constructor():None
@@ -40820,6 +41086,9 @@ microsoft_agents_m365copilot_beta.generated.models.InstallState::0002-Failed
 microsoft_agents_m365copilot_beta.generated.models.InstallState::0003-NotInstalled
 microsoft_agents_m365copilot_beta.generated.models.InstallState::0004-UninstallFailed
 microsoft_agents_m365copilot_beta.generated.models.InstallState::0005-Unknown
+microsoft_agents_m365copilot_beta.generated.models.InstanceMode::0000-MultiInstance
+microsoft_agents_m365copilot_beta.generated.models.InstanceMode::0001-SingleInstance
+microsoft_agents_m365copilot_beta.generated.models.InstanceMode::0002-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.InstitutionData::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.InstitutionData::|public|additional_data(value:dict[str, Any]):None
 microsoft_agents_m365copilot_beta.generated.models.InstitutionData::|public|constructor():None
@@ -41173,51 +41442,16 @@ microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0003-
 microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0004-AzureIdentityId
 microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0005-Keyword
 microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0006-UnknownFutureValue
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage-->Entity
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|agent_turn_id():str
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|agent_turn_id(value:str):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|author():InvestigationMessageAuthor
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|author(value:InvestigationMessageAuthor):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|constructor():None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|content():str
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|content(value:str):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|created_date_time():datetime.datetime
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|created_date_time(value:datetime.datetime):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|kind():InvestigationMessageType
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|kind(value:InvestigationMessageType):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|odata_type:str
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|role():InvestigationMessageRole
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|role(value:InvestigationMessageRole):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|sequence_id():str
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|sequence_id(value:str):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|public|serialize(writer:SerializationWriter):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessage::|static|public|create_from_discriminator_value(parse_node:ParseNode):InvestigationMessage
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageAuthor::|public|additional_data():dict[str, Any]
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageAuthor::|public|additional_data(value:dict[str, Any]):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageAuthor::|public|constructor():None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageAuthor::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageAuthor::|public|key():str
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageAuthor::|public|key(value:str):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageAuthor::|public|odata_type():str
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageAuthor::|public|odata_type(value:str):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageAuthor::|public|role():InvestigationMessageRole
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageAuthor::|public|role(value:InvestigationMessageRole):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageAuthor::|public|serialize(writer:SerializationWriter):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageAuthor::|static|public|create_from_discriminator_value(parse_node:ParseNode):InvestigationMessageAuthor
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageAuthor~~>AdditionalDataHolder; Parsable
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageRole::0000-User
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageRole::0001-Agent
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageRole::0002-System
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageRole::0003-Tool
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageRole::0004-UnknownFutureValue
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageType::0000-UserMessage
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageType::0001-AgentMessage
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageType::0002-ToolRequest
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageType::0003-ToolOutput
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageType::0004-PermissionRequest
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageType::0005-PermissionResponse
-microsoft_agents_m365copilot_beta.generated.models.InvestigationMessageType::0006-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0007-DefenderTriageAlertId
+microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0008-EntraUserId
+microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0009-Target
+microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0010-TargetExclusions
+microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0011-BreakGlassExclusions
+microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0012-AttackCategory
+microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0013-ActionApproval
+microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0014-CodeAnalysis
+microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0015-Authentication
+microsoft_agents_m365copilot_beta.generated.models.InvestigationInputType::0016-CustomHeader
 microsoft_agents_m365copilot_beta.generated.models.InvestigationOutput-->Entity
 microsoft_agents_m365copilot_beta.generated.models.InvestigationOutput::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.InvestigationOutput::|public|content():bytes
@@ -41259,8 +41493,6 @@ microsoft_agents_m365copilot_beta.generated.models.InvestigationSession::|public
 microsoft_agents_m365copilot_beta.generated.models.InvestigationSession::|public|inputs(value:list[InvestigationInput]):None
 microsoft_agents_m365copilot_beta.generated.models.InvestigationSession::|public|last_modified_date_time():datetime.datetime
 microsoft_agents_m365copilot_beta.generated.models.InvestigationSession::|public|last_modified_date_time(value:datetime.datetime):None
-microsoft_agents_m365copilot_beta.generated.models.InvestigationSession::|public|messages():list[InvestigationMessage]
-microsoft_agents_m365copilot_beta.generated.models.InvestigationSession::|public|messages(value:list[InvestigationMessage]):None
 microsoft_agents_m365copilot_beta.generated.models.InvestigationSession::|public|odata_type:str
 microsoft_agents_m365copilot_beta.generated.models.InvestigationSession::|public|outputs():list[InvestigationOutput]
 microsoft_agents_m365copilot_beta.generated.models.InvestigationSession::|public|outputs(value:list[InvestigationOutput]):None
@@ -42603,6 +42835,8 @@ microsoft_agents_m365copilot_beta.generated.models.IosPkcsCertificateProfile::|p
 microsoft_agents_m365copilot_beta.generated.models.IosPkcsCertificateProfile::|public|custom_subject_alternative_names():list[CustomSubjectAlternativeName]
 microsoft_agents_m365copilot_beta.generated.models.IosPkcsCertificateProfile::|public|custom_subject_alternative_names(value:list[CustomSubjectAlternativeName]):None
 microsoft_agents_m365copilot_beta.generated.models.IosPkcsCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.IosPkcsCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.IosPkcsCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.IosPkcsCertificateProfile::|public|managed_device_certificate_states():list[ManagedDeviceCertificateState]
 microsoft_agents_m365copilot_beta.generated.models.IosPkcsCertificateProfile::|public|managed_device_certificate_states(value:list[ManagedDeviceCertificateState]):None
 microsoft_agents_m365copilot_beta.generated.models.IosPkcsCertificateProfile::|public|odata_type:str
@@ -42632,9 +42866,15 @@ microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|p
 microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|custom_subject_alternative_names():list[CustomSubjectAlternativeName]
 microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|custom_subject_alternative_names(value:list[CustomSubjectAlternativeName]):None
+microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|ecc_curve():EccCurve
+microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|ecc_curve(value:EccCurve):None
 microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|extended_key_usages():list[ExtendedKeyUsage]
 microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|extended_key_usages(value:list[ExtendedKeyUsage]):None
 microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|hash_algorithm():HashAlgorithms
+microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|hash_algorithm(value:HashAlgorithms):None
+microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|key_size():KeySize
 microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|key_size(value:KeySize):None
 microsoft_agents_m365copilot_beta.generated.models.IosScepCertificateProfile::|public|key_usage():KeyUsages
@@ -43795,6 +44035,7 @@ microsoft_agents_m365copilot_beta.generated.models.KeyRealValuePair::|static|pub
 microsoft_agents_m365copilot_beta.generated.models.KeySize::0000-Size1024
 microsoft_agents_m365copilot_beta.generated.models.KeySize::0001-Size2048
 microsoft_agents_m365copilot_beta.generated.models.KeySize::0002-Size4096
+microsoft_agents_m365copilot_beta.generated.models.KeySize::0003-Size3072
 microsoft_agents_m365copilot_beta.generated.models.KeyStorageProviderOption::0000-UseTpmKspOtherwiseUseSoftwareKsp
 microsoft_agents_m365copilot_beta.generated.models.KeyStorageProviderOption::0001-UseTpmKspOtherwiseFail
 microsoft_agents_m365copilot_beta.generated.models.KeyStorageProviderOption::0002-UsePassportForWorkKspOtherwiseFail
@@ -44178,6 +44419,7 @@ microsoft_agents_m365copilot_beta.generated.models.LifecyclePolicyComplianceStat
 microsoft_agents_m365copilot_beta.generated.models.LifecyclePolicyComplianceState::0001-Warning
 microsoft_agents_m365copilot_beta.generated.models.LifecyclePolicyComplianceState::0002-WarningNotify
 microsoft_agents_m365copilot_beta.generated.models.LifecyclePolicyComplianceState::0003-NonCompliant
+microsoft_agents_m365copilot_beta.generated.models.LifecyclePolicyComplianceState::0004-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.LimitedCostManagementQuantity-->CostManagementQuantity
 microsoft_agents_m365copilot_beta.generated.models.LimitedCostManagementQuantity::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.LimitedCostManagementQuantity::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
@@ -45609,6 +45851,8 @@ microsoft_agents_m365copilot_beta.generated.models.MacOSPkcsCertificateProfile::
 microsoft_agents_m365copilot_beta.generated.models.MacOSPkcsCertificateProfile::|public|deployment_channel():AppleDeploymentChannel
 microsoft_agents_m365copilot_beta.generated.models.MacOSPkcsCertificateProfile::|public|deployment_channel(value:AppleDeploymentChannel):None
 microsoft_agents_m365copilot_beta.generated.models.MacOSPkcsCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.MacOSPkcsCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.MacOSPkcsCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.MacOSPkcsCertificateProfile::|public|managed_device_certificate_states():list[ManagedDeviceCertificateState]
 microsoft_agents_m365copilot_beta.generated.models.MacOSPkcsCertificateProfile::|public|managed_device_certificate_states(value:list[ManagedDeviceCertificateState]):None
 microsoft_agents_m365copilot_beta.generated.models.MacOSPkcsCertificateProfile::|public|odata_type:str
@@ -45728,11 +45972,15 @@ microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::
 microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|custom_subject_alternative_names(value:list[CustomSubjectAlternativeName]):None
 microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|deployment_channel():AppleDeploymentChannel
 microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|deployment_channel(value:AppleDeploymentChannel):None
+microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|ecc_curve():EccCurve
+microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|ecc_curve(value:EccCurve):None
 microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|extended_key_usages():list[ExtendedKeyUsage]
 microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|extended_key_usages(value:list[ExtendedKeyUsage]):None
 microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
 microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|hash_algorithm():HashAlgorithms
 microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|hash_algorithm(value:HashAlgorithms):None
+microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|key_size():KeySize
 microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|key_size(value:KeySize):None
 microsoft_agents_m365copilot_beta.generated.models.MacOSScepCertificateProfile::|public|key_usage():KeyUsages
@@ -50721,9 +50969,35 @@ microsoft_agents_m365copilot_beta.generated.models.MicrosoftTunnelSite::|public|
 microsoft_agents_m365copilot_beta.generated.models.MicrosoftTunnelSite::|public|upgrade_window_utc_offset_in_minutes():int
 microsoft_agents_m365copilot_beta.generated.models.MicrosoftTunnelSite::|public|upgrade_window_utc_offset_in_minutes(value:int):None
 microsoft_agents_m365copilot_beta.generated.models.MicrosoftTunnelSite::|static|public|create_from_discriminator_value(parse_node:ParseNode):MicrosoftTunnelSite
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|public|migrated_at_date_time():datetime.datetime
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|public|migrated_at_date_time(value:datetime.datetime):None
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|public|migration_reason():ChatMessageMigrationReason
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|public|migration_reason(value:ChatMessageMigrationReason):None
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|public|migration_source():MigrationSource
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|public|migration_source(value:MigrationSource):None
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails::|static|public|create_from_discriminator_value(parse_node:ParseNode):MigrationDetails
+microsoft_agents_m365copilot_beta.generated.models.MigrationDetails~~>AdditionalDataHolder; Parsable
 microsoft_agents_m365copilot_beta.generated.models.MigrationMode::0000-InProgress
 microsoft_agents_m365copilot_beta.generated.models.MigrationMode::0001-Completed
 microsoft_agents_m365copilot_beta.generated.models.MigrationMode::0002-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.MigrationSource::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.MigrationSource::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.MigrationSource::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.MigrationSource::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.MigrationSource::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.MigrationSource::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.MigrationSource::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.MigrationSource::|public|tenant_id():str
+microsoft_agents_m365copilot_beta.generated.models.MigrationSource::|public|tenant_id(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.MigrationSource::|static|public|create_from_discriminator_value(parse_node:ParseNode):MigrationSource
+microsoft_agents_m365copilot_beta.generated.models.MigrationSource~~>AdditionalDataHolder; Parsable
 microsoft_agents_m365copilot_beta.generated.models.MigrationsRoot-->Entity
 microsoft_agents_m365copilot_beta.generated.models.MigrationsRoot::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.MigrationsRoot::|public|cross_tenant_migration_jobs():list[CrossTenantMigrationJob]
@@ -51437,7 +51711,8 @@ microsoft_agents_m365copilot_beta.generated.models.ModifiedProperty::|public|ser
 microsoft_agents_m365copilot_beta.generated.models.ModifiedProperty::|static|public|create_from_discriminator_value(parse_node:ParseNode):ModifiedProperty
 microsoft_agents_m365copilot_beta.generated.models.ModifiedProperty~~>AdditionalDataHolder; Parsable
 microsoft_agents_m365copilot_beta.generated.models.MonitorMode::0000-MonitorOnly
-microsoft_agents_m365copilot_beta.generated.models.MonitorMode::0001-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.MonitorMode::0001-ApplyOnce
+microsoft_agents_m365copilot_beta.generated.models.MonitorMode::0002-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.MonitorRunStatus::0000-Successful
 microsoft_agents_m365copilot_beta.generated.models.MonitorRunStatus::0001-PartiallySuccessful
 microsoft_agents_m365copilot_beta.generated.models.MonitorRunStatus::0002-Failed
@@ -52624,6 +52899,12 @@ microsoft_agents_m365copilot_beta.generated.models.networkaccess.HttpMethod::000
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.HttpMethod::0007-Patch
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.HttpMethod::0008-Trace
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.HttpMethod::0009-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.HttpRequestMethod::0000-Get
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.HttpRequestMethod::0001-Post
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.HttpRequestMethod::0002-Patch
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.HttpRequestMethod::0003-Put
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.HttpRequestMethod::0004-Delete
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.HttpRequestMethod::0005-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.IkeEncryption::0000-Aes128
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.IkeEncryption::0001-Aes192
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.IkeEncryption::0002-Aes256
@@ -52830,6 +53111,8 @@ microsoft_agents_m365copilot_beta.generated.models.networkaccess.NetworkAccessRo
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.NetworkAccessRoot::|public|tls(value:TlsTermination):None
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.NetworkAccessRoot::|public|tls_inspection_policies():list[TlsInspectionPolicy]
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.NetworkAccessRoot::|public|tls_inspection_policies(value:list[TlsInspectionPolicy]):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.NetworkAccessRoot::|public|web_filtering_policies():list[WebFilteringPolicy]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.NetworkAccessRoot::|public|web_filtering_policies(value:list[WebFilteringPolicy]):None
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.NetworkAccessRoot::|static|public|create_from_discriminator_value(parse_node:ParseNode):NetworkAccessRoot
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.NetworkAccessTraffic::|public|action():FilteringPolicyAction
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.NetworkAccessTraffic::|public|action(value:FilteringPolicyAction):None
@@ -53350,6 +53633,9 @@ microsoft_agents_m365copilot_beta.generated.models.networkaccess.SecurityRuleSta
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.SecurityRuleStatus::0001-Disabled
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.SecurityRuleStatus::0002-ReportOnly
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.SecurityRuleStatus::0003-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.SessionType::0000-User
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.SessionType::0001-Agent
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.SessionType::0002-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.Settings-->Entity
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.Settings::|public|conditional_access():ConditionalAccessSettings
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.Settings::|public|conditional_access(value:ConditionalAccessSettings):None
@@ -53687,6 +53973,143 @@ microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebCategoryFilt
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebCategoryFilteringRule::|public|odata_type:str
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebCategoryFilteringRule::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebCategoryFilteringRule::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebCategoryFilteringRule
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringAction::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringAction::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringAction::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringAction::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringAction::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringAction::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringAction::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringAction::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringAction
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringActionAllow-->WebFilteringAction
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringActionAllow::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringActionAllow::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringActionAllow::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringActionAllow::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringActionAllow::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringActionAllow
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringActionBlock-->WebFilteringAction
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringActionBlock::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringActionBlock::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringActionBlock::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringActionBlock::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringActionBlock::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringActionBlock
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringAction~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationMatching::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationMatching::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationMatching::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationMatching::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationMatching::|public|http_request_method():HttpRequestMethod
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationMatching::|public|http_request_method(value:HttpRequestMethod):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationMatching::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationMatching::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationMatching::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationMatching::|public|targets():list[WebFilteringDestinationTarget]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationMatching::|public|targets(value:list[WebFilteringDestinationTarget]):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationMatching::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringDestinationMatching
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationMatching~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationTarget::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationTarget::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationTarget::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationTarget::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationTarget::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationTarget::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationTarget::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationTarget::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringDestinationTarget
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringDestinationTarget~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringMatchingConditions::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringMatchingConditions::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringMatchingConditions::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringMatchingConditions::|public|destinations():WebFilteringDestinationMatching
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringMatchingConditions::|public|destinations(value:WebFilteringDestinationMatching):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringMatchingConditions::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringMatchingConditions::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringMatchingConditions::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringMatchingConditions::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringMatchingConditions::|public|sources():WebFilteringSourceMatching
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringMatchingConditions::|public|sources(value:WebFilteringSourceMatching):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringMatchingConditions::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringMatchingConditions
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringMatchingConditions~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicy-->Policy
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicy::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicy::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicy::|public|last_modified_date_time():datetime.datetime
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicy::|public|last_modified_date_time(value:datetime.datetime):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicy::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicy::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicy::|public|settings():WebFilteringPolicySettings
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicy::|public|settings(value:WebFilteringPolicySettings):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicy::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringPolicy
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicyLink-->PolicyLink
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicyLink::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicyLink::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicyLink::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicyLink::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicyLink::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringPolicyLink
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicySettings::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicySettings::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicySettings::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicySettings::|public|default_action():WebFilteringAction
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicySettings::|public|default_action(value:WebFilteringAction):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicySettings::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicySettings::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicySettings::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicySettings::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicySettings::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringPolicySettings
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringPolicySettings~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule-->PolicyRule
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|action():WebFilteringAction
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|action(value:WebFilteringAction):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|description():str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|description(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|matching_conditions():WebFilteringMatchingConditions
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|matching_conditions(value:WebFilteringMatchingConditions):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|priority():int
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|priority(value:int):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|settings():WebFilteringRuleSettings
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|public|settings(value:WebFilteringRuleSettings):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRule::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringRule
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRuleSettings::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRuleSettings::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRuleSettings::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRuleSettings::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRuleSettings::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRuleSettings::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRuleSettings::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRuleSettings::|public|status():SecurityRuleStatus
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRuleSettings::|public|status(value:SecurityRuleStatus):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRuleSettings::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringRuleSettings
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringRuleSettings~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringSourceMatching::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringSourceMatching::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringSourceMatching::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringSourceMatching::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringSourceMatching::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringSourceMatching::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringSourceMatching::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringSourceMatching::|public|session_type():SessionType
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringSourceMatching::|public|session_type(value:SessionType):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringSourceMatching::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringSourceMatching
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringSourceMatching~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringUrlDestination-->WebFilteringDestinationTarget
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringUrlDestination::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringUrlDestination::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringUrlDestination::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringUrlDestination::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringUrlDestination::|public|values():list[str]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringUrlDestination::|public|values(value:list[str]):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringUrlDestination::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringUrlDestination
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringWebCategoryDestination-->WebFilteringDestinationTarget
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringWebCategoryDestination::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringWebCategoryDestination::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringWebCategoryDestination::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringWebCategoryDestination::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringWebCategoryDestination::|public|values():list[str]
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringWebCategoryDestination::|public|values(value:list[str]):None
+microsoft_agents_m365copilot_beta.generated.models.networkaccess.WebFilteringWebCategoryDestination::|static|public|create_from_discriminator_value(parse_node:ParseNode):WebFilteringWebCategoryDestination
 microsoft_agents_m365copilot_beta.generated.models.NetworkConnection::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.NetworkConnection::|public|additional_data(value:dict[str, Any]):None
 microsoft_agents_m365copilot_beta.generated.models.NetworkConnection::|public|application_name():str
@@ -60460,6 +60883,8 @@ microsoft_agents_m365copilot_beta.generated.models.PolicyRoot::|public|admin_con
 microsoft_agents_m365copilot_beta.generated.models.PolicyRoot::|public|admin_consent_request_policy(value:AdminConsentRequestPolicy):None
 microsoft_agents_m365copilot_beta.generated.models.PolicyRoot::|public|app_management_policies():list[AppManagementPolicy]
 microsoft_agents_m365copilot_beta.generated.models.PolicyRoot::|public|app_management_policies(value:list[AppManagementPolicy]):None
+microsoft_agents_m365copilot_beta.generated.models.PolicyRoot::|public|authentication_feature_toggle_policy():AuthenticationFeatureTogglePolicy
+microsoft_agents_m365copilot_beta.generated.models.PolicyRoot::|public|authentication_feature_toggle_policy(value:AuthenticationFeatureTogglePolicy):None
 microsoft_agents_m365copilot_beta.generated.models.PolicyRoot::|public|authentication_flows_policy():AuthenticationFlowsPolicy
 microsoft_agents_m365copilot_beta.generated.models.PolicyRoot::|public|authentication_flows_policy(value:AuthenticationFlowsPolicy):None
 microsoft_agents_m365copilot_beta.generated.models.PolicyRoot::|public|authentication_methods_policy():AuthenticationMethodsPolicy
@@ -60867,6 +61292,10 @@ microsoft_agents_m365copilot_beta.generated.models.Printer::|public|is_shared(va
 microsoft_agents_m365copilot_beta.generated.models.Printer::|public|last_seen_date_time():datetime.datetime
 microsoft_agents_m365copilot_beta.generated.models.Printer::|public|last_seen_date_time(value:datetime.datetime):None
 microsoft_agents_m365copilot_beta.generated.models.Printer::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.Printer::|public|printer_provided_release_support():PrinterProvidedReleaseSupport
+microsoft_agents_m365copilot_beta.generated.models.Printer::|public|printer_provided_release_support(value:PrinterProvidedReleaseSupport):None
+microsoft_agents_m365copilot_beta.generated.models.Printer::|public|pull_print_printers():list[PullPrintPrinter]
+microsoft_agents_m365copilot_beta.generated.models.Printer::|public|pull_print_printers(value:list[PullPrintPrinter]):None
 microsoft_agents_m365copilot_beta.generated.models.Printer::|public|registered_date_time():datetime.datetime
 microsoft_agents_m365copilot_beta.generated.models.Printer::|public|registered_date_time(value:datetime.datetime):None
 microsoft_agents_m365copilot_beta.generated.models.Printer::|public|serialize(writer:SerializationWriter):None
@@ -62021,6 +62450,19 @@ microsoft_agents_m365copilot_beta.generated.models.PrinterProcessingStateReason:
 microsoft_agents_m365copilot_beta.generated.models.PrinterProcessingStateReason::0032-DeveloperEmpty
 microsoft_agents_m365copilot_beta.generated.models.PrinterProcessingStateReason::0033-InterpreterResourceUnavailable
 microsoft_agents_m365copilot_beta.generated.models.PrinterProcessingStateReason::0034-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.PrinterProvidedReleaseSupport::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.PrinterProvidedReleaseSupport::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.PrinterProvidedReleaseSupport::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.PrinterProvidedReleaseSupport::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.PrinterProvidedReleaseSupport::|public|is_pull_print_enabled():bool
+microsoft_agents_m365copilot_beta.generated.models.PrinterProvidedReleaseSupport::|public|is_pull_print_enabled(value:bool):None
+microsoft_agents_m365copilot_beta.generated.models.PrinterProvidedReleaseSupport::|public|job_release_methods():PrintJobReleaseMethods
+microsoft_agents_m365copilot_beta.generated.models.PrinterProvidedReleaseSupport::|public|job_release_methods(value:PrintJobReleaseMethods):None
+microsoft_agents_m365copilot_beta.generated.models.PrinterProvidedReleaseSupport::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.PrinterProvidedReleaseSupport::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.PrinterProvidedReleaseSupport::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.PrinterProvidedReleaseSupport::|static|public|create_from_discriminator_value(parse_node:ParseNode):PrinterProvidedReleaseSupport
+microsoft_agents_m365copilot_beta.generated.models.PrinterProvidedReleaseSupport~~>AdditionalDataHolder; Parsable
 microsoft_agents_m365copilot_beta.generated.models.PrinterShare-->PrinterBase
 microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|allowed_groups():list[Group]
 microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|allowed_groups(value:list[Group]):None
@@ -62032,9 +62474,13 @@ microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|constru
 microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|created_date_time():datetime.datetime
 microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|created_date_time(value:datetime.datetime):None
 microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|hold_jobs_for_secure_release():bool
+microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|hold_jobs_for_secure_release(value:bool):None
 microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|odata_type:str
 microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|printer():Printer
 microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|printer(value:Printer):None
+microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|pull_print_printer():PullPrintPrinter
+microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|pull_print_printer(value:PullPrintPrinter):None
 microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|view_point():PrinterShareViewpoint
 microsoft_agents_m365copilot_beta.generated.models.PrinterShare::|public|view_point(value:PrinterShareViewpoint):None
@@ -62165,6 +62611,8 @@ microsoft_agents_m365copilot_beta.generated.models.PrintJob::|public|redirected_
 microsoft_agents_m365copilot_beta.generated.models.PrintJob::|public|redirected_from(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.PrintJob::|public|redirected_to():str
 microsoft_agents_m365copilot_beta.generated.models.PrintJob::|public|redirected_to(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.PrintJob::|public|released_date_time():datetime.datetime
+microsoft_agents_m365copilot_beta.generated.models.PrintJob::|public|released_date_time(value:datetime.datetime):None
 microsoft_agents_m365copilot_beta.generated.models.PrintJob::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.PrintJob::|public|status():PrintJobStatus
 microsoft_agents_m365copilot_beta.generated.models.PrintJob::|public|status(value:PrintJobStatus):None
@@ -62227,6 +62675,12 @@ microsoft_agents_m365copilot_beta.generated.models.PrintJobProcessingState::0005
 microsoft_agents_m365copilot_beta.generated.models.PrintJobProcessingState::0006-Canceled
 microsoft_agents_m365copilot_beta.generated.models.PrintJobProcessingState::0007-Aborted
 microsoft_agents_m365copilot_beta.generated.models.PrintJobProcessingState::0008-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.PrintJobReleaseMethods::0000-None_
+microsoft_agents_m365copilot_beta.generated.models.PrintJobReleaseMethods::0001-Unknown
+microsoft_agents_m365copilot_beta.generated.models.PrintJobReleaseMethods::0002-Badge
+microsoft_agents_m365copilot_beta.generated.models.PrintJobReleaseMethods::0003-Biometrics
+microsoft_agents_m365copilot_beta.generated.models.PrintJobReleaseMethods::0004-UsernamePassword
+microsoft_agents_m365copilot_beta.generated.models.PrintJobReleaseMethods::0005-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.PrintJobStateDetail::0000-UploadPending
 microsoft_agents_m365copilot_beta.generated.models.PrintJobStateDetail::0001-Transforming
 microsoft_agents_m365copilot_beta.generated.models.PrintJobStateDetail::0002-CompletedSuccessfully
@@ -64109,6 +64563,28 @@ microsoft_agents_m365copilot_beta.generated.models.PublishedResource::|public|re
 microsoft_agents_m365copilot_beta.generated.models.PublishedResource::|public|resource_name(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.PublishedResource::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.PublishedResource::|static|public|create_from_discriminator_value(parse_node:ParseNode):PublishedResource
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter-->PrinterBase
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter::|public|include_all_printers():bool
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter::|public|include_all_printers(value:bool):None
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter::|public|printers():list[Printer]
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter::|public|printers(value:list[Printer]):None
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter::|public|registered_date_time():datetime.datetime
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter::|public|registered_date_time(value:datetime.datetime):None
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter::|public|shares():list[PrinterShare]
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter::|public|shares(value:list[PrinterShare]):None
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinter::|static|public|create_from_discriminator_value(parse_node:ParseNode):PullPrintPrinter
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinterCreateOperation-->PrintOperation
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinterCreateOperation::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinterCreateOperation::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinterCreateOperation::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinterCreateOperation::|public|pull_print_printer():PullPrintPrinter
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinterCreateOperation::|public|pull_print_printer(value:PullPrintPrinter):None
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinterCreateOperation::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.PullPrintPrinterCreateOperation::|static|public|create_from_discriminator_value(parse_node:ParseNode):PullPrintPrinterCreateOperation
 microsoft_agents_m365copilot_beta.generated.models.PurchaseInvoiceLine-->Entity
 microsoft_agents_m365copilot_beta.generated.models.PurchaseInvoiceLine::|public|account():Account
 microsoft_agents_m365copilot_beta.generated.models.PurchaseInvoiceLine::|public|account(value:Account):None
@@ -66311,6 +66787,19 @@ microsoft_agents_m365copilot_beta.generated.models.ResourceReference::|public|we
 microsoft_agents_m365copilot_beta.generated.models.ResourceReference::|public|web_url(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.ResourceReference::|static|public|create_from_discriminator_value(parse_node:ParseNode):ResourceReference
 microsoft_agents_m365copilot_beta.generated.models.ResourceReference~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.ResourceRoleRiskAnalysisResult::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.ResourceRoleRiskAnalysisResult::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.ResourceRoleRiskAnalysisResult::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.ResourceRoleRiskAnalysisResult::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.ResourceRoleRiskAnalysisResult::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.ResourceRoleRiskAnalysisResult::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.ResourceRoleRiskAnalysisResult::|public|resource_role():AccessPackageResourceRole
+microsoft_agents_m365copilot_beta.generated.models.ResourceRoleRiskAnalysisResult::|public|resource_role(value:AccessPackageResourceRole):None
+microsoft_agents_m365copilot_beta.generated.models.ResourceRoleRiskAnalysisResult::|public|risk_analysis_results():list[RiskAnalysisResult]
+microsoft_agents_m365copilot_beta.generated.models.ResourceRoleRiskAnalysisResult::|public|risk_analysis_results(value:list[RiskAnalysisResult]):None
+microsoft_agents_m365copilot_beta.generated.models.ResourceRoleRiskAnalysisResult::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.ResourceRoleRiskAnalysisResult::|static|public|create_from_discriminator_value(parse_node:ParseNode):ResourceRoleRiskAnalysisResult
+microsoft_agents_m365copilot_beta.generated.models.ResourceRoleRiskAnalysisResult~~>AdditionalDataHolder; Parsable
 microsoft_agents_m365copilot_beta.generated.models.ResourceScopeType::0000-Group
 microsoft_agents_m365copilot_beta.generated.models.ResourceScopeType::0001-Chat
 microsoft_agents_m365copilot_beta.generated.models.ResourceScopeType::0002-Tenant
@@ -66956,6 +67445,32 @@ microsoft_agents_m365copilot_beta.generated.models.RiskAlert::|public|source():s
 microsoft_agents_m365copilot_beta.generated.models.RiskAlert::|public|source(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.RiskAlert::|static|public|create_from_discriminator_value(parse_node:ParseNode):RiskAlert
 microsoft_agents_m365copilot_beta.generated.models.RiskAlert~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisResult::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisResult::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisResult::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisResult::|public|external_reference_url():str
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisResult::|public|external_reference_url(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisResult::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisResult::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisResult::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisResult::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisResult::|public|violations():list[RiskAnalysisViolation]
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisResult::|public|violations(value:list[RiskAnalysisViolation]):None
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisResult::|static|public|create_from_discriminator_value(parse_node:ParseNode):RiskAnalysisResult
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisResult~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisViolation::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisViolation::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisViolation::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisViolation::|public|description():str
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisViolation::|public|description(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisViolation::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisViolation::|public|level():str
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisViolation::|public|level(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisViolation::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisViolation::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisViolation::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisViolation::|static|public|create_from_discriminator_value(parse_node:ParseNode):RiskAnalysisViolation
+microsoft_agents_m365copilot_beta.generated.models.RiskAnalysisViolation~~>AdditionalDataHolder; Parsable
 microsoft_agents_m365copilot_beta.generated.models.RiskDetail::0000-None_
 microsoft_agents_m365copilot_beta.generated.models.RiskDetail::0001-AdminGeneratedTemporaryPassword
 microsoft_agents_m365copilot_beta.generated.models.RiskDetail::0002-UserPerformedSecuredPasswordChange
@@ -67054,6 +67569,7 @@ microsoft_agents_m365copilot_beta.generated.models.RiskLevel::0002-High
 microsoft_agents_m365copilot_beta.generated.models.RiskLevel::0003-Hidden
 microsoft_agents_m365copilot_beta.generated.models.RiskLevel::0004-None_
 microsoft_agents_m365copilot_beta.generated.models.RiskLevel::0005-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.RiskLevel::0006-NotEvaluated
 microsoft_agents_m365copilot_beta.generated.models.RiskProfile::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.RiskProfile::|public|additional_data(value:dict[str, Any]):None
 microsoft_agents_m365copilot_beta.generated.models.RiskProfile::|public|constructor():None
@@ -67122,6 +67638,8 @@ microsoft_agents_m365copilot_beta.generated.models.RiskyAgent::|public|agent_dis
 microsoft_agents_m365copilot_beta.generated.models.RiskyAgent::|public|agent_display_name(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.RiskyAgent::|public|agent_platform():str
 microsoft_agents_m365copilot_beta.generated.models.RiskyAgent::|public|agent_platform(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.RiskyAgent::|public|agent_type_id():str
+microsoft_agents_m365copilot_beta.generated.models.RiskyAgent::|public|agent_type_id(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.RiskyAgent::|public|associated_user_id():str
 microsoft_agents_m365copilot_beta.generated.models.RiskyAgent::|public|associated_user_id(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.RiskyAgent::|public|blast_radius_risk():BlastRadiusRisk
@@ -70878,6 +71396,8 @@ microsoft_agents_m365copilot_beta.generated.models.security.caseManagement.Incid
 microsoft_agents_m365copilot_beta.generated.models.security.caseManagement.IncidentCase::|public|data_sensitivity_labels(value:list[str]):None
 microsoft_agents_m365copilot_beta.generated.models.security.caseManagement.IncidentCase::|public|data_streams():list[str]
 microsoft_agents_m365copilot_beta.generated.models.security.caseManagement.IncidentCase::|public|data_streams(value:list[str]):None
+microsoft_agents_m365copilot_beta.generated.models.security.caseManagement.IncidentCase::|public|description():str
+microsoft_agents_m365copilot_beta.generated.models.security.caseManagement.IncidentCase::|public|description(value:str):None
 microsoft_agents_m365copilot_beta.generated.models.security.caseManagement.IncidentCase::|public|detection_sources():list[str]
 microsoft_agents_m365copilot_beta.generated.models.security.caseManagement.IncidentCase::|public|detection_sources(value:list[str]):None
 microsoft_agents_m365copilot_beta.generated.models.security.caseManagement.IncidentCase::|public|determination():IncidentDetermination
@@ -74928,6 +75448,11 @@ microsoft_agents_m365copilot_beta.generated.models.security.HrSignalAuditRecord:
 microsoft_agents_m365copilot_beta.generated.models.security.HrSignalAuditRecord::|public|odata_type:str
 microsoft_agents_m365copilot_beta.generated.models.security.HrSignalAuditRecord::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.security.HrSignalAuditRecord::|static|public|create_from_discriminator_value(parse_node:ParseNode):HrSignalAuditRecord
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingFunctionType::0000-DefenderBuiltinFunction
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingFunctionType::0001-LogAnalyticsBuiltinFunction
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingFunctionType::0002-DefenderSavedFunction
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingFunctionType::0003-LogAnalyticsSavedFunction
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingFunctionType::0004-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.security.HuntingRuleErrorCode::0000-QueryExecutionFailed
 microsoft_agents_m365copilot_beta.generated.models.security.HuntingRuleErrorCode::0001-QueryExecutionThrottling
 microsoft_agents_m365copilot_beta.generated.models.security.HuntingRuleErrorCode::0002-QueryExceededResultSize
@@ -74943,6 +75468,68 @@ microsoft_agents_m365copilot_beta.generated.models.security.HuntingRuleRunStatus
 microsoft_agents_m365copilot_beta.generated.models.security.HuntingRuleRunStatus::0002-Failed
 microsoft_agents_m365copilot_beta.generated.models.security.HuntingRuleRunStatus::0003-PartiallyFailed
 microsoft_agents_m365copilot_beta.generated.models.security.HuntingRuleRunStatus::0004-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction-->Entity
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|body():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|body(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|created_by():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|created_by(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|description():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|description(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|function_type():HuntingFunctionType
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|function_type(value:HuntingFunctionType):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|input_parameters():list[HuntingSchemaFunctionParameter]
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|input_parameters(value:list[HuntingSchemaFunctionParameter]):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|is_read_only():bool
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|is_read_only(value:bool):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|is_shared():bool
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|is_shared(value:bool):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|last_modified_by():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|last_modified_by(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|last_modified_date_time():datetime.datetime
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|last_modified_date_time(value:datetime.datetime):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|name():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|name(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|output_columns():list[HuntingSchemaTableColumn]
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|output_columns(value:list[HuntingSchemaTableColumn]):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|path():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|path(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|resource_id():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|resource_id(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSavedFunction::|static|public|create_from_discriminator_value(parse_node:ParseNode):HuntingSavedFunction
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|public|csl_type():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|public|csl_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|public|default_value():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|public|default_value(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|public|name():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|public|name(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter::|static|public|create_from_discriminator_value(parse_node:ParseNode):HuntingSchemaFunctionParameter
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaFunctionParameter~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|public|additional_data():dict[str, Any]
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|public|additional_data(value:dict[str, Any]):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|public|data_type():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|public|data_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|public|description():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|public|description(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|public|name():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|public|name(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|public|odata_type():str
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|public|odata_type(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn::|static|public|create_from_discriminator_value(parse_node:ParseNode):HuntingSchemaTableColumn
+microsoft_agents_m365copilot_beta.generated.models.security.HuntingSchemaTableColumn~~>AdditionalDataHolder; Parsable
 microsoft_agents_m365copilot_beta.generated.models.security.HygieneEventRecord-->AuditData
 microsoft_agents_m365copilot_beta.generated.models.security.HygieneEventRecord::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.security.HygieneEventRecord::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
@@ -81054,6 +81641,7 @@ microsoft_agents_m365copilot_beta.generated.models.Severity::0001-Low
 microsoft_agents_m365copilot_beta.generated.models.Severity::0002-Medium
 microsoft_agents_m365copilot_beta.generated.models.Severity::0003-High
 microsoft_agents_m365copilot_beta.generated.models.Severity::0004-UnknownFutureValue
+microsoft_agents_m365copilot_beta.generated.models.Severity::0005-Informational
 microsoft_agents_m365copilot_beta.generated.models.ShareAction::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.ShareAction::|public|additional_data(value:dict[str, Any]):None
 microsoft_agents_m365copilot_beta.generated.models.ShareAction::|public|constructor():None
@@ -81828,6 +82416,12 @@ microsoft_agents_m365copilot_beta.generated.models.SharingInvitation::|public|si
 microsoft_agents_m365copilot_beta.generated.models.SharingInvitation::|public|sign_in_required(value:bool):None
 microsoft_agents_m365copilot_beta.generated.models.SharingInvitation::|static|public|create_from_discriminator_value(parse_node:ParseNode):SharingInvitation
 microsoft_agents_m365copilot_beta.generated.models.SharingInvitation~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.SharingLevelOfDetails::0000-Unknown
+microsoft_agents_m365copilot_beta.generated.models.SharingLevelOfDetails::0001-None_
+microsoft_agents_m365copilot_beta.generated.models.SharingLevelOfDetails::0002-Availability
+microsoft_agents_m365copilot_beta.generated.models.SharingLevelOfDetails::0003-Limited
+microsoft_agents_m365copilot_beta.generated.models.SharingLevelOfDetails::0004-Full
+microsoft_agents_m365copilot_beta.generated.models.SharingLevelOfDetails::0005-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.SharingLink::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.SharingLink::|public|additional_data(value:dict[str, Any]):None
 microsoft_agents_m365copilot_beta.generated.models.SharingLink::|public|application():Identity
@@ -83148,6 +83742,8 @@ microsoft_agents_m365copilot_beta.generated.models.SpecifiedCaptiveNetworkPlugin
 microsoft_agents_m365copilot_beta.generated.models.SpecifiedCaptiveNetworkPlugins::|static|public|create_from_discriminator_value(parse_node:ParseNode):SpecifiedCaptiveNetworkPlugins
 microsoft_agents_m365copilot_beta.generated.models.SpecifiedCaptiveNetworkPlugins~~>AdditionalDataHolder; Parsable
 microsoft_agents_m365copilot_beta.generated.models.SpendingPolicy-->Entity
+microsoft_agents_m365copilot_beta.generated.models.SpendingPolicy::|public|billing_instrument():CostManagementBillingInstrument
+microsoft_agents_m365copilot_beta.generated.models.SpendingPolicy::|public|billing_instrument(value:CostManagementBillingInstrument):None
 microsoft_agents_m365copilot_beta.generated.models.SpendingPolicy::|public|billing_methods():CostManagementBillingMethods
 microsoft_agents_m365copilot_beta.generated.models.SpendingPolicy::|public|billing_methods(value:CostManagementBillingMethods):None
 microsoft_agents_m365copilot_beta.generated.models.SpendingPolicy::|public|constructor():None
@@ -92887,6 +93483,7 @@ microsoft_agents_m365copilot_beta.generated.models.WiFiSecurityType::0004-Wpa2Pe
 microsoft_agents_m365copilot_beta.generated.models.WiFiSecurityType::0005-Wpa2Enterprise
 microsoft_agents_m365copilot_beta.generated.models.WiFiSecurityType::0006-UnknownFutureValue
 microsoft_agents_m365copilot_beta.generated.models.WiFiSecurityType::0007-Wpa3Personal
+microsoft_agents_m365copilot_beta.generated.models.WiFiSecurityType::0008-Wpa3Enterprise192Bit
 microsoft_agents_m365copilot_beta.generated.models.Win32CatalogApp-->Win32LobApp
 microsoft_agents_m365copilot_beta.generated.models.Win32CatalogApp::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.Win32CatalogApp::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
@@ -94809,6 +95406,8 @@ microsoft_agents_m365copilot_beta.generated.models.Windows10PkcsCertificateProfi
 microsoft_agents_m365copilot_beta.generated.models.Windows10PkcsCertificateProfile::|public|extended_key_usages():list[ExtendedKeyUsage]
 microsoft_agents_m365copilot_beta.generated.models.Windows10PkcsCertificateProfile::|public|extended_key_usages(value:list[ExtendedKeyUsage]):None
 microsoft_agents_m365copilot_beta.generated.models.Windows10PkcsCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.Windows10PkcsCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.Windows10PkcsCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.Windows10PkcsCertificateProfile::|public|managed_device_certificate_states():list[ManagedDeviceCertificateState]
 microsoft_agents_m365copilot_beta.generated.models.Windows10PkcsCertificateProfile::|public|managed_device_certificate_states(value:list[ManagedDeviceCertificateState]):None
 microsoft_agents_m365copilot_beta.generated.models.Windows10PkcsCertificateProfile::|public|odata_type:str
@@ -95175,9 +95774,13 @@ microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfi
 microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfile::|public|certificate_store():CertificateStore
 microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfile::|public|certificate_store(value:CertificateStore):None
 microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfile::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfile::|public|ecc_curve():EccCurve
+microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfile::|public|ecc_curve(value:EccCurve):None
 microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfile::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
 microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfile::|public|hash_algorithm():HashAlgorithms
 microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfile::|public|hash_algorithm(value:HashAlgorithms):None
+microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfile::|public|key_algorithm():CertificateProfileKeyAlgorithm
+microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfile::|public|key_algorithm(value:CertificateProfileKeyAlgorithm):None
 microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfile::|public|key_size():KeySize
 microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfile::|public|key_size(value:KeySize):None
 microsoft_agents_m365copilot_beta.generated.models.Windows81SCEPCertificateProfile::|public|key_usage():KeyUsages
@@ -97058,6 +97661,14 @@ microsoft_agents_m365copilot_beta.generated.models.WindowsMobileMSI::|public|ser
 microsoft_agents_m365copilot_beta.generated.models.WindowsMobileMSI::|public|use_device_context():bool
 microsoft_agents_m365copilot_beta.generated.models.WindowsMobileMSI::|public|use_device_context(value:bool):None
 microsoft_agents_m365copilot_beta.generated.models.WindowsMobileMSI::|static|public|create_from_discriminator_value(parse_node:ParseNode):WindowsMobileMSI
+microsoft_agents_m365copilot_beta.generated.models.WindowsMsiProductCodeDiscovery-->WindowsSoftwareDiscovery
+microsoft_agents_m365copilot_beta.generated.models.WindowsMsiProductCodeDiscovery::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.WindowsMsiProductCodeDiscovery::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.WindowsMsiProductCodeDiscovery::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.WindowsMsiProductCodeDiscovery::|public|product_code():str
+microsoft_agents_m365copilot_beta.generated.models.WindowsMsiProductCodeDiscovery::|public|product_code(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsMsiProductCodeDiscovery::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsMsiProductCodeDiscovery::|static|public|create_from_discriminator_value(parse_node:ParseNode):WindowsMsiProductCodeDiscovery
 microsoft_agents_m365copilot_beta.generated.models.WindowsNetworkIsolationPolicy::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.WindowsNetworkIsolationPolicy::|public|additional_data(value:dict[str, Any]):None
 microsoft_agents_m365copilot_beta.generated.models.WindowsNetworkIsolationPolicy::|public|constructor():None
@@ -97083,6 +97694,14 @@ microsoft_agents_m365copilot_beta.generated.models.WindowsNetworkIsolationPolicy
 microsoft_agents_m365copilot_beta.generated.models.WindowsNetworkIsolationPolicy::|public|serialize(writer:SerializationWriter):None
 microsoft_agents_m365copilot_beta.generated.models.WindowsNetworkIsolationPolicy::|static|public|create_from_discriminator_value(parse_node:ParseNode):WindowsNetworkIsolationPolicy
 microsoft_agents_m365copilot_beta.generated.models.WindowsNetworkIsolationPolicy~~>AdditionalDataHolder; Parsable
+microsoft_agents_m365copilot_beta.generated.models.WindowsPackageFullNameDiscovery-->WindowsSoftwareDiscovery
+microsoft_agents_m365copilot_beta.generated.models.WindowsPackageFullNameDiscovery::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.WindowsPackageFullNameDiscovery::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.WindowsPackageFullNameDiscovery::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.WindowsPackageFullNameDiscovery::|public|package_full_name():str
+microsoft_agents_m365copilot_beta.generated.models.WindowsPackageFullNameDiscovery::|public|package_full_name(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsPackageFullNameDiscovery::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsPackageFullNameDiscovery::|static|public|create_from_discriminator_value(parse_node:ParseNode):WindowsPackageFullNameDiscovery
 microsoft_agents_m365copilot_beta.generated.models.WindowsPackageInformation::|public|additional_data():dict[str, Any]
 microsoft_agents_m365copilot_beta.generated.models.WindowsPackageInformation::|public|additional_data(value:dict[str, Any]):None
 microsoft_agents_m365copilot_beta.generated.models.WindowsPackageInformation::|public|applicable_architecture():WindowsArchitecture
@@ -97644,6 +98263,16 @@ microsoft_agents_m365copilot_beta.generated.models.WindowsRestoreDeviceEnrollmen
 microsoft_agents_m365copilot_beta.generated.models.WindowsRestoreDeviceEnrollmentConfiguration::|public|state():Enablement
 microsoft_agents_m365copilot_beta.generated.models.WindowsRestoreDeviceEnrollmentConfiguration::|public|state(value:Enablement):None
 microsoft_agents_m365copilot_beta.generated.models.WindowsRestoreDeviceEnrollmentConfiguration::|static|public|create_from_discriminator_value(parse_node:ParseNode):WindowsRestoreDeviceEnrollmentConfiguration
+microsoft_agents_m365copilot_beta.generated.models.WindowsRestrictedSoftware-->Entity
+microsoft_agents_m365copilot_beta.generated.models.WindowsRestrictedSoftware::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.WindowsRestrictedSoftware::|public|discovery_instances():list[WindowsSoftwareDiscovery]
+microsoft_agents_m365copilot_beta.generated.models.WindowsRestrictedSoftware::|public|discovery_instances(value:list[WindowsSoftwareDiscovery]):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsRestrictedSoftware::|public|display_name():str
+microsoft_agents_m365copilot_beta.generated.models.WindowsRestrictedSoftware::|public|display_name(value:str):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsRestrictedSoftware::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.WindowsRestrictedSoftware::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.WindowsRestrictedSoftware::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsRestrictedSoftware::|static|public|create_from_discriminator_value(parse_node:ParseNode):WindowsRestrictedSoftware
 microsoft_agents_m365copilot_beta.generated.models.WindowsSetting-->Entity
 microsoft_agents_m365copilot_beta.generated.models.WindowsSetting::|public|constructor():None
 microsoft_agents_m365copilot_beta.generated.models.WindowsSetting::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
@@ -97678,6 +98307,20 @@ microsoft_agents_m365copilot_beta.generated.models.WindowsSettingType::0002-Unkn
 microsoft_agents_m365copilot_beta.generated.models.WindowsSModeConfiguration::0000-NoRestriction
 microsoft_agents_m365copilot_beta.generated.models.WindowsSModeConfiguration::0001-Block
 microsoft_agents_m365copilot_beta.generated.models.WindowsSModeConfiguration::0002-Unlock
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareCompliancePolicy-->DeviceCompliancePolicy
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareCompliancePolicy::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareCompliancePolicy::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareCompliancePolicy::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareCompliancePolicy::|public|restricted_software_items():list[WindowsRestrictedSoftware]
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareCompliancePolicy::|public|restricted_software_items(value:list[WindowsRestrictedSoftware]):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareCompliancePolicy::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareCompliancePolicy::|static|public|create_from_discriminator_value(parse_node:ParseNode):WindowsSoftwareCompliancePolicy
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareDiscovery-->Entity
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareDiscovery::|public|constructor():None
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareDiscovery::|public|get_field_deserializers():dict[str, Callable[[ParseNode], None]]
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareDiscovery::|public|odata_type:str
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareDiscovery::|public|serialize(writer:SerializationWriter):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsSoftwareDiscovery::|static|public|create_from_discriminator_value(parse_node:ParseNode):WindowsSoftwareDiscovery
 microsoft_agents_m365copilot_beta.generated.models.WindowsSpotlightEnablementSettings::0000-NotConfigured
 microsoft_agents_m365copilot_beta.generated.models.WindowsSpotlightEnablementSettings::0001-Disabled
 microsoft_agents_m365copilot_beta.generated.models.WindowsSpotlightEnablementSettings::0002-Enabled
@@ -97776,6 +98419,10 @@ microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfi
 microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|deadline_for_feature_updates_in_days(value:int):None
 microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|deadline_for_quality_updates_in_days():int
 microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|deadline_for_quality_updates_in_days(value:int):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|deadline_grace_period_for_feature_updates_in_days():int
+microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|deadline_grace_period_for_feature_updates_in_days(value:int):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|deadline_grace_period_for_quality_updates_in_days():int
+microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|deadline_grace_period_for_quality_updates_in_days(value:int):None
 microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|deadline_grace_period_in_days():int
 microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|deadline_grace_period_in_days(value:int):None
 microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|delivery_optimization_mode():WindowsDeliveryOptimizationMode
@@ -97810,6 +98457,10 @@ microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfi
 microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|odata_type:str
 microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|postpone_reboot_until_after_deadline():bool
 microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|postpone_reboot_until_after_deadline(value:bool):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|postpone_reboot_until_after_deadline_for_feature_updates():Enablement
+microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|postpone_reboot_until_after_deadline_for_feature_updates(value:Enablement):None
+microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|postpone_reboot_until_after_deadline_for_quality_updates():Enablement
+microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|postpone_reboot_until_after_deadline_for_quality_updates(value:Enablement):None
 microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|prerelease_features():PrereleaseFeatures
 microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|prerelease_features(value:PrereleaseFeatures):None
 microsoft_agents_m365copilot_beta.generated.models.WindowsUpdateForBusinessConfiguration::|public|quality_updates_deferral_period_in_days():int

@@ -15,15 +15,15 @@ from .entity import Entity
 
 @dataclass
 class ResourcePolicyRoot(Entity, Parsable):
-    # The assignments property
+    # The policy assignments in the tenant.
     assignments: Optional[list[ResourcePolicyAssignment]] = None
-    # The builtInDefinitions property
+    # The read-only Microsoft-authored policy definitions available to the tenant. Built-in definitions and their previous versions can't be created, updated, or deleted by callers.
     built_in_definitions: Optional[list[ResourcePolicyDefinition]] = None
-    # The configuration property
+    # The tenant-wide resource policy configuration singleton.
     configuration: Optional[ResourcePolicyConfiguration] = None
-    # The definitions property
+    # The customer-authored policy definitions.
     definitions: Optional[list[ResourcePolicyDefinition]] = None
-    # The deletedItems property
+    # The container for deleted definitions and assignments.
     deleted_items: Optional[ResourcePolicyDeletableRoot] = None
     # The OdataType property
     odata_type: Optional[str] = None

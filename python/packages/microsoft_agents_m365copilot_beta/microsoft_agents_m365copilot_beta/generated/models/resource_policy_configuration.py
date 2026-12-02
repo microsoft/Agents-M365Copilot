@@ -13,11 +13,11 @@ from .entity import Entity
 
 @dataclass
 class ResourcePolicyConfiguration(Entity, Parsable):
-    # The lastModifiedDateTime property
+    # The date and time the object was last modified, in ISO 8601 format and UTC. Read-only.
     last_modified_date_time: Optional[datetime.datetime] = None
     # The OdataType property
     odata_type: Optional[str] = None
-    # The privilegedReadSetting property
+    # The customer-owned application configuration for fetchAsPolicy().
     privileged_read_setting: Optional[PrivilegedReadSetting] = None
     
     @staticmethod

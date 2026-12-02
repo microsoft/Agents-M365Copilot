@@ -17,6 +17,7 @@ if TYPE_CHECKING:
     from .channel_sharing_updated_event_message_detail import ChannelSharingUpdatedEventMessageDetail
     from .channel_unset_as_favorite_by_default_event_message_detail import ChannelUnsetAsFavoriteByDefaultEventMessageDetail
     from .chat_renamed_event_message_detail import ChatRenamedEventMessageDetail
+    from .chat_to_channel_migration_event_message_detail import ChatToChannelMigrationEventMessageDetail
     from .conversation_member_role_updated_event_message_detail import ConversationMemberRoleUpdatedEventMessageDetail
     from .meeting_policy_updated_event_message_detail import MeetingPolicyUpdatedEventMessageDetail
     from .members_added_event_message_detail import MembersAddedEventMessageDetail
@@ -109,6 +110,10 @@ class EventMessageDetail(AdditionalDataHolder, Parsable):
             from .chat_renamed_event_message_detail import ChatRenamedEventMessageDetail
 
             return ChatRenamedEventMessageDetail()
+        if mapping_value.casefold() == "#microsoft.graph.chatToChannelMigrationEventMessageDetail".casefold():
+            from .chat_to_channel_migration_event_message_detail import ChatToChannelMigrationEventMessageDetail
+
+            return ChatToChannelMigrationEventMessageDetail()
         if mapping_value.casefold() == "#microsoft.graph.conversationMemberRoleUpdatedEventMessageDetail".casefold():
             from .conversation_member_role_updated_event_message_detail import ConversationMemberRoleUpdatedEventMessageDetail
 
@@ -204,6 +209,7 @@ class EventMessageDetail(AdditionalDataHolder, Parsable):
         from .channel_sharing_updated_event_message_detail import ChannelSharingUpdatedEventMessageDetail
         from .channel_unset_as_favorite_by_default_event_message_detail import ChannelUnsetAsFavoriteByDefaultEventMessageDetail
         from .chat_renamed_event_message_detail import ChatRenamedEventMessageDetail
+        from .chat_to_channel_migration_event_message_detail import ChatToChannelMigrationEventMessageDetail
         from .conversation_member_role_updated_event_message_detail import ConversationMemberRoleUpdatedEventMessageDetail
         from .meeting_policy_updated_event_message_detail import MeetingPolicyUpdatedEventMessageDetail
         from .members_added_event_message_detail import MembersAddedEventMessageDetail
@@ -236,6 +242,7 @@ class EventMessageDetail(AdditionalDataHolder, Parsable):
         from .channel_sharing_updated_event_message_detail import ChannelSharingUpdatedEventMessageDetail
         from .channel_unset_as_favorite_by_default_event_message_detail import ChannelUnsetAsFavoriteByDefaultEventMessageDetail
         from .chat_renamed_event_message_detail import ChatRenamedEventMessageDetail
+        from .chat_to_channel_migration_event_message_detail import ChatToChannelMigrationEventMessageDetail
         from .conversation_member_role_updated_event_message_detail import ConversationMemberRoleUpdatedEventMessageDetail
         from .meeting_policy_updated_event_message_detail import MeetingPolicyUpdatedEventMessageDetail
         from .members_added_event_message_detail import MembersAddedEventMessageDetail

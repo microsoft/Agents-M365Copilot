@@ -13,21 +13,21 @@ from .entity import Entity
 
 @dataclass
 class CloudPcUserProfileSnapshot(Entity, Parsable):
-    # The cloudProfileId property
+    # Indicates the unique identifier of the user settings persistence profile that this snapshot belongs to. Used to associate a snapshot with its parent profile. Read-only. Not nullable.
     cloud_profile_id: Optional[str] = None
-    # The createdDateTime property
+    # Indicates the date and time at which the snapshot was taken. The value can't be modified and is automatically populated when the snapshot is created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 looks like this: 2014-01-01T00:00:00Z. Read-only. Not nullable.
     created_date_time: Optional[datetime.datetime] = None
-    # The expirationDateTime property
+    # Indicates the date and time when the snapshot expires and is no longer available for restore or export. The value is automatically calculated by the system. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 looks like this: 2014-01-01T00:00:00Z. Read-only. Nullable.
     expiration_date_time: Optional[datetime.datetime] = None
-    # The lastRestoredDateTime property
+    # Indicates the date and time when this snapshot was last used for a restore operation. The value is null if the snapshot was never restored. The timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 looks like this: 2014-01-01T00:00:00Z. Read-only. Nullable.
     last_restored_date_time: Optional[datetime.datetime] = None
     # The OdataType property
     odata_type: Optional[str] = None
-    # The snapshotSizeInGB property
+    # Indicates the size of the snapshot in gigabytes (GB). Read-only. Nullable.
     snapshot_size_in_g_b: Optional[int] = None
     # The snapshotType property
     snapshot_type: Optional[CloudPcUserSettingsPersistenceSnapshotType] = None
-    # The userPrincipalName property
+    # Indicates the user principal name (UPN) of the user who owns the profile. Example: json@contoso.com. Read-only. Not nullable.
     user_principal_name: Optional[str] = None
     
     @staticmethod
