@@ -878,6 +878,8 @@ microsoft_agents_m365copilot.generated.models.CopilotPackage::|public|manifest_i
 microsoft_agents_m365copilot.generated.models.CopilotPackage::|public|manifest_version():str
 microsoft_agents_m365copilot.generated.models.CopilotPackage::|public|manifest_version(value:str):None
 microsoft_agents_m365copilot.generated.models.CopilotPackage::|public|odata_type:str
+microsoft_agents_m365copilot.generated.models.CopilotPackage::|public|owners():list[PackageAccessEntity]
+microsoft_agents_m365copilot.generated.models.CopilotPackage::|public|owners(value:list[PackageAccessEntity]):None
 microsoft_agents_m365copilot.generated.models.CopilotPackage::|public|owner_id():str
 microsoft_agents_m365copilot.generated.models.CopilotPackage::|public|owner_id(value:str):None
 microsoft_agents_m365copilot.generated.models.CopilotPackage::|public|platform():str
