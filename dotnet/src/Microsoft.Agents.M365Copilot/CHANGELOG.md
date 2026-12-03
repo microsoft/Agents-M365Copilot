@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.12.0](https://github.com/microsoft/Agents-M365Copilot/compare/Microsoft.Agents.M365Copilot-v1.11.0...Microsoft.Agents.M365Copilot-v1.12.0) (2026-12-03)
+
+
+### Features
+
+* **generation:** update request builders and models for dotnet v1 ([8827074](https://github.com/microsoft/Agents-M365Copilot/commit/8827074239b621f041957c04f728169efb7d4fe1))
+* **generation:** update request builders and models for dotnet v1 ([28a141d](https://github.com/microsoft/Agents-M365Copilot/commit/28a141dfaac86418a674c17da24209fe469c471b))
+
 ## [1.11.0](https://github.com/microsoft/Agents-M365Copilot/compare/Microsoft.Agents.M365Copilot-v1.10.0...Microsoft.Agents.M365Copilot-v1.11.0) (2026-10-22)
 
 
