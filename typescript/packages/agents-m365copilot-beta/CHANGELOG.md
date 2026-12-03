@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.0-preview.23](https://github.com/microsoft/Agents-M365Copilot/compare/@microsoft/agents-m365copilot-beta-v1.0.0-preview.22...@microsoft/agents-m365copilot-beta-v1.0.0-preview.23) (2026-12-03)
+
+
+### Features
+
+* **generation:** update request builders and models for typescript beta ([b835093](https://github.com/microsoft/Agents-M365Copilot/commit/b835093931e42989f3341bdf8819f5488a6f8c68))
+* **generation:** update request builders and models for typescript beta ([ff61a46](https://github.com/microsoft/Agents-M365Copilot/commit/ff61a46355ec727bd3e30fa829779c6cbc0a395a))
+* **generation:** update request builders and models for typescript beta ([#604](https://github.com/microsoft/Agents-M365Copilot/issues/604)) ([bf3d52f](https://github.com/microsoft/Agents-M365Copilot/commit/bf3d52f6f3802074931edfc6bf1be9ac879f801e))
+
 ## [1.0.0-preview.22](https://github.com/microsoft/Agents-M365Copilot/compare/@microsoft/agents-m365copilot-beta-v1.0.0-preview.21...@microsoft/agents-m365copilot-beta-v1.0.0-preview.22) (2026-10-06)
 
 
