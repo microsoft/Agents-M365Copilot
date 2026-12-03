@@ -10,6 +10,7 @@ if TYPE_CHECKING:
     from .android_work_profile_cross_profile_data_sharing_type import AndroidWorkProfileCrossProfileDataSharingType
     from .android_work_profile_default_app_permission_policy_type import AndroidWorkProfileDefaultAppPermissionPolicyType
     from .android_work_profile_required_password_type import AndroidWorkProfileRequiredPasswordType
+    from .android_work_profile_work_account_setup_config_authentication_type import AndroidWorkProfileWorkAccountSetupConfigAuthenticationType
     from .device_configuration import DeviceConfiguration
 
 from .device_configuration import DeviceConfiguration
@@ -53,6 +54,8 @@ class AndroidWorkProfileGeneralDeviceConfiguration(DeviceConfiguration, Parsable
     vpn_always_on_package_identifier: Optional[str] = None
     # Enable lockdown mode for always-on VPN.
     vpn_enable_always_on_lockdown_mode: Optional[bool] = None
+    # Indicates the authentication requirement for the user's Google Workspace account on an Android Work Profile device.
+    work_account_setup_config_authentication_type: Optional[AndroidWorkProfileWorkAccountSetupConfigAuthenticationType] = None
     # An enum representing possible values for account use in work profile.
     work_profile_account_use: Optional[AndroidWorkProfileAccountUse] = None
     # Indicates whether to allow installation of apps from unknown sources.
@@ -139,6 +142,7 @@ class AndroidWorkProfileGeneralDeviceConfiguration(DeviceConfiguration, Parsable
         from .android_work_profile_cross_profile_data_sharing_type import AndroidWorkProfileCrossProfileDataSharingType
         from .android_work_profile_default_app_permission_policy_type import AndroidWorkProfileDefaultAppPermissionPolicyType
         from .android_work_profile_required_password_type import AndroidWorkProfileRequiredPasswordType
+        from .android_work_profile_work_account_setup_config_authentication_type import AndroidWorkProfileWorkAccountSetupConfigAuthenticationType
         from .device_configuration import DeviceConfiguration
 
         from .android_required_password_complexity import AndroidRequiredPasswordComplexity
@@ -146,6 +150,7 @@ class AndroidWorkProfileGeneralDeviceConfiguration(DeviceConfiguration, Parsable
         from .android_work_profile_cross_profile_data_sharing_type import AndroidWorkProfileCrossProfileDataSharingType
         from .android_work_profile_default_app_permission_policy_type import AndroidWorkProfileDefaultAppPermissionPolicyType
         from .android_work_profile_required_password_type import AndroidWorkProfileRequiredPasswordType
+        from .android_work_profile_work_account_setup_config_authentication_type import AndroidWorkProfileWorkAccountSetupConfigAuthenticationType
         from .device_configuration import DeviceConfiguration
 
         fields: dict[str, Callable[[Any], None]] = {
@@ -165,6 +170,7 @@ class AndroidWorkProfileGeneralDeviceConfiguration(DeviceConfiguration, Parsable
             "securityRequireVerifyApps": lambda n : setattr(self, 'security_require_verify_apps', n.get_bool_value()),
             "vpnAlwaysOnPackageIdentifier": lambda n : setattr(self, 'vpn_always_on_package_identifier', n.get_str_value()),
             "vpnEnableAlwaysOnLockdownMode": lambda n : setattr(self, 'vpn_enable_always_on_lockdown_mode', n.get_bool_value()),
+            "workAccountSetupConfigAuthenticationType": lambda n : setattr(self, 'work_account_setup_config_authentication_type', n.get_enum_value(AndroidWorkProfileWorkAccountSetupConfigAuthenticationType)),
             "workProfileAccountUse": lambda n : setattr(self, 'work_profile_account_use', n.get_enum_value(AndroidWorkProfileAccountUse)),
             "workProfileAllowAppInstallsFromUnknownSources": lambda n : setattr(self, 'work_profile_allow_app_installs_from_unknown_sources', n.get_bool_value()),
             "workProfileAllowWidgets": lambda n : setattr(self, 'work_profile_allow_widgets', n.get_bool_value()),
@@ -227,6 +233,7 @@ class AndroidWorkProfileGeneralDeviceConfiguration(DeviceConfiguration, Parsable
         writer.write_bool_value("securityRequireVerifyApps", self.security_require_verify_apps)
         writer.write_str_value("vpnAlwaysOnPackageIdentifier", self.vpn_always_on_package_identifier)
         writer.write_bool_value("vpnEnableAlwaysOnLockdownMode", self.vpn_enable_always_on_lockdown_mode)
+        writer.write_enum_value("workAccountSetupConfigAuthenticationType", self.work_account_setup_config_authentication_type)
         writer.write_enum_value("workProfileAccountUse", self.work_profile_account_use)
         writer.write_bool_value("workProfileAllowAppInstallsFromUnknownSources", self.work_profile_allow_app_installs_from_unknown_sources)
         writer.write_bool_value("workProfileAllowWidgets", self.work_profile_allow_widgets)

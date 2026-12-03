@@ -20,6 +20,7 @@ if TYPE_CHECKING:
     from .threat_intelligence_policy import ThreatIntelligencePolicy
     from .tls_inspection_policy import TlsInspectionPolicy
     from .tls_termination import TlsTermination
+    from .web_filtering_policy import WebFilteringPolicy
 
 from ..entity import Entity
 
@@ -55,6 +56,8 @@ class NetworkAccessRoot(Entity, Parsable):
     tls: Optional[TlsTermination] = None
     # Allows you to configure TLS termination for your organization's network traffic through Global Secure Access.
     tls_inspection_policies: Optional[list[TlsInspectionPolicy]] = None
+    # The web filtering policies that define how Global Secure Access allows or blocks web traffic.
+    web_filtering_policies: Optional[list[WebFilteringPolicy]] = None
     
     @staticmethod
     def create_from_discriminator_value(parse_node: ParseNode) -> NetworkAccessRoot:
@@ -87,6 +90,7 @@ class NetworkAccessRoot(Entity, Parsable):
         from .threat_intelligence_policy import ThreatIntelligencePolicy
         from .tls_inspection_policy import TlsInspectionPolicy
         from .tls_termination import TlsTermination
+        from .web_filtering_policy import WebFilteringPolicy
 
         from ..entity import Entity
         from .alert import Alert
@@ -103,6 +107,7 @@ class NetworkAccessRoot(Entity, Parsable):
         from .threat_intelligence_policy import ThreatIntelligencePolicy
         from .tls_inspection_policy import TlsInspectionPolicy
         from .tls_termination import TlsTermination
+        from .web_filtering_policy import WebFilteringPolicy
 
         fields: dict[str, Callable[[Any], None]] = {
             "alerts": lambda n : setattr(self, 'alerts', n.get_collection_of_object_values(Alert)),
@@ -119,6 +124,7 @@ class NetworkAccessRoot(Entity, Parsable):
             "threatIntelligencePolicies": lambda n : setattr(self, 'threat_intelligence_policies', n.get_collection_of_object_values(ThreatIntelligencePolicy)),
             "tls": lambda n : setattr(self, 'tls', n.get_object_value(TlsTermination)),
             "tlsInspectionPolicies": lambda n : setattr(self, 'tls_inspection_policies', n.get_collection_of_object_values(TlsInspectionPolicy)),
+            "webFilteringPolicies": lambda n : setattr(self, 'web_filtering_policies', n.get_collection_of_object_values(WebFilteringPolicy)),
         }
         super_fields = super().get_field_deserializers()
         fields.update(super_fields)
@@ -147,5 +153,6 @@ class NetworkAccessRoot(Entity, Parsable):
         writer.write_collection_of_object_values("threatIntelligencePolicies", self.threat_intelligence_policies)
         writer.write_object_value("tls", self.tls)
         writer.write_collection_of_object_values("tlsInspectionPolicies", self.tls_inspection_policies)
+        writer.write_collection_of_object_values("webFilteringPolicies", self.web_filtering_policies)
     
 

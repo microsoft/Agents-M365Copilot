@@ -5,4 +5,5 @@ class LifecyclePolicyComplianceState(str, Enum):
     Warning = "warning",
     WarningNotify = "warningNotify",
     NonCompliant = "nonCompliant",
+    UnknownFutureValue = "unknownFutureValue",
 

@@ -7,6 +7,7 @@ from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
     from .classification_error import ClassificationError
+    from .classification_grading_job_response import ClassificationGradingJobResponse
     from .classification_job_response import ClassificationJobResponse
     from .dlp_evaluate_policies_job_response import DlpEvaluatePoliciesJobResponse
     from .entity import Entity
@@ -51,6 +52,10 @@ class JobResponseBase(Entity, Parsable):
             mapping_value = None
         if not mapping_value:
             return JobResponseBase()
+        if mapping_value.casefold() == "#microsoft.graph.classificationGradingJobResponse".casefold():
+            from .classification_grading_job_response import ClassificationGradingJobResponse
+
+            return ClassificationGradingJobResponse()
         if mapping_value.casefold() == "#microsoft.graph.classificationJobResponse".casefold():
             from .classification_job_response import ClassificationJobResponse
 
@@ -71,12 +76,14 @@ class JobResponseBase(Entity, Parsable):
         Returns: dict[str, Callable[[ParseNode], None]]
         """
         from .classification_error import ClassificationError
+        from .classification_grading_job_response import ClassificationGradingJobResponse
         from .classification_job_response import ClassificationJobResponse
         from .dlp_evaluate_policies_job_response import DlpEvaluatePoliciesJobResponse
         from .entity import Entity
         from .evaluate_label_job_response import EvaluateLabelJobResponse
 
         from .classification_error import ClassificationError
+        from .classification_grading_job_response import ClassificationGradingJobResponse
         from .classification_job_response import ClassificationJobResponse
         from .dlp_evaluate_policies_job_response import DlpEvaluatePoliciesJobResponse
         from .entity import Entity
