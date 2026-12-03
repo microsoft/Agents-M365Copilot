@@ -16,6 +16,7 @@ if TYPE_CHECKING:
     from .entity import Entity
     from .request_activity import RequestActivity
     from .request_schedule import RequestSchedule
+    from .resource_role_risk_analysis_result import ResourceRoleRiskAnalysisResult
     from .verified_credential_data import VerifiedCredentialData
 
 from .entity import Entity
@@ -56,6 +57,8 @@ class AccessPackageAssignmentRequest(Entity, Parsable):
     request_type: Optional[str] = None
     # The subject who requested or, if a direct assignment, was assigned. Read-only. Nullable. Supports $expand.
     requestor: Optional[AccessPackageSubject] = None
+    # Risk analysis results grouped by resource role for this request. Inclusion depends on the caller and read operation. Read-only. Not nullable when included.
+    resource_role_risk_analysis_results: Optional[list[ResourceRoleRiskAnalysisResult]] = None
     # The range of dates that access is to be assigned to the requestor. Read-only.
     schedule: Optional[RequestSchedule] = None
     # The details of the verifiable credential that the requestor presented, such as the issuer and claims. Read-only.
@@ -87,6 +90,7 @@ class AccessPackageAssignmentRequest(Entity, Parsable):
         from .entity import Entity
         from .request_activity import RequestActivity
         from .request_schedule import RequestSchedule
+        from .resource_role_risk_analysis_result import ResourceRoleRiskAnalysisResult
         from .verified_credential_data import VerifiedCredentialData
 
         from .access_package import AccessPackage
@@ -99,6 +103,7 @@ class AccessPackageAssignmentRequest(Entity, Parsable):
         from .entity import Entity
         from .request_activity import RequestActivity
         from .request_schedule import RequestSchedule
+        from .resource_role_risk_analysis_result import ResourceRoleRiskAnalysisResult
         from .verified_credential_data import VerifiedCredentialData
 
         fields: dict[str, Callable[[Any], None]] = {
@@ -118,6 +123,7 @@ class AccessPackageAssignmentRequest(Entity, Parsable):
             "requestStatus": lambda n : setattr(self, 'request_status', n.get_str_value()),
             "requestType": lambda n : setattr(self, 'request_type', n.get_str_value()),
             "requestor": lambda n : setattr(self, 'requestor', n.get_object_value(AccessPackageSubject)),
+            "resourceRoleRiskAnalysisResults": lambda n : setattr(self, 'resource_role_risk_analysis_results', n.get_collection_of_object_values(ResourceRoleRiskAnalysisResult)),
             "schedule": lambda n : setattr(self, 'schedule', n.get_object_value(RequestSchedule)),
             "verifiedCredentialsData": lambda n : setattr(self, 'verified_credentials_data', n.get_collection_of_object_values(VerifiedCredentialData)),
         }
@@ -150,6 +156,7 @@ class AccessPackageAssignmentRequest(Entity, Parsable):
         writer.write_str_value("requestStatus", self.request_status)
         writer.write_str_value("requestType", self.request_type)
         writer.write_object_value("requestor", self.requestor)
+        writer.write_collection_of_object_values("resourceRoleRiskAnalysisResults", self.resource_role_risk_analysis_results)
         writer.write_object_value("schedule", self.schedule)
         writer.write_collection_of_object_values("verifiedCredentialsData", self.verified_credentials_data)
     

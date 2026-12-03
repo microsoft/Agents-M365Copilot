@@ -6,6 +6,7 @@ from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
     from ..entity import Entity
+    from .recovery_configuration import RecoveryConfiguration
     from .recovery_job_base import RecoveryJobBase
     from .snapshot import Snapshot
 
@@ -13,6 +14,8 @@ from ..entity import Entity
 
 @dataclass
 class Recovery(Entity, Parsable):
+    # The configuration property
+    configuration: Optional[RecoveryConfiguration] = None
     # Collection of all recovery jobs (both preview and recovery) for the tenant.
     jobs: Optional[list[RecoveryJobBase]] = None
     # The OdataType property
@@ -37,14 +40,17 @@ class Recovery(Entity, Parsable):
         Returns: dict[str, Callable[[ParseNode], None]]
         """
         from ..entity import Entity
+        from .recovery_configuration import RecoveryConfiguration
         from .recovery_job_base import RecoveryJobBase
         from .snapshot import Snapshot
 
         from ..entity import Entity
+        from .recovery_configuration import RecoveryConfiguration
         from .recovery_job_base import RecoveryJobBase
         from .snapshot import Snapshot
 
         fields: dict[str, Callable[[Any], None]] = {
+            "configuration": lambda n : setattr(self, 'configuration', n.get_object_value(RecoveryConfiguration)),
             "jobs": lambda n : setattr(self, 'jobs', n.get_collection_of_object_values(RecoveryJobBase)),
             "snapshots": lambda n : setattr(self, 'snapshots', n.get_collection_of_object_values(Snapshot)),
         }
@@ -61,6 +67,7 @@ class Recovery(Entity, Parsable):
         if writer is None:
             raise TypeError("writer cannot be null.")
         super().serialize(writer)
+        writer.write_object_value("configuration", self.configuration)
         writer.write_collection_of_object_values("jobs", self.jobs)
         writer.write_collection_of_object_values("snapshots", self.snapshots)
     

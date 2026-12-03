@@ -30,6 +30,8 @@ class AndroidManagedStoreAccountEnterpriseSettings(Entity, Parsable):
     device_owner_management_enabled: Optional[bool] = None
     # Android for Work device management targeting type for the account
     enrollment_target: Optional[AndroidManagedStoreAccountEnrollmentTarget] = None
+    # The Google enterprise identifier associated with the tenant's Managed Google Play binding. Read-only.
+    google_enterprise_id: Optional[str] = None
     # Last completion time for app sync
     last_app_sync_date_time: Optional[datetime.datetime] = None
     # Sync status of the tenant with the Google EMM API
@@ -85,6 +87,7 @@ class AndroidManagedStoreAccountEnterpriseSettings(Entity, Parsable):
             "companyCodes": lambda n : setattr(self, 'company_codes', n.get_collection_of_object_values(AndroidEnrollmentCompanyCode)),
             "deviceOwnerManagementEnabled": lambda n : setattr(self, 'device_owner_management_enabled', n.get_bool_value()),
             "enrollmentTarget": lambda n : setattr(self, 'enrollment_target', n.get_enum_value(AndroidManagedStoreAccountEnrollmentTarget)),
+            "googleEnterpriseId": lambda n : setattr(self, 'google_enterprise_id', n.get_str_value()),
             "lastAppSyncDateTime": lambda n : setattr(self, 'last_app_sync_date_time', n.get_datetime_value()),
             "lastAppSyncStatus": lambda n : setattr(self, 'last_app_sync_status', n.get_enum_value(AndroidManagedStoreAccountAppSyncStatus)),
             "lastModifiedDateTime": lambda n : setattr(self, 'last_modified_date_time', n.get_datetime_value()),

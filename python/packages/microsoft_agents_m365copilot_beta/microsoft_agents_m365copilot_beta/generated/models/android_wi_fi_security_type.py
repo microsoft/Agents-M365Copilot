@@ -13,4 +13,6 @@ class AndroidWiFiSecurityType(str, Enum):
     WpaPersonal = "wpaPersonal",
     # Evolvable enumeration sentinel value. Do not use.
     UnknownFutureValue = "unknownFutureValue",
+    # Indicates Android Wi-Fi Security Type is set to WPA3-Enterprise 192-bit mode. Must use AndroidWorkProfileEnterpriseWifiConfiguration type to configure enterprise options.
+    Wpa3Enterprise192Bit = "wpa3Enterprise192Bit",
 

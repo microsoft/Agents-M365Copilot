@@ -20,6 +20,8 @@ class BaselineResource(AdditionalDataHolder, Parsable):
     properties: Optional[OpenComplexDictionaryType] = None
     # Name of the resource type.
     resource_type: Optional[str] = None
+    # The processing framework for this resource. A missing value or 0 identifies a DSC-based resource; 1 identifies a V2-framework resource. Set this property to 1 for resources that require the V2 framework.
+    resource_version: Optional[int] = None
     
     @staticmethod
     def create_from_discriminator_value(parse_node: ParseNode) -> BaselineResource:
@@ -46,6 +48,7 @@ class BaselineResource(AdditionalDataHolder, Parsable):
             "@odata.type": lambda n : setattr(self, 'odata_type', n.get_str_value()),
             "properties": lambda n : setattr(self, 'properties', n.get_object_value(OpenComplexDictionaryType)),
             "resourceType": lambda n : setattr(self, 'resource_type', n.get_str_value()),
+            "resourceVersion": lambda n : setattr(self, 'resource_version', n.get_int_value()),
         }
         return fields
     
@@ -61,6 +64,7 @@ class BaselineResource(AdditionalDataHolder, Parsable):
         writer.write_str_value("@odata.type", self.odata_type)
         writer.write_object_value("properties", self.properties)
         writer.write_str_value("resourceType", self.resource_type)
+        writer.write_int_value("resourceVersion", self.resource_version)
         writer.write_additional_data_value(self.additional_data)
     
 

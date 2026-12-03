@@ -38,6 +38,10 @@ class WindowsUpdateForBusinessConfiguration(DeviceConfiguration, Parsable):
     deadline_for_feature_updates_in_days: Optional[int] = None
     # Number of days before quality updates are installed automatically with valid range from 0 to 30 days. Returned by default. Query parameters are not supported.
     deadline_for_quality_updates_in_days: Optional[int] = None
+    # Number of days after the feature update deadline until restarts occur automatically, with valid range from 0 to 7 days. Returned by default. Query parameters are not supported.
+    deadline_grace_period_for_feature_updates_in_days: Optional[int] = None
+    # Number of days after the quality update deadline until restarts occur automatically, with valid range from 0 to 7 days. Returned by default. Query parameters are not supported.
+    deadline_grace_period_for_quality_updates_in_days: Optional[int] = None
     # Number of days after deadline until restarts occur automatically with valid range from 0 to 7 days. Returned by default. Query parameters are not supported.
     deadline_grace_period_in_days: Optional[int] = None
     # Delivery optimization mode for peer distribution
@@ -70,6 +74,10 @@ class WindowsUpdateForBusinessConfiguration(DeviceConfiguration, Parsable):
     microsoft_update_service_allowed: Optional[bool] = None
     # When TRUE the device should wait until deadline for rebooting outside of active hours. When FALSE the device should not wait until deadline for rebooting outside of active hours. Returned by default. Query parameters are not supported.
     postpone_reboot_until_after_deadline: Optional[bool] = None
+    # Possible values of a property
+    postpone_reboot_until_after_deadline_for_feature_updates: Optional[Enablement] = None
+    # Possible values of a property
+    postpone_reboot_until_after_deadline_for_quality_updates: Optional[Enablement] = None
     # Possible values for pre-release features.
     prerelease_features: Optional[PrereleaseFeatures] = None
     # Defer Quality Updates by these many days with valid range from 0 to 30 days. Returned by default. Query parameters are not supported.
@@ -144,6 +152,8 @@ class WindowsUpdateForBusinessConfiguration(DeviceConfiguration, Parsable):
             "businessReadyUpdatesOnly": lambda n : setattr(self, 'business_ready_updates_only', n.get_enum_value(WindowsUpdateType)),
             "deadlineForFeatureUpdatesInDays": lambda n : setattr(self, 'deadline_for_feature_updates_in_days', n.get_int_value()),
             "deadlineForQualityUpdatesInDays": lambda n : setattr(self, 'deadline_for_quality_updates_in_days', n.get_int_value()),
+            "deadlineGracePeriodForFeatureUpdatesInDays": lambda n : setattr(self, 'deadline_grace_period_for_feature_updates_in_days', n.get_int_value()),
+            "deadlineGracePeriodForQualityUpdatesInDays": lambda n : setattr(self, 'deadline_grace_period_for_quality_updates_in_days', n.get_int_value()),
             "deadlineGracePeriodInDays": lambda n : setattr(self, 'deadline_grace_period_in_days', n.get_int_value()),
             "deliveryOptimizationMode": lambda n : setattr(self, 'delivery_optimization_mode', n.get_enum_value(WindowsDeliveryOptimizationMode)),
             "driversExcluded": lambda n : setattr(self, 'drivers_excluded', n.get_bool_value()),
@@ -160,6 +170,8 @@ class WindowsUpdateForBusinessConfiguration(DeviceConfiguration, Parsable):
             "installationSchedule": lambda n : setattr(self, 'installation_schedule', n.get_object_value(WindowsUpdateInstallScheduleType)),
             "microsoftUpdateServiceAllowed": lambda n : setattr(self, 'microsoft_update_service_allowed', n.get_bool_value()),
             "postponeRebootUntilAfterDeadline": lambda n : setattr(self, 'postpone_reboot_until_after_deadline', n.get_bool_value()),
+            "postponeRebootUntilAfterDeadlineForFeatureUpdates": lambda n : setattr(self, 'postpone_reboot_until_after_deadline_for_feature_updates', n.get_enum_value(Enablement)),
+            "postponeRebootUntilAfterDeadlineForQualityUpdates": lambda n : setattr(self, 'postpone_reboot_until_after_deadline_for_quality_updates', n.get_enum_value(Enablement)),
             "prereleaseFeatures": lambda n : setattr(self, 'prerelease_features', n.get_enum_value(PrereleaseFeatures)),
             "qualityUpdatesDeferralPeriodInDays": lambda n : setattr(self, 'quality_updates_deferral_period_in_days', n.get_int_value()),
             "qualityUpdatesPauseExpiryDateTime": lambda n : setattr(self, 'quality_updates_pause_expiry_date_time', n.get_datetime_value()),
@@ -194,6 +206,8 @@ class WindowsUpdateForBusinessConfiguration(DeviceConfiguration, Parsable):
         writer.write_enum_value("businessReadyUpdatesOnly", self.business_ready_updates_only)
         writer.write_int_value("deadlineForFeatureUpdatesInDays", self.deadline_for_feature_updates_in_days)
         writer.write_int_value("deadlineForQualityUpdatesInDays", self.deadline_for_quality_updates_in_days)
+        writer.write_int_value("deadlineGracePeriodForFeatureUpdatesInDays", self.deadline_grace_period_for_feature_updates_in_days)
+        writer.write_int_value("deadlineGracePeriodForQualityUpdatesInDays", self.deadline_grace_period_for_quality_updates_in_days)
         writer.write_int_value("deadlineGracePeriodInDays", self.deadline_grace_period_in_days)
         writer.write_enum_value("deliveryOptimizationMode", self.delivery_optimization_mode)
         writer.write_bool_value("driversExcluded", self.drivers_excluded)
@@ -209,6 +223,8 @@ class WindowsUpdateForBusinessConfiguration(DeviceConfiguration, Parsable):
         writer.write_object_value("installationSchedule", self.installation_schedule)
         writer.write_bool_value("microsoftUpdateServiceAllowed", self.microsoft_update_service_allowed)
         writer.write_bool_value("postponeRebootUntilAfterDeadline", self.postpone_reboot_until_after_deadline)
+        writer.write_enum_value("postponeRebootUntilAfterDeadlineForFeatureUpdates", self.postpone_reboot_until_after_deadline_for_feature_updates)
+        writer.write_enum_value("postponeRebootUntilAfterDeadlineForQualityUpdates", self.postpone_reboot_until_after_deadline_for_quality_updates)
         writer.write_enum_value("prereleaseFeatures", self.prerelease_features)
         writer.write_int_value("qualityUpdatesDeferralPeriodInDays", self.quality_updates_deferral_period_in_days)
         writer.write_datetime_value("qualityUpdatesPauseExpiryDateTime", self.quality_updates_pause_expiry_date_time)

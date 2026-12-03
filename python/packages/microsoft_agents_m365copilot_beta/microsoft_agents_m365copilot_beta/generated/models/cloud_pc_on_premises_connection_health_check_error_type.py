@@ -21,6 +21,7 @@ class CloudPcOnPremisesConnectionHealthCheckErrorType(str, Enum):
     EndpointConnectivityCheckAzureADUrlNotAllowListed = "endpointConnectivityCheckAzureADUrlNotAllowListed",
     EndpointConnectivityCheckLocaleUrlNotAllowListed = "endpointConnectivityCheckLocaleUrlNotAllowListed",
     EndpointConnectivityCheckVMAgentEndPointCommunicationError = "endpointConnectivityCheckVMAgentEndPointCommunicationError",
+    EndpointConnectivityCheckAllEndpointChecksFailed = "endpointConnectivityCheckAllEndpointChecksFailed",
     EndpointConnectivityCheckUnknownError = "endpointConnectivityCheckUnknownError",
     AzureAdDeviceSyncCheckDeviceNotFound = "azureAdDeviceSyncCheckDeviceNotFound",
     AzureAdDeviceSyncCheckLongSyncCircle = "azureAdDeviceSyncCheckLongSyncCircle",

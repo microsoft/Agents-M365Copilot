@@ -29,6 +29,8 @@ class ConfigurationDrift(Entity, Parsable):
     resource_instance_identifier: Optional[OpenComplexDictionaryType] = None
     # Resource for which the drift is detected. Supports $filter (eq, ne, startsWith).
     resource_type: Optional[str] = None
+    # The processing framework for the baseline resource. A missing value or 0 identifies a DSC-based resource; 1 identifies a V2-framework resource.
+    resource_version: Optional[int] = None
     # The status property
     status: Optional[DriftStatus] = None
     # Globally unique identifier (GUID) of the tenant for which the monitor runs. Fetched automatically by the system. Supports $filter (eq, ne).
@@ -67,6 +69,7 @@ class ConfigurationDrift(Entity, Parsable):
             "monitorId": lambda n : setattr(self, 'monitor_id', n.get_str_value()),
             "resourceInstanceIdentifier": lambda n : setattr(self, 'resource_instance_identifier', n.get_object_value(OpenComplexDictionaryType)),
             "resourceType": lambda n : setattr(self, 'resource_type', n.get_str_value()),
+            "resourceVersion": lambda n : setattr(self, 'resource_version', n.get_int_value()),
             "status": lambda n : setattr(self, 'status', n.get_enum_value(DriftStatus)),
             "tenantId": lambda n : setattr(self, 'tenant_id', n.get_str_value()),
         }

@@ -12,13 +12,13 @@ class PolicyAppliesTo(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # The includeDerivedTypes property
+    # Indicates whether applicability includes derived resource types. The default is true for resource targets. Action targets use exact matching; omit includeDerivedTypes from the metadata selector for action targets. Read-only.
     include_derived_types: Optional[bool] = None
     # The OdataType property
     odata_type: Optional[str] = None
     # The operations property
     operations: Optional[PolicyApplicableOperations] = None
-    # The resourceName property
+    # The entity type name or fully qualified action name extracted from metadata.selector.resourceName, such as microsoft.graph.application or microsoft.graph.application/microsoft.graph.addPassword. Supports $filter (eq) through rule/appliesTo/resourceName on policy definitions. Read-only.
     resource_name: Optional[str] = None
     
     @staticmethod

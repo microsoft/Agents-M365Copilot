@@ -9,7 +9,7 @@ class PrivilegedReadSetting(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # The appId property
+    # The customer-owned application's client ID used for fetchAsPolicy() calls. Setting this value activates privileged reads for the tenant. When absent or null, privileged reads are disabled and fetchAsPolicy() fails with HTTP 403.
     app_id: Optional[str] = None
     # The OdataType property
     odata_type: Optional[str] = None

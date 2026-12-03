@@ -6,6 +6,7 @@ from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
     from .android_for_work_certificate_profile_base import AndroidForWorkCertificateProfileBase
+    from .certificate_profile_key_algorithm import CertificateProfileKeyAlgorithm
     from .managed_device_certificate_state import ManagedDeviceCertificateState
 
 from .android_for_work_certificate_profile_base import AndroidForWorkCertificateProfileBase
@@ -23,6 +24,8 @@ class AndroidForWorkPkcsCertificateProfile(AndroidForWorkCertificateProfileBase,
     certification_authority: Optional[str] = None
     # PKCS Certification Authority Name
     certification_authority_name: Optional[str] = None
+    # Key algorithm requested for the certificate. If omitted, the service uses RSA for backward compatibility. The value cannot be changed after creation.
+    key_algorithm: Optional[CertificateProfileKeyAlgorithm] = None
     # Certificate state for devices. This collection can contain a maximum of 2147483647 elements.
     managed_device_certificate_states: Optional[list[ManagedDeviceCertificateState]] = None
     # Custom String that defines the AAD Attribute.
@@ -45,15 +48,18 @@ class AndroidForWorkPkcsCertificateProfile(AndroidForWorkCertificateProfileBase,
         Returns: dict[str, Callable[[ParseNode], None]]
         """
         from .android_for_work_certificate_profile_base import AndroidForWorkCertificateProfileBase
+        from .certificate_profile_key_algorithm import CertificateProfileKeyAlgorithm
         from .managed_device_certificate_state import ManagedDeviceCertificateState
 
         from .android_for_work_certificate_profile_base import AndroidForWorkCertificateProfileBase
+        from .certificate_profile_key_algorithm import CertificateProfileKeyAlgorithm
         from .managed_device_certificate_state import ManagedDeviceCertificateState
 
         fields: dict[str, Callable[[Any], None]] = {
             "certificateTemplateName": lambda n : setattr(self, 'certificate_template_name', n.get_str_value()),
             "certificationAuthority": lambda n : setattr(self, 'certification_authority', n.get_str_value()),
             "certificationAuthorityName": lambda n : setattr(self, 'certification_authority_name', n.get_str_value()),
+            "keyAlgorithm": lambda n : setattr(self, 'key_algorithm', n.get_enum_value(CertificateProfileKeyAlgorithm)),
             "managedDeviceCertificateStates": lambda n : setattr(self, 'managed_device_certificate_states', n.get_collection_of_object_values(ManagedDeviceCertificateState)),
             "subjectAlternativeNameFormatString": lambda n : setattr(self, 'subject_alternative_name_format_string', n.get_str_value()),
         }
@@ -73,6 +79,7 @@ class AndroidForWorkPkcsCertificateProfile(AndroidForWorkCertificateProfileBase,
         writer.write_str_value("certificateTemplateName", self.certificate_template_name)
         writer.write_str_value("certificationAuthority", self.certification_authority)
         writer.write_str_value("certificationAuthorityName", self.certification_authority_name)
+        writer.write_enum_value("keyAlgorithm", self.key_algorithm)
         writer.write_collection_of_object_values("managedDeviceCertificateStates", self.managed_device_certificate_states)
         writer.write_str_value("subjectAlternativeNameFormatString", self.subject_alternative_name_format_string)
     

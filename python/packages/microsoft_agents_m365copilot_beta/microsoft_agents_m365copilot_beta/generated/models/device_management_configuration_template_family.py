@@ -39,4 +39,6 @@ class DeviceManagementConfigurationTemplateFamily(str, Enum):
     WindowsRecoveryAndRemediationConfiguration = "windowsRecoveryAndRemediationConfiguration",
     # Indicates Template Family for Maintenance Windows templates
     MaintenanceWindows = "maintenanceWindows",
+    # Identifies policy templates that let Intune administrators exclude targeted devices from Defender Shielding mitigation recommendations and enforcement
+    EndpointSecurityShieldingExclusions = "endpointSecurityShieldingExclusions",
 
