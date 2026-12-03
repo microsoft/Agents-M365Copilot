@@ -10,6 +10,7 @@ if TYPE_CHECKING:
     from .configuration_monitor import ConfigurationMonitor
     from .configuration_monitoring_result import ConfigurationMonitoringResult
     from .configuration_snapshot_job import ConfigurationSnapshotJob
+    from .configuration_template import ConfigurationTemplate
     from .entity import Entity
 
 from .entity import Entity
@@ -26,6 +27,8 @@ class ConfigurationManagement(Entity, Parsable):
     configuration_snapshot_jobs: Optional[list[ConfigurationSnapshotJob]] = None
     # A container for configuration snapshot baselines.
     configuration_snapshots: Optional[list[ConfigurationBaseline]] = None
+    # A container for reusable, versioned configuration templates.
+    configuration_templates: Optional[list[ConfigurationTemplate]] = None
     # The OdataType property
     odata_type: Optional[str] = None
     
@@ -50,6 +53,7 @@ class ConfigurationManagement(Entity, Parsable):
         from .configuration_monitor import ConfigurationMonitor
         from .configuration_monitoring_result import ConfigurationMonitoringResult
         from .configuration_snapshot_job import ConfigurationSnapshotJob
+        from .configuration_template import ConfigurationTemplate
         from .entity import Entity
 
         from .configuration_baseline import ConfigurationBaseline
@@ -57,6 +61,7 @@ class ConfigurationManagement(Entity, Parsable):
         from .configuration_monitor import ConfigurationMonitor
         from .configuration_monitoring_result import ConfigurationMonitoringResult
         from .configuration_snapshot_job import ConfigurationSnapshotJob
+        from .configuration_template import ConfigurationTemplate
         from .entity import Entity
 
         fields: dict[str, Callable[[Any], None]] = {
@@ -65,6 +70,7 @@ class ConfigurationManagement(Entity, Parsable):
             "configurationMonitors": lambda n : setattr(self, 'configuration_monitors', n.get_collection_of_object_values(ConfigurationMonitor)),
             "configurationSnapshotJobs": lambda n : setattr(self, 'configuration_snapshot_jobs', n.get_collection_of_object_values(ConfigurationSnapshotJob)),
             "configurationSnapshots": lambda n : setattr(self, 'configuration_snapshots', n.get_collection_of_object_values(ConfigurationBaseline)),
+            "configurationTemplates": lambda n : setattr(self, 'configuration_templates', n.get_collection_of_object_values(ConfigurationTemplate)),
         }
         super_fields = super().get_field_deserializers()
         fields.update(super_fields)
@@ -84,5 +90,6 @@ class ConfigurationManagement(Entity, Parsable):
         writer.write_collection_of_object_values("configurationMonitors", self.configuration_monitors)
         writer.write_collection_of_object_values("configurationSnapshotJobs", self.configuration_snapshot_jobs)
         writer.write_collection_of_object_values("configurationSnapshots", self.configuration_snapshots)
+        writer.write_collection_of_object_values("configurationTemplates", self.configuration_templates)
     
 

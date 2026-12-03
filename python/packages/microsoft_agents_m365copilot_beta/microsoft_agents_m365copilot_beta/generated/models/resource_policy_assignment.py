@@ -14,23 +14,23 @@ class ResourcePolicyAssignment(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # The assignedPolicy property
+    # The reference to the policy definition and version to assign. Supply a policyDefinitionReference and its @odata.type discriminator.
     assigned_policy: Optional[AssignedPolicyReference] = None
-    # The createdDateTime property
+    # The date and time the object was created, in ISO 8601 format and UTC. Read-only. Supports $filter (le, gt).
     created_date_time: Optional[datetime.datetime] = None
-    # The deletedDateTime property
+    # The date and time the object was deleted, in ISO 8601 format and UTC. Null for an active object. Read-only.
     deleted_date_time: Optional[datetime.datetime] = None
     # The enforcementMode property
     enforcement_mode: Optional[EnforcementMode] = None
-    # The isEnabled property
+    # Indicates whether the assignment is evaluated. The default is true. Supports $filter (eq).
     is_enabled: Optional[bool] = None
-    # The lastModifiedDateTime property
+    # The date and time the object was last modified, in ISO 8601 format and UTC. Read-only. Supports $filter (le, gt).
     last_modified_date_time: Optional[datetime.datetime] = None
     # The OdataType property
     odata_type: Optional[str] = None
-    # The scope property
+    # The scope of the assignment. Currently, only tenant-wide scope (/) is supported. The default is /.
     scope: Optional[str] = None
-    # The uniqueName property
+    # The user-supplied, immutable unique name and primary key. Required on creation. Must start with an ASCII letter, contain only ASCII letters, digits, or underscores, and have at most 128 characters. The prefixes microsoft and ms (including msft) are reserved, regardless of case. This is the assignment's name, not the referenced definition's name.
     unique_name: Optional[str] = None
     
     @staticmethod

@@ -10,7 +10,6 @@ if TYPE_CHECKING:
     from .agent_run_failure_info import AgentRunFailureInfo
     from .entity import Entity
     from .investigation_identity_set import InvestigationIdentitySet
-    from .investigation_message import InvestigationMessage
     from .long_running_operation_status import LongRunningOperationStatus
 
 from .entity import Entity
@@ -34,8 +33,6 @@ class AgentRun(Entity, Parsable):
     initiated_by: Optional[InvestigationIdentitySet] = None
     # The UTC date and time when the resource was last updated, in ISO 8601 format. Read-only.
     last_modified_date_time: Optional[datetime.datetime] = None
-    # Read-only investigation messages contained by this run; id maps backend messageId. Supports collection and keyed reads. Message creation is not supported. Collection overflow requires an @odata.nextLink preserving tenant, caller, parent and query context; this schema requirement does not attest runtime implementation.
-    messages: Optional[list[InvestigationMessage]] = None
     # The OdataType property
     odata_type: Optional[str] = None
     # The UTC start timestamp, in ISO 8601 format. Currently reflects creation time, not a distinct execution-start measurement. Read-only.
@@ -65,14 +62,12 @@ class AgentRun(Entity, Parsable):
         from .agent_run_failure_info import AgentRunFailureInfo
         from .entity import Entity
         from .investigation_identity_set import InvestigationIdentitySet
-        from .investigation_message import InvestigationMessage
         from .long_running_operation_status import LongRunningOperationStatus
 
         from .agent_info import AgentInfo
         from .agent_run_failure_info import AgentRunFailureInfo
         from .entity import Entity
         from .investigation_identity_set import InvestigationIdentitySet
-        from .investigation_message import InvestigationMessage
         from .long_running_operation_status import LongRunningOperationStatus
 
         fields: dict[str, Callable[[Any], None]] = {
@@ -83,7 +78,6 @@ class AgentRun(Entity, Parsable):
             "failureInfo": lambda n : setattr(self, 'failure_info', n.get_object_value(AgentRunFailureInfo)),
             "initiatedBy": lambda n : setattr(self, 'initiated_by', n.get_object_value(InvestigationIdentitySet)),
             "lastModifiedDateTime": lambda n : setattr(self, 'last_modified_date_time', n.get_datetime_value()),
-            "messages": lambda n : setattr(self, 'messages', n.get_collection_of_object_values(InvestigationMessage)),
             "startedDateTime": lambda n : setattr(self, 'started_date_time', n.get_datetime_value()),
             "status": lambda n : setattr(self, 'status', n.get_enum_value(LongRunningOperationStatus)),
             "statusDetail": lambda n : setattr(self, 'status_detail', n.get_str_value()),
@@ -102,7 +96,6 @@ class AgentRun(Entity, Parsable):
             raise TypeError("writer cannot be null.")
         super().serialize(writer)
         writer.write_object_value("agent", self.agent)
-        writer.write_collection_of_object_values("messages", self.messages)
         writer.write_enum_value("status", self.status)
     
 

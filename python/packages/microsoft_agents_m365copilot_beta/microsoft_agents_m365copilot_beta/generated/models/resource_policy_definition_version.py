@@ -10,13 +10,13 @@ class ResourcePolicyDefinitionVersion(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # The lastModifiedDateTime property
+    # The date and time the object was last modified, in ISO 8601 format and UTC. Read-only.
     last_modified_date_time: Optional[datetime.datetime] = None
     # The OdataType property
     odata_type: Optional[str] = None
-    # The policy property
+    # The Rego policy for this version, represented as a JSON-escaped string in JSON responses. Read-only.
     policy: Optional[str] = None
-    # The version property
+    # The three-part semantic version extracted from this version's Rego package name and its primary key. Read-only.
     version: Optional[str] = None
     
     @staticmethod

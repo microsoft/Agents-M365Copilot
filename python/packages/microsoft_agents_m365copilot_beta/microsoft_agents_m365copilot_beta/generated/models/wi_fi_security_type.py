@@ -17,4 +17,6 @@ class WiFiSecurityType(str, Enum):
     UnknownFutureValue = "unknownFutureValue",
     # Indicates Wi-Fi security type is associated with WPA3-Personal. Provides stronger encryption using Simultaneous Authentication of Equals (SAE).
     Wpa3Personal = "wpa3Personal",
+    # Indicates the Wi-Fi Security Type is set to WPA3-Enterprise 192-bit mode. Must use an enterprise Wi-Fi configuration type with EAP-TLS.
+    Wpa3Enterprise192Bit = "wpa3Enterprise192Bit",
 

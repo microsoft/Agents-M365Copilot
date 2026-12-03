@@ -40,6 +40,8 @@ class IncidentCase(Case, Parsable):
     data_sensitivity_labels: Optional[list[str]] = None
     # The data streams associated with the incident. Supports $filter.
     data_streams: Optional[list[str]] = None
+    # The description of the incident case. Nullable. Separate from summary.
+    description: Optional[str] = None
     # The detection sources that identified the incident. Supports $filter.
     detection_sources: Optional[list[str]] = None
     # The determination property
@@ -134,6 +136,7 @@ class IncidentCase(Case, Parsable):
             "cloudScopes": lambda n : setattr(self, 'cloud_scopes', n.get_collection_of_primitive_values(str)),
             "dataSensitivityLabels": lambda n : setattr(self, 'data_sensitivity_labels', n.get_collection_of_primitive_values(str)),
             "dataStreams": lambda n : setattr(self, 'data_streams', n.get_collection_of_primitive_values(str)),
+            "description": lambda n : setattr(self, 'description', n.get_str_value()),
             "detectionSources": lambda n : setattr(self, 'detection_sources', n.get_collection_of_primitive_values(str)),
             "determination": lambda n : setattr(self, 'determination', n.get_enum_value(IncidentDetermination)),
             "dueDateTime": lambda n : setattr(self, 'due_date_time', n.get_datetime_value()),
@@ -183,6 +186,7 @@ class IncidentCase(Case, Parsable):
         writer.write_collection_of_primitive_values("cloudScopes", self.cloud_scopes)
         writer.write_collection_of_primitive_values("dataSensitivityLabels", self.data_sensitivity_labels)
         writer.write_collection_of_primitive_values("dataStreams", self.data_streams)
+        writer.write_str_value("description", self.description)
         writer.write_collection_of_primitive_values("detectionSources", self.detection_sources)
         writer.write_enum_value("determination", self.determination)
         writer.write_datetime_value("dueDateTime", self.due_date_time)

@@ -16,6 +16,8 @@ from .entity import Entity
 class ConfigurationMonitoringResult(Entity, Parsable):
     # Number of drifts observed during a monitor run. Supports $filter (eq, ne, ge, le) and $orderby.
     drifts_count: Optional[int] = None
+    # The number of drifts fixed during a monitor run. Read-only.
+    drifts_fixed: Optional[int] = None
     # All the error details that prevent the monitor from running successfully. The error details are a contained entity. Requires $select to retrieve.
     error_details: Optional[list[ErrorDetail]] = None
     # Globally unique identifier (GUID) of the monitor. System-generated. Supports $filter (eq, ne).
@@ -57,6 +59,7 @@ class ConfigurationMonitoringResult(Entity, Parsable):
 
         fields: dict[str, Callable[[Any], None]] = {
             "driftsCount": lambda n : setattr(self, 'drifts_count', n.get_int_value()),
+            "driftsFixed": lambda n : setattr(self, 'drifts_fixed', n.get_int_value()),
             "errorDetails": lambda n : setattr(self, 'error_details', n.get_collection_of_object_values(ErrorDetail)),
             "monitorId": lambda n : setattr(self, 'monitor_id', n.get_str_value()),
             "runCompletionDateTime": lambda n : setattr(self, 'run_completion_date_time', n.get_datetime_value()),

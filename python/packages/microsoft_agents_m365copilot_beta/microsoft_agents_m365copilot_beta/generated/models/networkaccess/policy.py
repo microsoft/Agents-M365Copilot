@@ -12,6 +12,7 @@ if TYPE_CHECKING:
     from .policy_rule import PolicyRule
     from .threat_intelligence_policy import ThreatIntelligencePolicy
     from .tls_inspection_policy import TlsInspectionPolicy
+    from .web_filtering_policy import WebFilteringPolicy
 
 from ..entity import Entity
 
@@ -64,6 +65,10 @@ class Policy(Entity, Parsable):
             from .tls_inspection_policy import TlsInspectionPolicy
 
             return TlsInspectionPolicy()
+        if mapping_value.casefold() == "#microsoft.graph.networkaccess.webFilteringPolicy".casefold():
+            from .web_filtering_policy import WebFilteringPolicy
+
+            return WebFilteringPolicy()
         return Policy()
     
     def get_field_deserializers(self,) -> dict[str, Callable[[ParseNode], None]]:
@@ -78,6 +83,7 @@ class Policy(Entity, Parsable):
         from .policy_rule import PolicyRule
         from .threat_intelligence_policy import ThreatIntelligencePolicy
         from .tls_inspection_policy import TlsInspectionPolicy
+        from .web_filtering_policy import WebFilteringPolicy
 
         from ..entity import Entity
         from .cloud_firewall_policy import CloudFirewallPolicy
@@ -86,6 +92,7 @@ class Policy(Entity, Parsable):
         from .policy_rule import PolicyRule
         from .threat_intelligence_policy import ThreatIntelligencePolicy
         from .tls_inspection_policy import TlsInspectionPolicy
+        from .web_filtering_policy import WebFilteringPolicy
 
         fields: dict[str, Callable[[Any], None]] = {
             "description": lambda n : setattr(self, 'description', n.get_str_value()),

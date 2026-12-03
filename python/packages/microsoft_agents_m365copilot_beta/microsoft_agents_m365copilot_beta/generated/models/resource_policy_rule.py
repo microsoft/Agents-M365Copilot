@@ -12,11 +12,11 @@ class ResourcePolicyRule(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # The appliesTo property
+    # The resource or action and operations that the policy applies to, extracted from the Rego policy's metadata.selector. Read-only.
     applies_to: Optional[PolicyAppliesTo] = None
     # The OdataType property
     odata_type: Optional[str] = None
-    # The policy property
+    # The Rego policy, represented as a JSON-escaped string in JSON requests and responses. Its package name supplies the definition's unique name and version.
     policy: Optional[str] = None
     
     @staticmethod
