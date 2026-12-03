@@ -14,7 +14,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The assignedPolicy property</summary>
+        /// <summary>The reference to the policy definition and version to assign. Supply a policyDefinitionReference and its @odata.type discriminator.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Agents.M365Copilot.Beta.Models.AssignedPolicyReference? AssignedPolicy { get; set; }
@@ -22,15 +22,15 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public global::Microsoft.Agents.M365Copilot.Beta.Models.AssignedPolicyReference AssignedPolicy { get; set; }
 #endif
-        /// <summary>The createdDateTime property</summary>
+        /// <summary>The date and time the object was created, in ISO 8601 format and UTC. Read-only. Supports $filter (le, gt).</summary>
         public DateTimeOffset? CreatedDateTime { get; private set; }
-        /// <summary>The deletedDateTime property</summary>
+        /// <summary>The date and time the object was deleted, in ISO 8601 format and UTC. Null for an active object. Read-only.</summary>
         public DateTimeOffset? DeletedDateTime { get; private set; }
         /// <summary>The enforcementMode property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.EnforcementMode? EnforcementMode { get; set; }
-        /// <summary>The isEnabled property</summary>
+        /// <summary>Indicates whether the assignment is evaluated. The default is true. Supports $filter (eq).</summary>
         public bool? IsEnabled { get; set; }
-        /// <summary>The lastModifiedDateTime property</summary>
+        /// <summary>The date and time the object was last modified, in ISO 8601 format and UTC. Read-only. Supports $filter (le, gt).</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -40,7 +40,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string OdataType { get; set; }
 #endif
-        /// <summary>The params property</summary>
+        /// <summary>The JSON parameter values for the assignment. Values are validated against the referenced definition&apos;s paramsSchema; declared defaults are applied.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public UntypedNode? Params { get; set; }
@@ -48,7 +48,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public UntypedNode Params { get; set; }
 #endif
-        /// <summary>The scope property</summary>
+        /// <summary>The scope of the assignment. Currently, only tenant-wide scope (/) is supported. The default is /.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Scope { get; set; }
@@ -56,7 +56,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string Scope { get; set; }
 #endif
-        /// <summary>The uniqueName property</summary>
+        /// <summary>The user-supplied, immutable unique name and primary key. Required on creation. Must start with an ASCII letter, contain only ASCII letters, digits, or underscores, and have at most 128 characters. The prefixes microsoft and ms (including msft) are reserved, regardless of case. This is the assignment&apos;s name, not the referenced definition&apos;s name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? UniqueName { get; set; }

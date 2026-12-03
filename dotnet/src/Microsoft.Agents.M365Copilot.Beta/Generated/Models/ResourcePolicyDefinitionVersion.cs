@@ -14,7 +14,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The lastModifiedDateTime property</summary>
+        /// <summary>The date and time the object was last modified, in ISO 8601 format and UTC. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -24,7 +24,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string OdataType { get; set; }
 #endif
-        /// <summary>The paramsSchema property</summary>
+        /// <summary>The JSON parameter schema extracted from this version&apos;s Rego metadata, or null if none was declared. Supports $select. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public UntypedNode? ParamsSchema { get; private set; }
@@ -32,7 +32,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public UntypedNode ParamsSchema { get; private set; }
 #endif
-        /// <summary>The policy property</summary>
+        /// <summary>The Rego policy for this version, represented as a JSON-escaped string in JSON responses. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Policy { get; private set; }
@@ -40,7 +40,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string Policy { get; private set; }
 #endif
-        /// <summary>The version property</summary>
+        /// <summary>The three-part semantic version extracted from this version&apos;s Rego package name and its primary key. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Version { get; private set; }

@@ -49,14 +49,6 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>The UTC date and time when the resource was last updated, in ISO 8601 format. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
-        /// <summary>Read-only aggregate references to the same investigation messages contained by this session&apos;s agent runs. id maps backend messageId and is unique across the session; the canonical identity belongs to the owning run. The provider preserves owning-run authorization, list/keyed GET with $select and server-driven paging. No direct or deep insert; this schema requirement does not attest runtime implementation.</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessage>? Messages { get; set; }
-#nullable restore
-#else
-        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessage> Messages { get; set; }
-#endif
         /// <summary>The read-only stored-file outputs owned by this session. Supports list and keyed GET with $select, server-driven paging, and authenticated content downloads.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -115,7 +107,6 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "initiatedBy", n => { InitiatedBy = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationIdentitySet>(global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationIdentitySet.CreateFromDiscriminatorValue); } },
                 { "inputs", n => { Inputs = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationInput>(global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationInput.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "messages", n => { Messages = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessage>(global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessage.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "outputs", n => { Outputs = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationOutput>(global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationOutput.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "playbookDefinition", n => { PlaybookDefinition = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PlaybookDefinition>(global::Microsoft.Agents.M365Copilot.Beta.Models.PlaybookDefinition.CreateFromDiscriminatorValue); } },
                 { "status", n => { Status = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.LongRunningOperationStatus>(); } },
@@ -133,7 +124,6 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             base.Serialize(writer);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.AgentRun>("agentRuns", AgentRuns);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationInput>("inputs", Inputs);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationMessage>("messages", Messages);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.InvestigationOutput>("outputs", Outputs);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PlaybookDefinition>("playbookDefinition", PlaybookDefinition);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.LongRunningOperationStatus>("status", Status);

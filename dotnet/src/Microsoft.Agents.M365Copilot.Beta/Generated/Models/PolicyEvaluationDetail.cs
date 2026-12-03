@@ -14,7 +14,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The applicabilityEvaluationError property</summary>
+        /// <summary>The applicability check error, if any, truncated to 256 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ApplicabilityEvaluationError { get; set; }
@@ -24,7 +24,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>The appliedPolicyEffects property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.PolicyEffect? AppliedPolicyEffects { get; set; }
-        /// <summary>The assignedPolicyDisplayName property</summary>
+        /// <summary>The display name of the assigned policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AssignedPolicyDisplayName { get; set; }
@@ -32,7 +32,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string AssignedPolicyDisplayName { get; set; }
 #endif
-        /// <summary>The assignmentUniqueName property</summary>
+        /// <summary>The unique name of the policy assignment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AssignmentUniqueName { get; set; }
@@ -40,7 +40,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string AssignmentUniqueName { get; set; }
 #endif
-        /// <summary>The evaluationError property</summary>
+        /// <summary>The effect evaluation error, if any, truncated to 256 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? EvaluationError { get; set; }
@@ -48,7 +48,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string EvaluationError { get; set; }
 #endif
-        /// <summary>The fetchDetails property</summary>
+        /// <summary>The details of side-channel Microsoft Graph reads performed during evaluation. Currently emitted as an empty collection.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.FetchDetail>? FetchDetails { get; set; }
@@ -56,11 +56,11 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.FetchDetail> FetchDetails { get; set; }
 #endif
-        /// <summary>The isApplicable property</summary>
+        /// <summary>When true, the policy applies to the request. Not nullable.</summary>
         public bool? IsApplicable { get; set; }
-        /// <summary>The isCompliant property</summary>
+        /// <summary>When true, the request complies with the policy. Not nullable.</summary>
         public bool? IsCompliant { get; set; }
-        /// <summary>The isEnforced property</summary>
+        /// <summary>When true, the policy assignment uses the Enforce enforcement mode. This value doesn&apos;t indicate whether the request was denied. Not nullable.</summary>
         public bool? IsEnforced { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -70,7 +70,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string OdataType { get; set; }
 #endif
-        /// <summary>The policyLoadingError property</summary>
+        /// <summary>The policy loading error, if any, truncated to 256 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PolicyLoadingError { get; set; }
@@ -78,7 +78,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string PolicyLoadingError { get; set; }
 #endif
-        /// <summary>The policyMessage property</summary>
+        /// <summary>The policy message, such as a deny reason, truncated to 256 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PolicyMessage { get; set; }
@@ -86,7 +86,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string PolicyMessage { get; set; }
 #endif
-        /// <summary>The policyVersion property</summary>
+        /// <summary>The version of the policy, in major.minor.patch format.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PolicyVersion { get; set; }

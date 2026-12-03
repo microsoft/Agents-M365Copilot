@@ -59,7 +59,12 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         public static global::Microsoft.Agents.M365Copilot.Beta.Models.SensitiveContentLocation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Agents.M365Copilot.Beta.Models.SensitiveContentLocation();
+            var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
+            return mappingValue switch
+            {
+                "#microsoft.graph.classificationGradingContentLocation" => new global::Microsoft.Agents.M365Copilot.Beta.Models.ClassificationGradingContentLocation(),
+                _ => new global::Microsoft.Agents.M365Copilot.Beta.Models.SensitiveContentLocation(),
+            };
         }
         /// <summary>
         /// The deserialization information for the current model

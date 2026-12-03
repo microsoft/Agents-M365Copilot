@@ -32,7 +32,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public global::Microsoft.Agents.M365Copilot.Beta.Models.UserIdentity CreatedBy { get; set; }
 #endif
-        /// <summary>The DateTimeOffset when the job was created. Read-only.</summary>
+        /// <summary>The date and time when the job was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z. Read-only.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>The name of the print job.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -70,6 +70,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string RedirectedTo { get; set; }
 #endif
+        /// <summary>The date and time when the print job was released for printing. This property can be absent for jobs that aren&apos;t released. Read-only. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.</summary>
+        public DateTimeOffset? ReleasedDateTime { get; set; }
         /// <summary>The status property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -115,6 +117,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "isFetchable", n => { IsFetchable = n.GetBoolValue(); } },
                 { "redirectedFrom", n => { RedirectedFrom = n.GetStringValue(); } },
                 { "redirectedTo", n => { RedirectedTo = n.GetStringValue(); } },
+                { "releasedDateTime", n => { ReleasedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "status", n => { Status = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PrintJobStatus>(global::Microsoft.Agents.M365Copilot.Beta.Models.PrintJobStatus.CreateFromDiscriminatorValue); } },
                 { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.PrintTask>(global::Microsoft.Agents.M365Copilot.Beta.Models.PrintTask.CreateFromDiscriminatorValue)?.AsList(); } },
             };
@@ -138,6 +141,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteBoolValue("isFetchable", IsFetchable);
             writer.WriteStringValue("redirectedFrom", RedirectedFrom);
             writer.WriteStringValue("redirectedTo", RedirectedTo);
+            writer.WriteDateTimeOffsetValue("releasedDateTime", ReleasedDateTime);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PrintJobStatus>("status", Status);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.PrintTask>("tasks", Tasks);
         }

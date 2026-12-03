@@ -12,13 +12,21 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     public partial class AgentIdentity : global::Microsoft.Agents.M365Copilot.Beta.Models.ServicePrincipal, IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The appId of the agent identity blueprint that defines the configuration for this agent identity.</summary>
+        /// <summary>The appId of the agent identity blueprint that defines the configuration for this agent identity. For a CIMD-backed identity, this value is derived from the CIMD URL; creating the identity doesn&apos;t create a separate agent identity blueprint object.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AgentIdentityBlueprintId { get; set; }
 #nullable restore
 #else
         public string AgentIdentityBlueprintId { get; set; }
+#endif
+        /// <summary>The canonical HTTPS URL of the client ID metadata document (CIMD) that identifies this agent identity. Set when creating a CIMD-backed agent identity; can&apos;t be changed afterward. The URL must be absolute, include a host and a path with no . or .. segments, and contain no user information, query, or fragment. An explicit port is allowed and preserved; URLs that differ only by an explicit port are distinct. Microsoft Entra ID validates and canonicalizes the URL but doesn&apos;t retrieve the document. Supports $filter (eq) with $count=true and the ConsistencyLevel header set to eventual.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ClientIdMetadataDocumentUrl { get; set; }
+#nullable restore
+#else
+        public string ClientIdMetadataDocumentUrl { get; set; }
 #endif
         /// <summary>The effective communication configuration for this agent identity. Represents the agent identity-level override that resolves on top of the configuration inherited from the agent identity blueprint.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -30,6 +38,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>The date and time the agent identity was created. Read-only. Inherited from servicePrincipal.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
+        /// <summary>true if this agent identity is backed by a client ID metadata document (CIMD); otherwise, false. Read-only. Not nullable. If the service returns null, Microsoft Graph returns false. Supports $filter (eq) with $count=true and the ConsistencyLevel header set to eventual.</summary>
+        public bool? HasClientIdMetadataDocument { get; private set; }
         /// <summary>Application role assignments that this agent identity inherits from its parent Agent Identity Blueprint service principal. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -46,11 +56,13 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.OAuth2PermissionGrant> InheritedOauth2PermissionGrants { get; set; }
 #endif
-        /// <summary>The lifecyclePolicyComplianceState property</summary>
+        /// <summary>The instanceMode property</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.InstanceMode? InstanceMode { get; set; }
+        /// <summary>The current lifecycle policy compliance state of the agent identity. Read-only. Returned only on $select.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.LifecyclePolicyComplianceState? LifecyclePolicyComplianceState { get; set; }
-        /// <summary>The lifecyclePolicyComplianceStateLastModifiedDateTime property</summary>
+        /// <summary>The date and time when the lifecycle policy compliance state was last updated. Read-only. Returned only on $select.</summary>
         public DateTimeOffset? LifecyclePolicyComplianceStateLastModifiedDateTime { get; set; }
-        /// <summary>The lifecyclePolicyComplianceStateReason property</summary>
+        /// <summary>The reason for the current lifecycle policy compliance state. Read-only. Returned only on $select.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LifecyclePolicyComplianceStateReason { get; set; }
@@ -58,7 +70,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string LifecyclePolicyComplianceStateReason { get; set; }
 #endif
-        /// <summary>The lifecyclePolicyNonComplianceDisablementDateTime property</summary>
+        /// <summary>The date and time when the agent identity was disabled because it was noncompliant with a lifecycle policy. Nullable. Read-only. Returned only on $select.</summary>
         public DateTimeOffset? LifecyclePolicyNonComplianceDisablementDateTime { get; set; }
         /// <summary>The collection of application IDs designated as managers of this agent identity&apos;s backing agentIdentityBlueprint. Read-only; the value is server-managed and reflects the managerApplications of the backing agentIdentityBlueprint. To change the managers, an owner or administrator must update the managerApplications property on the backing agentIdentityBlueprint in the tenant where it&apos;s registered. For multitenant agent identity blueprints, admins in a tenant where the blueprint is only consumed can&apos;t make this change — they must ask an owner or administrator in the blueprint&apos;s home tenant. Not nullable. Returned only on $select.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -102,10 +114,13 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "agentIdentityBlueprintId", n => { AgentIdentityBlueprintId = n.GetStringValue(); } },
+                { "clientIdMetadataDocumentUrl", n => { ClientIdMetadataDocumentUrl = n.GetStringValue(); } },
                 { "communicationConfiguration", n => { CommunicationConfiguration = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AgentCommunicationConfiguration>(global::Microsoft.Agents.M365Copilot.Beta.Models.AgentCommunicationConfiguration.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
+                { "hasClientIdMetadataDocument", n => { HasClientIdMetadataDocument = n.GetBoolValue(); } },
                 { "inheritedAppRoleAssignments", n => { InheritedAppRoleAssignments = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.AppRoleAssignment>(global::Microsoft.Agents.M365Copilot.Beta.Models.AppRoleAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "inheritedOauth2PermissionGrants", n => { InheritedOauth2PermissionGrants = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.OAuth2PermissionGrant>(global::Microsoft.Agents.M365Copilot.Beta.Models.OAuth2PermissionGrant.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "instanceMode", n => { InstanceMode = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.InstanceMode>(); } },
                 { "lifecyclePolicyComplianceState", n => { LifecyclePolicyComplianceState = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.LifecyclePolicyComplianceState>(); } },
                 { "lifecyclePolicyComplianceStateLastModifiedDateTime", n => { LifecyclePolicyComplianceStateLastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lifecyclePolicyComplianceStateReason", n => { LifecyclePolicyComplianceStateReason = n.GetStringValue(); } },
@@ -123,10 +138,12 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("agentIdentityBlueprintId", AgentIdentityBlueprintId);
+            writer.WriteStringValue("clientIdMetadataDocumentUrl", ClientIdMetadataDocumentUrl);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AgentCommunicationConfiguration>("communicationConfiguration", CommunicationConfiguration);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.AppRoleAssignment>("inheritedAppRoleAssignments", InheritedAppRoleAssignments);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.OAuth2PermissionGrant>("inheritedOauth2PermissionGrants", InheritedOauth2PermissionGrants);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.InstanceMode>("instanceMode", InstanceMode);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.LifecyclePolicyComplianceState>("lifecyclePolicyComplianceState", LifecyclePolicyComplianceState);
             writer.WriteDateTimeOffsetValue("lifecyclePolicyComplianceStateLastModifiedDateTime", LifecyclePolicyComplianceStateLastModifiedDateTime);
             writer.WriteStringValue("lifecyclePolicyComplianceStateReason", LifecyclePolicyComplianceStateReason);

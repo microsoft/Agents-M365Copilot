@@ -12,6 +12,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices
     public partial class Recovery : global::Microsoft.Agents.M365Copilot.Beta.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
+        /// <summary>The configuration property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryConfiguration? Configuration { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryConfiguration Configuration { get; set; }
+#endif
         /// <summary>Collection of all recovery jobs (both preview and recovery) for the tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -46,6 +54,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
+                { "configuration", n => { Configuration = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryConfiguration>(global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryConfiguration.CreateFromDiscriminatorValue); } },
                 { "jobs", n => { Jobs = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryJobBase>(global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryJobBase.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "snapshots", n => { Snapshots = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.Snapshot>(global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.Snapshot.CreateFromDiscriminatorValue)?.AsList(); } },
             };
@@ -58,6 +67,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
+            writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryConfiguration>("configuration", Configuration);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryJobBase>("jobs", Jobs);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.Snapshot>("snapshots", Snapshots);
         }

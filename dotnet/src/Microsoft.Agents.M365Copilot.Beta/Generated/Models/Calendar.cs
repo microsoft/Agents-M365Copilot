@@ -112,6 +112,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public global::Microsoft.Agents.M365Copilot.Beta.Models.EmailAddress Owner { get; set; }
 #endif
+        /// <summary>The effective level of calendar event information visible to the current share recipient. This value doesn&apos;t indicate edit or delegate rights. The canViewPrivateItems property controls visibility of private event details separately. Read-only.</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.SharingLevelOfDetails? SharingLevel { get; set; }
         /// <summary>The collection of single-value extended properties defined for the calendar. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -158,6 +160,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Agents.M365Copilot.Beta.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "owner", n => { Owner = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EmailAddress>(global::Microsoft.Agents.M365Copilot.Beta.Models.EmailAddress.CreateFromDiscriminatorValue); } },
+                { "sharingLevel", n => { SharingLevel = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.SharingLevelOfDetails>(); } },
                 { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Agents.M365Copilot.Beta.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
@@ -189,6 +192,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
             writer.WriteStringValue("name", Name);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EmailAddress>("owner", Owner);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.SharingLevelOfDetails>("sharingLevel", SharingLevel);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
         }
     }

@@ -3,33 +3,30 @@ using System.Runtime.Serialization;
 using System;
 namespace Microsoft.Agents.M365Copilot.Beta.Models
 {
-    /// <summary>Read-only message categories from the existing transcript contract.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public enum InvestigationMessageType
+    #pragma warning disable CS1591
+    public enum SharingLevelOfDetails
+    #pragma warning restore CS1591
     {
-        [EnumMember(Value = "userMessage")]
+        [EnumMember(Value = "unknown")]
         #pragma warning disable CS1591
-        UserMessage,
+        Unknown,
         #pragma warning restore CS1591
-        [EnumMember(Value = "agentMessage")]
+        [EnumMember(Value = "none")]
         #pragma warning disable CS1591
-        AgentMessage,
+        None,
         #pragma warning restore CS1591
-        [EnumMember(Value = "toolRequest")]
+        [EnumMember(Value = "availability")]
         #pragma warning disable CS1591
-        ToolRequest,
+        Availability,
         #pragma warning restore CS1591
-        [EnumMember(Value = "toolOutput")]
+        [EnumMember(Value = "limited")]
         #pragma warning disable CS1591
-        ToolOutput,
+        Limited,
         #pragma warning restore CS1591
-        [EnumMember(Value = "permissionRequest")]
+        [EnumMember(Value = "full")]
         #pragma warning disable CS1591
-        PermissionRequest,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "permissionResponse")]
-        #pragma warning disable CS1591
-        PermissionResponse,
+        Full,
         #pragma warning restore CS1591
         [EnumMember(Value = "unknownFutureValue")]
         #pragma warning disable CS1591

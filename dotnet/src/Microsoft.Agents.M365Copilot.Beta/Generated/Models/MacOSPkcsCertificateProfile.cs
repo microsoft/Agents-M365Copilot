@@ -51,6 +51,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>Indicates the deployment channel type used to deploy the configuration profile. Possible values are deviceChannel, userChannel. Possible values are: deviceChannel, userChannel, unknownFutureValue.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.AppleDeploymentChannel? DeploymentChannel { get; set; }
+        /// <summary>Key algorithm requested for the certificate. If omitted, the service uses RSA for backward compatibility. The value cannot be changed after creation.</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm? KeyAlgorithm { get; set; }
         /// <summary>Certificate state for devices. This collection can contain a maximum of 2147483647 elements.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -107,6 +109,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "certificationAuthorityName", n => { CertificationAuthorityName = n.GetStringValue(); } },
                 { "customSubjectAlternativeNames", n => { CustomSubjectAlternativeNames = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>(global::Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "deploymentChannel", n => { DeploymentChannel = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AppleDeploymentChannel>(); } },
+                { "keyAlgorithm", n => { KeyAlgorithm = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm>(); } },
                 { "managedDeviceCertificateStates", n => { ManagedDeviceCertificateStates = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>(global::Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "subjectAlternativeNameFormatString", n => { SubjectAlternativeNameFormatString = n.GetStringValue(); } },
                 { "subjectNameFormatString", n => { SubjectNameFormatString = n.GetStringValue(); } },
@@ -127,6 +130,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteStringValue("certificationAuthorityName", CertificationAuthorityName);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.CustomSubjectAlternativeName>("customSubjectAlternativeNames", CustomSubjectAlternativeNames);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AppleDeploymentChannel>("deploymentChannel", DeploymentChannel);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CertificateProfileKeyAlgorithm>("keyAlgorithm", KeyAlgorithm);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ManagedDeviceCertificateState>("managedDeviceCertificateStates", ManagedDeviceCertificateStates);
             writer.WriteStringValue("subjectAlternativeNameFormatString", SubjectAlternativeNameFormatString);
             writer.WriteStringValue("subjectNameFormatString", SubjectNameFormatString);
