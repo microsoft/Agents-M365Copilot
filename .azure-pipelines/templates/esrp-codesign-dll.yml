@@ -12,7 +12,7 @@ parameters:
 
 steps:
 
-  - task: EsrpCodeSigning@5
+  - task: EsrpCodeSigning@6
     displayName: 'ESRP Code Signing for ${{ parameters.projectName }} DLL'
     inputs:
       ConnectedServiceName: 'Federated DevX ESRP Managed Identity Connection'
