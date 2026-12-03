@@ -45,6 +45,8 @@ class DeviceManagementConfigurationPolicyTemplate(Entity, Parsable):
     technologies: Optional[DeviceManagementConfigurationTechnologies] = None
     # Describes the TemplateFamily for the Template entity
     template_family: Optional[DeviceManagementConfigurationTemplateFamily] = None
+    # Indicates the publisher of the template.
+    template_publisher: Optional[str] = None
     # Template version. Valid values 1 to 2147483647. This property is read-only.
     version: Optional[int] = None
     
@@ -91,6 +93,7 @@ class DeviceManagementConfigurationPolicyTemplate(Entity, Parsable):
             "settingTemplates": lambda n : setattr(self, 'setting_templates', n.get_collection_of_object_values(DeviceManagementConfigurationSettingTemplate)),
             "technologies": lambda n : setattr(self, 'technologies', n.get_collection_of_enum_values(DeviceManagementConfigurationTechnologies)),
             "templateFamily": lambda n : setattr(self, 'template_family', n.get_enum_value(DeviceManagementConfigurationTemplateFamily)),
+            "templatePublisher": lambda n : setattr(self, 'template_publisher', n.get_str_value()),
             "version": lambda n : setattr(self, 'version', n.get_int_value()),
         }
         super_fields = super().get_field_deserializers()
@@ -117,5 +120,6 @@ class DeviceManagementConfigurationPolicyTemplate(Entity, Parsable):
         writer.write_collection_of_object_values("settingTemplates", self.setting_templates)
         writer.write_enum_value("technologies", self.technologies)
         writer.write_enum_value("templateFamily", self.template_family)
+        writer.write_str_value("templatePublisher", self.template_publisher)
     
 

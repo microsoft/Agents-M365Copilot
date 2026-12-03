@@ -16,6 +16,8 @@ class DeviceEnrollmentPlatformRestriction(AdditionalDataHolder, Parsable):
     blocked_manufacturers: Optional[list[str]] = None
     # Collection of blocked Skus.
     blocked_skus: Optional[list[str]] = None
+    # Block servers from enrolling
+    is_server_enrollment_blocked: Optional[bool] = None
     # The OdataType property
     odata_type: Optional[str] = None
     # Max OS version supported
@@ -46,6 +48,7 @@ class DeviceEnrollmentPlatformRestriction(AdditionalDataHolder, Parsable):
         fields: dict[str, Callable[[Any], None]] = {
             "blockedManufacturers": lambda n : setattr(self, 'blocked_manufacturers', n.get_collection_of_primitive_values(str)),
             "blockedSkus": lambda n : setattr(self, 'blocked_skus', n.get_collection_of_primitive_values(str)),
+            "isServerEnrollmentBlocked": lambda n : setattr(self, 'is_server_enrollment_blocked', n.get_bool_value()),
             "@odata.type": lambda n : setattr(self, 'odata_type', n.get_str_value()),
             "osMaximumVersion": lambda n : setattr(self, 'os_maximum_version', n.get_str_value()),
             "osMinimumVersion": lambda n : setattr(self, 'os_minimum_version', n.get_str_value()),
@@ -64,6 +67,7 @@ class DeviceEnrollmentPlatformRestriction(AdditionalDataHolder, Parsable):
             raise TypeError("writer cannot be null.")
         writer.write_collection_of_primitive_values("blockedManufacturers", self.blocked_manufacturers)
         writer.write_collection_of_primitive_values("blockedSkus", self.blocked_skus)
+        writer.write_bool_value("isServerEnrollmentBlocked", self.is_server_enrollment_blocked)
         writer.write_str_value("@odata.type", self.odata_type)
         writer.write_str_value("osMaximumVersion", self.os_maximum_version)
         writer.write_str_value("osMinimumVersion", self.os_minimum_version)

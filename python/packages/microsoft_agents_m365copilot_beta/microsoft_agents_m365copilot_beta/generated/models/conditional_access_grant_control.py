@@ -10,4 +10,5 @@ class ConditionalAccessGrantControl(str, Enum):
     PasswordChange = "passwordChange",
     UnknownFutureValue = "unknownFutureValue",
     RiskRemediation = "riskRemediation",
+    VerifiedID = "verifiedID",
 
