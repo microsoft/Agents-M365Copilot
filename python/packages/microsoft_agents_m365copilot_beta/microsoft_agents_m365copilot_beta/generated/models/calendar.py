@@ -12,6 +12,7 @@ if TYPE_CHECKING:
     from .event import Event
     from .multi_value_legacy_extended_property import MultiValueLegacyExtendedProperty
     from .online_meeting_provider_type import OnlineMeetingProviderType
+    from .sharing_level_of_details import SharingLevelOfDetails
     from .single_value_legacy_extended_property import SingleValueLegacyExtendedProperty
 
 from .entity import Entity
@@ -60,6 +61,8 @@ class Calendar(Entity, Parsable):
     odata_type: Optional[str] = None
     # If set, this represents the user who created or added the calendar. For a calendar that the user created or added, the owner property is set to the user. For a calendar shared with the user, the owner property is set to the person who shared that calendar with the user. Read-only.
     owner: Optional[EmailAddress] = None
+    # The effective level of calendar event information visible to the current share recipient. This value doesn't indicate edit or delegate rights. The canViewPrivateItems property controls visibility of private event details separately. Read-only.
+    sharing_level: Optional[SharingLevelOfDetails] = None
     # The collection of single-value extended properties defined for the calendar. Read-only. Nullable.
     single_value_extended_properties: Optional[list[SingleValueLegacyExtendedProperty]] = None
     
@@ -86,6 +89,7 @@ class Calendar(Entity, Parsable):
         from .event import Event
         from .multi_value_legacy_extended_property import MultiValueLegacyExtendedProperty
         from .online_meeting_provider_type import OnlineMeetingProviderType
+        from .sharing_level_of_details import SharingLevelOfDetails
         from .single_value_legacy_extended_property import SingleValueLegacyExtendedProperty
 
         from .calendar_color import CalendarColor
@@ -95,6 +99,7 @@ class Calendar(Entity, Parsable):
         from .event import Event
         from .multi_value_legacy_extended_property import MultiValueLegacyExtendedProperty
         from .online_meeting_provider_type import OnlineMeetingProviderType
+        from .sharing_level_of_details import SharingLevelOfDetails
         from .single_value_legacy_extended_property import SingleValueLegacyExtendedProperty
 
         fields: dict[str, Callable[[Any], None]] = {
@@ -118,6 +123,7 @@ class Calendar(Entity, Parsable):
             "multiValueExtendedProperties": lambda n : setattr(self, 'multi_value_extended_properties', n.get_collection_of_object_values(MultiValueLegacyExtendedProperty)),
             "name": lambda n : setattr(self, 'name', n.get_str_value()),
             "owner": lambda n : setattr(self, 'owner', n.get_object_value(EmailAddress)),
+            "sharingLevel": lambda n : setattr(self, 'sharing_level', n.get_enum_value(SharingLevelOfDetails)),
             "singleValueExtendedProperties": lambda n : setattr(self, 'single_value_extended_properties', n.get_collection_of_object_values(SingleValueLegacyExtendedProperty)),
         }
         super_fields = super().get_field_deserializers()
@@ -153,6 +159,7 @@ class Calendar(Entity, Parsable):
         writer.write_collection_of_object_values("multiValueExtendedProperties", self.multi_value_extended_properties)
         writer.write_str_value("name", self.name)
         writer.write_object_value("owner", self.owner)
+        writer.write_enum_value("sharingLevel", self.sharing_level)
         writer.write_collection_of_object_values("singleValueExtendedProperties", self.single_value_extended_properties)
     
 

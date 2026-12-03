@@ -6,4 +6,5 @@ class Severity(str, Enum):
     Medium = "medium",
     High = "high",
     UnknownFutureValue = "unknownFutureValue",
+    Informational = "informational",
 

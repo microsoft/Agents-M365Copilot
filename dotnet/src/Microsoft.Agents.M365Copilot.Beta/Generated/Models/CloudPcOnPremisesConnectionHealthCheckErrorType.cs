@@ -88,6 +88,10 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         #pragma warning disable CS1591
         EndpointConnectivityCheckVMAgentEndPointCommunicationError,
         #pragma warning restore CS1591
+        [EnumMember(Value = "endpointConnectivityCheckAllEndpointChecksFailed")]
+        #pragma warning disable CS1591
+        EndpointConnectivityCheckAllEndpointChecksFailed,
+        #pragma warning restore CS1591
         [EnumMember(Value = "endpointConnectivityCheckUnknownError")]
         #pragma warning disable CS1591
         EndpointConnectivityCheckUnknownError,

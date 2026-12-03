@@ -1,8 +1,8 @@
 {
-  "descriptionHash": "74FB826725DDEA111733E4031A4EC8C945A0844356FD9483D9FBCCA53CAA34D57D342059E6EE41D8991EB69B70FBA11C0AE6A4DAC5B599C50FCE11976662B991",
+  "descriptionHash": "708C5E469943F8DEF43E98E8CD6DCD155EEEBCDB40D98023DB45F91EE0397139C903CDA16F21AC4062142F12F98F6470B16BD8DFBDAE99D87C5835EEAD2B3D90",
   "descriptionLocation": "../../msgraph-metadata/clean_beta_openapi/openapi.yaml",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.38.0",
+  "kiotaVersion": "1.39.0",
   "clientClassName": "BaseAgentsM365CopilotBetaServiceClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Microsoft.Agents.M365Copilot.Beta",

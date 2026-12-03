@@ -14,9 +14,9 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The autoCleanupMode property</summary>
+        /// <summary>Specifies the cleanup mode for detached cloud profiles. This property is a flags enum that supports bitwise combination. Possible values are: none (no automatic cleanup), scheduled (cleanup inactive profiles on a regular schedule), onQuotaExceeded (cleanup only when storage quota is exceeded), unknownFutureValue. The default value is none.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.CloudPcAutoCleanupMode? AutoCleanupMode { get; set; }
-        /// <summary>The inactiveProfileRetentionDays property</summary>
+        /// <summary>Specifies the number of inactivity days before a detached cloud profile becomes eligible for cleanup. Only applies when autoCleanupMode includes scheduled or onQuotaExceeded. Valid values range from 5 to 365 days. Default value is null. For example, when set to 45, detached profiles inactive for more than 45 days are eligible for cleanup based on the configured mode.</summary>
         public int? InactiveProfileRetentionDays { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

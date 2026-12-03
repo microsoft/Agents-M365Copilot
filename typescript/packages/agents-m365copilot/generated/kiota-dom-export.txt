@@ -519,6 +519,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackage::|publ
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackage::|public|manifestVersion:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackage::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackage::|public|ownerId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackage::|public|owners:PackageAccessEntity[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackage::|public|platform:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackage::|public|publisher:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackage::|public|requestStatus:CopilotPackageRequestStatus

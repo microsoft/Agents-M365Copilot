@@ -34,6 +34,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             return mappingValue switch
             {
                 "#microsoft.graph.printerCreateOperation" => new global::Microsoft.Agents.M365Copilot.Beta.Models.PrinterCreateOperation(),
+                "#microsoft.graph.pullPrintPrinterCreateOperation" => new global::Microsoft.Agents.M365Copilot.Beta.Models.PullPrintPrinterCreateOperation(),
                 _ => new global::Microsoft.Agents.M365Copilot.Beta.Models.PrintOperation(),
             };
         }

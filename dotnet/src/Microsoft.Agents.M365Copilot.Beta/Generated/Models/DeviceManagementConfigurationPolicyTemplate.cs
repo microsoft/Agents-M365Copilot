@@ -67,6 +67,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         public global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationTechnologies? Technologies { get; set; }
         /// <summary>Describes the TemplateFamily for the Template entity</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationTemplateFamily? TemplateFamily { get; set; }
+        /// <summary>Indicates the publisher of the template.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? TemplatePublisher { get; set; }
+#nullable restore
+#else
+        public string TemplatePublisher { get; set; }
+#endif
         /// <summary>Template version. Valid values 1 to 2147483647. This property is read-only.</summary>
         public int? Version { get; private set; }
         /// <summary>
@@ -99,6 +107,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "settingTemplates", n => { SettingTemplates = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationSettingTemplate>(global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationSettingTemplate.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "technologies", n => { Technologies = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationTechnologies>(); } },
                 { "templateFamily", n => { TemplateFamily = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationTemplateFamily>(); } },
+                { "templatePublisher", n => { TemplatePublisher = n.GetStringValue(); } },
                 { "version", n => { Version = n.GetIntValue(); } },
             };
         }
@@ -121,6 +130,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationSettingTemplate>("settingTemplates", SettingTemplates);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationTechnologies>("technologies", Technologies);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementConfigurationTemplateFamily>("templateFamily", TemplateFamily);
+            writer.WriteStringValue("templatePublisher", TemplatePublisher);
         }
     }
 }

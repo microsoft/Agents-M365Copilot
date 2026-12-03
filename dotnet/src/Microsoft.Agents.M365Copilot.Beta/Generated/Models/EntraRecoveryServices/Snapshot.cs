@@ -30,6 +30,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryPreviewJob> RecoveryPreviewJobs { get; set; }
 #endif
+        /// <summary>The servicePlan property</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.SnapshotTier? ServicePlan { get; set; }
         /// <summary>The total number of changed objects identified in this snapshot.</summary>
         public int? TotalChangedObjects { get; set; }
         /// <summary>
@@ -53,6 +55,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "recoveryJobs", n => { RecoveryJobs = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryJob>(global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryJob.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "recoveryPreviewJobs", n => { RecoveryPreviewJobs = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryPreviewJob>(global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryPreviewJob.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "servicePlan", n => { ServicePlan = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.SnapshotTier>(); } },
                 { "totalChangedObjects", n => { TotalChangedObjects = n.GetIntValue(); } },
             };
         }
@@ -67,6 +70,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryJob>("recoveryJobs", RecoveryJobs);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.RecoveryPreviewJob>("recoveryPreviewJobs", RecoveryPreviewJobs);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EntraRecoveryServices.SnapshotTier>("servicePlan", ServicePlan);
             writer.WriteIntValue("totalChangedObjects", TotalChangedObjects);
         }
     }

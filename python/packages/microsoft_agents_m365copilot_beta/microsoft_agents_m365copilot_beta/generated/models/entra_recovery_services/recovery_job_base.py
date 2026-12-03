@@ -11,6 +11,7 @@ if TYPE_CHECKING:
     from .recovery_job_filtering_criteria_base import RecoveryJobFilteringCriteriaBase
     from .recovery_preview_job import RecoveryPreviewJob
     from .recovery_status import RecoveryStatus
+    from .snapshot_tier import SnapshotTier
 
 from ..entity import Entity
 
@@ -24,6 +25,8 @@ class RecoveryJobBase(Entity, Parsable):
     job_start_date_time: Optional[datetime.datetime] = None
     # The OdataType property
     odata_type: Optional[str] = None
+    # The servicePlan property
+    service_plan: Optional[SnapshotTier] = None
     # The status property
     status: Optional[RecoveryStatus] = None
     # The target snapshot timestamp to which the tenant is being restored. Supports $filter (eq, ne).
@@ -69,17 +72,20 @@ class RecoveryJobBase(Entity, Parsable):
         from .recovery_job_filtering_criteria_base import RecoveryJobFilteringCriteriaBase
         from .recovery_preview_job import RecoveryPreviewJob
         from .recovery_status import RecoveryStatus
+        from .snapshot_tier import SnapshotTier
 
         from ..entity import Entity
         from .recovery_job import RecoveryJob
         from .recovery_job_filtering_criteria_base import RecoveryJobFilteringCriteriaBase
         from .recovery_preview_job import RecoveryPreviewJob
         from .recovery_status import RecoveryStatus
+        from .snapshot_tier import SnapshotTier
 
         fields: dict[str, Callable[[Any], None]] = {
             "filteringCriteria": lambda n : setattr(self, 'filtering_criteria', n.get_object_value(RecoveryJobFilteringCriteriaBase)),
             "jobCompletionDateTime": lambda n : setattr(self, 'job_completion_date_time', n.get_datetime_value()),
             "jobStartDateTime": lambda n : setattr(self, 'job_start_date_time', n.get_datetime_value()),
+            "servicePlan": lambda n : setattr(self, 'service_plan', n.get_enum_value(SnapshotTier)),
             "status": lambda n : setattr(self, 'status', n.get_enum_value(RecoveryStatus)),
             "targetStateDateTime": lambda n : setattr(self, 'target_state_date_time', n.get_datetime_value()),
             "totalChangedLinksCalculated": lambda n : setattr(self, 'total_changed_links_calculated', n.get_int_value()),
@@ -101,6 +107,7 @@ class RecoveryJobBase(Entity, Parsable):
         writer.write_object_value("filteringCriteria", self.filtering_criteria)
         writer.write_datetime_value("jobCompletionDateTime", self.job_completion_date_time)
         writer.write_datetime_value("jobStartDateTime", self.job_start_date_time)
+        writer.write_enum_value("servicePlan", self.service_plan)
         writer.write_enum_value("status", self.status)
         writer.write_datetime_value("targetStateDateTime", self.target_state_date_time)
         writer.write_int_value("totalChangedLinksCalculated", self.total_changed_links_calculated)

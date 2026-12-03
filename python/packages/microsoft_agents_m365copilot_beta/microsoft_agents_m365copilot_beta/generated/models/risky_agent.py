@@ -29,6 +29,8 @@ class RiskyAgent(Entity, Parsable):
     agent_display_name: Optional[str] = None
     # The agentPlatform property
     agent_platform: Optional[str] = None
+    # The agentTypeId property
+    agent_type_id: Optional[str] = None
     # The associatedUserId property
     associated_user_id: Optional[str] = None
     # The blastRadiusRisk property
@@ -133,6 +135,7 @@ class RiskyAgent(Entity, Parsable):
             "additionalInfo": lambda n : setattr(self, 'additional_info', n.get_str_value()),
             "agentDisplayName": lambda n : setattr(self, 'agent_display_name', n.get_str_value()),
             "agentPlatform": lambda n : setattr(self, 'agent_platform', n.get_str_value()),
+            "agentTypeId": lambda n : setattr(self, 'agent_type_id', n.get_str_value()),
             "associatedUserId": lambda n : setattr(self, 'associated_user_id', n.get_str_value()),
             "blastRadiusRisk": lambda n : setattr(self, 'blast_radius_risk', n.get_object_value(BlastRadiusRisk)),
             "blueprintId": lambda n : setattr(self, 'blueprint_id', n.get_str_value()),
@@ -166,6 +169,7 @@ class RiskyAgent(Entity, Parsable):
         writer.write_str_value("additionalInfo", self.additional_info)
         writer.write_str_value("agentDisplayName", self.agent_display_name)
         writer.write_str_value("agentPlatform", self.agent_platform)
+        writer.write_str_value("agentTypeId", self.agent_type_id)
         writer.write_str_value("associatedUserId", self.associated_user_id)
         writer.write_object_value("blastRadiusRisk", self.blast_radius_risk)
         writer.write_str_value("blueprintId", self.blueprint_id)

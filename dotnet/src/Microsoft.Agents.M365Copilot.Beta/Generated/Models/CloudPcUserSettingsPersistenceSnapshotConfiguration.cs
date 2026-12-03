@@ -14,7 +14,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The autoSnapshotFrequencyInDays property</summary>
+        /// <summary>Indicates how often automatic snapshots are taken, in days. Allowed range is 7 to 30. Default value is 30. Nullable.</summary>
         public int? AutoSnapshotFrequencyInDays { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

@@ -7,6 +7,7 @@ from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
     from .configuration_baseline import ConfigurationBaseline
+    from .configuration_template_version import ConfigurationTemplateVersion
     from .entity import Entity
     from .identity_set import IdentitySet
     from .monitor_mode import MonitorMode
@@ -35,14 +36,20 @@ class ConfigurationMonitor(Entity, Parsable):
     last_modified_date_time: Optional[datetime.datetime] = None
     # The mode property
     mode: Optional[MonitorMode] = None
-    # Frequency at which the monitor runs. The default frequency is six hours. Regardless of when you create or update a monitor, it gets triggered within the next 6 hours. Currently, monitors are picked up at fixed times: 6 AM, 12 PM, 6 PM, and 12 AM (all in GMT). For example, if you create a monitor at 9 AM, it gets triggered around 12 PM. If you update a monitor at 4 PM, it gets triggered around 6 PM.
+    # Frequency at which a monitorOnly monitor runs. The default frequency is six hours. Regardless of when you create or update a monitorOnly monitor, it gets triggered within the next 6 hours. Currently, monitors are picked up at fixed times: 6 AM, 12 PM, 6 PM, and 12 AM (all in GMT). For example, if you create a monitor at 9 AM, it gets triggered around 12 PM. If you update a monitor at 4 PM, it gets triggered around 6 PM. This schedule doesn't apply to applyOnce monitors.
     monitor_run_frequency_in_hours: Optional[int] = None
     # The OdataType property
     odata_type: Optional[str] = None
     # Key-value pairs that contain parameter values which might be used in the baseline. Requires $select to retrieve.
     parameters: Optional[OpenComplexDictionaryType] = None
+    # The runningOnBehalfOf property
+    running_on_behalf_of: Optional[IdentitySet] = None
     # The status property
     status: Optional[MonitorStatus] = None
+    # The template version referenced by the monitor. Supply templateId and version inline when creating a template-linked monitor. Supports $expand; cross-tenant expansion requires $select=version,templateId. Direct writes to the /template navigation endpoint aren't supported.
+    template: Optional[ConfigurationTemplateVersion] = None
+    # The identifier of the tenant that owns the referenced template. For a template in the same tenant, the service populates this property automatically. Supports $filter.
+    template_owner_tenant_id: Optional[str] = None
     # Globally unique identifier (GUID) of the tenant for which the monitor runs. Fetched automatically by the system. Supports $filter (eq, ne).
     tenant_id: Optional[str] = None
     
@@ -63,6 +70,7 @@ class ConfigurationMonitor(Entity, Parsable):
         Returns: dict[str, Callable[[ParseNode], None]]
         """
         from .configuration_baseline import ConfigurationBaseline
+        from .configuration_template_version import ConfigurationTemplateVersion
         from .entity import Entity
         from .identity_set import IdentitySet
         from .monitor_mode import MonitorMode
@@ -70,6 +78,7 @@ class ConfigurationMonitor(Entity, Parsable):
         from .open_complex_dictionary_type import OpenComplexDictionaryType
 
         from .configuration_baseline import ConfigurationBaseline
+        from .configuration_template_version import ConfigurationTemplateVersion
         from .entity import Entity
         from .identity_set import IdentitySet
         from .monitor_mode import MonitorMode
@@ -88,7 +97,10 @@ class ConfigurationMonitor(Entity, Parsable):
             "mode": lambda n : setattr(self, 'mode', n.get_enum_value(MonitorMode)),
             "monitorRunFrequencyInHours": lambda n : setattr(self, 'monitor_run_frequency_in_hours', n.get_int_value()),
             "parameters": lambda n : setattr(self, 'parameters', n.get_object_value(OpenComplexDictionaryType)),
+            "runningOnBehalfOf": lambda n : setattr(self, 'running_on_behalf_of', n.get_object_value(IdentitySet)),
             "status": lambda n : setattr(self, 'status', n.get_enum_value(MonitorStatus)),
+            "template": lambda n : setattr(self, 'template', n.get_object_value(ConfigurationTemplateVersion)),
+            "templateOwnerTenantId": lambda n : setattr(self, 'template_owner_tenant_id', n.get_str_value()),
             "tenantId": lambda n : setattr(self, 'tenant_id', n.get_str_value()),
         }
         super_fields = super().get_field_deserializers()
@@ -111,6 +123,9 @@ class ConfigurationMonitor(Entity, Parsable):
         writer.write_object_value("lastModifiedBy", self.last_modified_by)
         writer.write_enum_value("mode", self.mode)
         writer.write_object_value("parameters", self.parameters)
+        writer.write_object_value("runningOnBehalfOf", self.running_on_behalf_of)
         writer.write_enum_value("status", self.status)
+        writer.write_object_value("template", self.template)
+        writer.write_str_value("templateOwnerTenantId", self.template_owner_tenant_id)
     
 

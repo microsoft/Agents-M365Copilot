@@ -66,7 +66,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
         /// <summary>The mode property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.MonitorMode? Mode { get; set; }
-        /// <summary>Frequency at which the monitor runs. The default frequency is six hours. Regardless of when you create or update a monitor, it gets triggered within the next 6 hours. Currently, monitors are picked up at fixed times: 6 AM, 12 PM, 6 PM, and 12 AM (all in GMT). For example, if you create a monitor at 9 AM, it gets triggered around 12 PM. If you update a monitor at 4 PM, it gets triggered around 6 PM.</summary>
+        /// <summary>Frequency at which a monitorOnly monitor runs. The default frequency is six hours. Regardless of when you create or update a monitorOnly monitor, it gets triggered within the next 6 hours. Currently, monitors are picked up at fixed times: 6 AM, 12 PM, 6 PM, and 12 AM (all in GMT). For example, if you create a monitor at 9 AM, it gets triggered around 12 PM. If you update a monitor at 4 PM, it gets triggered around 6 PM. This schedule doesn&apos;t apply to applyOnce monitors.</summary>
         public int? MonitorRunFrequencyInHours { get; private set; }
         /// <summary>Key-value pairs that contain parameter values which might be used in the baseline. Requires $select to retrieve.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -76,8 +76,32 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public global::Microsoft.Agents.M365Copilot.Beta.Models.OpenComplexDictionaryType Parameters { get; set; }
 #endif
+        /// <summary>The runningOnBehalfOf property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet? RunningOnBehalfOf { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet RunningOnBehalfOf { get; set; }
+#endif
         /// <summary>The status property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.MonitorStatus? Status { get; set; }
+        /// <summary>The template version referenced by the monitor. Supply templateId and version inline when creating a template-linked monitor. Supports $expand; cross-tenant expansion requires $select=version,templateId. Direct writes to the /template navigation endpoint aren&apos;t supported.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplateVersion? Template { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplateVersion Template { get; set; }
+#endif
+        /// <summary>The identifier of the tenant that owns the referenced template. For a template in the same tenant, the service populates this property automatically. Supports $filter.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? TemplateOwnerTenantId { get; set; }
+#nullable restore
+#else
+        public string TemplateOwnerTenantId { get; set; }
+#endif
         /// <summary>Globally unique identifier (GUID) of the tenant for which the monitor runs. Fetched automatically by the system. Supports $filter (eq, ne).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -115,7 +139,10 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "mode", n => { Mode = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.MonitorMode>(); } },
                 { "monitorRunFrequencyInHours", n => { MonitorRunFrequencyInHours = n.GetIntValue(); } },
                 { "parameters", n => { Parameters = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.OpenComplexDictionaryType>(global::Microsoft.Agents.M365Copilot.Beta.Models.OpenComplexDictionaryType.CreateFromDiscriminatorValue); } },
+                { "runningOnBehalfOf", n => { RunningOnBehalfOf = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet>(global::Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "status", n => { Status = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.MonitorStatus>(); } },
+                { "template", n => { Template = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplateVersion>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplateVersion.CreateFromDiscriminatorValue); } },
+                { "templateOwnerTenantId", n => { TemplateOwnerTenantId = n.GetStringValue(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
             };
         }
@@ -134,7 +161,10 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.MonitorMode>("mode", Mode);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.OpenComplexDictionaryType>("parameters", Parameters);
+            writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet>("runningOnBehalfOf", RunningOnBehalfOf);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.MonitorStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplateVersion>("template", Template);
+            writer.WriteStringValue("templateOwnerTenantId", TemplateOwnerTenantId);
         }
     }
 }

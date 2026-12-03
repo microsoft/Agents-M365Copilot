@@ -26,6 +26,7 @@ if TYPE_CHECKING:
     from .windows10_mobile_compliance_policy import Windows10MobileCompliancePolicy
     from .windows81_compliance_policy import Windows81CompliancePolicy
     from .windows_phone81_compliance_policy import WindowsPhone81CompliancePolicy
+    from .windows_software_compliance_policy import WindowsSoftwareCompliancePolicy
 
 from .entity import Entity
 
@@ -127,6 +128,10 @@ class DeviceCompliancePolicy(Entity, Parsable):
             from .windows_phone81_compliance_policy import WindowsPhone81CompliancePolicy
 
             return WindowsPhone81CompliancePolicy()
+        if mapping_value.casefold() == "#microsoft.graph.windowsSoftwareCompliancePolicy".casefold():
+            from .windows_software_compliance_policy import WindowsSoftwareCompliancePolicy
+
+            return WindowsSoftwareCompliancePolicy()
         return DeviceCompliancePolicy()
     
     def get_field_deserializers(self,) -> dict[str, Callable[[ParseNode], None]]:
@@ -154,6 +159,7 @@ class DeviceCompliancePolicy(Entity, Parsable):
         from .windows10_mobile_compliance_policy import Windows10MobileCompliancePolicy
         from .windows81_compliance_policy import Windows81CompliancePolicy
         from .windows_phone81_compliance_policy import WindowsPhone81CompliancePolicy
+        from .windows_software_compliance_policy import WindowsSoftwareCompliancePolicy
 
         from .android_compliance_policy import AndroidCompliancePolicy
         from .android_device_owner_compliance_policy import AndroidDeviceOwnerCompliancePolicy
@@ -175,6 +181,7 @@ class DeviceCompliancePolicy(Entity, Parsable):
         from .windows10_mobile_compliance_policy import Windows10MobileCompliancePolicy
         from .windows81_compliance_policy import Windows81CompliancePolicy
         from .windows_phone81_compliance_policy import WindowsPhone81CompliancePolicy
+        from .windows_software_compliance_policy import WindowsSoftwareCompliancePolicy
 
         fields: dict[str, Callable[[Any], None]] = {
             "assignments": lambda n : setattr(self, 'assignments', n.get_collection_of_object_values(DeviceCompliancePolicyAssignment)),
