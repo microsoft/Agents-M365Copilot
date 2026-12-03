@@ -11,7 +11,7 @@ parameters:
     default: 'Release'
 
 steps:
-  - task: EsrpCodeSigning@5
+  - task: EsrpCodeSigning@6
     displayName: 'ESRP DLL Strong Name for ${{ parameters.projectName }}'
     inputs:
       ConnectedServiceName: 'Federated DevX ESRP Managed Identity Connection'
