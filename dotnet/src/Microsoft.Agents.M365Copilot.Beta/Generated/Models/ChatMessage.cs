@@ -80,8 +80,6 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageFromIdentitySet From { get; set; }
 #endif
-        /// <summary>The hasReplies property</summary>
-        public bool? HasReplies { get; set; }
         /// <summary>Content in a message hosted by Microsoft Teams - for example, images or code snippets.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -122,6 +120,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>The messageType property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageType? MessageType { get; set; }
+        /// <summary>The migrationDetails property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.MigrationDetails? MigrationDetails { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.MigrationDetails MigrationDetails { get; set; }
+#endif
         /// <summary>User attribution of the message when bot sends a message on behalf of a user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -219,7 +225,6 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "etag", n => { Etag = n.GetStringValue(); } },
                 { "eventDetail", n => { EventDetail = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EventMessageDetail>(global::Microsoft.Agents.M365Copilot.Beta.Models.EventMessageDetail.CreateFromDiscriminatorValue); } },
                 { "from", n => { From = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageFromIdentitySet>(global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageFromIdentitySet.CreateFromDiscriminatorValue); } },
-                { "hasReplies", n => { HasReplies = n.GetBoolValue(); } },
                 { "hostedContents", n => { HostedContents = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageHostedContent>(global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageHostedContent.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "importance", n => { Importance = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageImportance>(); } },
                 { "lastEditedDateTime", n => { LastEditedDateTime = n.GetDateTimeOffsetValue(); } },
@@ -228,6 +233,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "mentions", n => { Mentions = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageMention>(global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageMention.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "messageHistory", n => { MessageHistory = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageHistoryItem>(global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageHistoryItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "messageType", n => { MessageType = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageType>(); } },
+                { "migrationDetails", n => { MigrationDetails = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.MigrationDetails>(global::Microsoft.Agents.M365Copilot.Beta.Models.MigrationDetails.CreateFromDiscriminatorValue); } },
                 { "onBehalfOf", n => { OnBehalfOf = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageFromIdentitySet>(global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageFromIdentitySet.CreateFromDiscriminatorValue); } },
                 { "policyViolation", n => { PolicyViolation = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessagePolicyViolation>(global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessagePolicyViolation.CreateFromDiscriminatorValue); } },
                 { "reactions", n => { Reactions = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageReaction>(global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageReaction.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -256,7 +262,6 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteStringValue("etag", Etag);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.EventMessageDetail>("eventDetail", EventDetail);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageFromIdentitySet>("from", From);
-            writer.WriteBoolValue("hasReplies", HasReplies);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageHostedContent>("hostedContents", HostedContents);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageImportance>("importance", Importance);
             writer.WriteDateTimeOffsetValue("lastEditedDateTime", LastEditedDateTime);
@@ -265,6 +270,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageMention>("mentions", Mentions);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageHistoryItem>("messageHistory", MessageHistory);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageType>("messageType", MessageType);
+            writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.MigrationDetails>("migrationDetails", MigrationDetails);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageFromIdentitySet>("onBehalfOf", OnBehalfOf);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessagePolicyViolation>("policyViolation", PolicyViolation);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageReaction>("reactions", Reactions);

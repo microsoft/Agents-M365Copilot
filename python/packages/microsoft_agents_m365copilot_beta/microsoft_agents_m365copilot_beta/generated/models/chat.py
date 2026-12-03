@@ -8,6 +8,7 @@ from typing import Any, Optional, TYPE_CHECKING, Union
 if TYPE_CHECKING:
     from .chat_message import ChatMessage
     from .chat_message_info import ChatMessageInfo
+    from .chat_to_channel_migration_details import ChatToChannelMigrationDetails
     from .chat_type import ChatType
     from .chat_viewpoint import ChatViewpoint
     from .conversation_member import ConversationMember
@@ -26,6 +27,8 @@ from .entity import Entity
 
 @dataclass
 class Chat(Entity, Parsable):
+    # The channelMigrationDetails property
+    channel_migration_details: Optional[ChatToChannelMigrationDetails] = None
     # The chatType property
     chat_type: Optional[ChatType] = None
     # The user or application that created the chat. Read-only.
@@ -89,6 +92,7 @@ class Chat(Entity, Parsable):
         """
         from .chat_message import ChatMessage
         from .chat_message_info import ChatMessageInfo
+        from .chat_to_channel_migration_details import ChatToChannelMigrationDetails
         from .chat_type import ChatType
         from .chat_viewpoint import ChatViewpoint
         from .conversation_member import ConversationMember
@@ -105,6 +109,7 @@ class Chat(Entity, Parsable):
 
         from .chat_message import ChatMessage
         from .chat_message_info import ChatMessageInfo
+        from .chat_to_channel_migration_details import ChatToChannelMigrationDetails
         from .chat_type import ChatType
         from .chat_viewpoint import ChatViewpoint
         from .conversation_member import ConversationMember
@@ -120,6 +125,7 @@ class Chat(Entity, Parsable):
         from .teamwork_online_meeting_info import TeamworkOnlineMeetingInfo
 
         fields: dict[str, Callable[[Any], None]] = {
+            "channelMigrationDetails": lambda n : setattr(self, 'channel_migration_details', n.get_object_value(ChatToChannelMigrationDetails)),
             "chatType": lambda n : setattr(self, 'chat_type', n.get_enum_value(ChatType)),
             "createdBy": lambda n : setattr(self, 'created_by', n.get_object_value(IdentitySet)),
             "createdDateTime": lambda n : setattr(self, 'created_date_time', n.get_datetime_value()),
@@ -155,6 +161,7 @@ class Chat(Entity, Parsable):
         if writer is None:
             raise TypeError("writer cannot be null.")
         super().serialize(writer)
+        writer.write_object_value("channelMigrationDetails", self.channel_migration_details)
         writer.write_enum_value("chatType", self.chat_type)
         writer.write_object_value("createdBy", self.created_by)
         writer.write_datetime_value("createdDateTime", self.created_date_time)

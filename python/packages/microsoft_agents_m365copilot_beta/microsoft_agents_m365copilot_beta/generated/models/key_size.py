@@ -7,4 +7,6 @@ class KeySize(str, Enum):
     Size2048 = "size2048",
     # 4096 Bits.
     Size4096 = "size4096",
+    # 3072 Bits.
+    Size3072 = "size3072",
 

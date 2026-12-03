@@ -8,8 +8,10 @@ if TYPE_CHECKING:
     from .android_device_owner_certificate_access_type import AndroidDeviceOwnerCertificateAccessType
     from .android_device_owner_certificate_profile_base import AndroidDeviceOwnerCertificateProfileBase
     from .android_device_owner_silent_certificate_access import AndroidDeviceOwnerSilentCertificateAccess
+    from .certificate_profile_key_algorithm import CertificateProfileKeyAlgorithm
     from .certificate_store import CertificateStore
     from .custom_subject_alternative_name import CustomSubjectAlternativeName
+    from .ecc_curve import EccCurve
     from .hash_algorithms import HashAlgorithms
     from .key_size import KeySize
     from .key_usages import KeyUsages
@@ -30,9 +32,13 @@ class AndroidDeviceOwnerScepCertificateProfile(AndroidDeviceOwnerCertificateProf
     certificate_store: Optional[CertificateStore] = None
     # Custom Subject Alternative Name Settings. This collection can contain a maximum of 500 elements.
     custom_subject_alternative_names: Optional[list[CustomSubjectAlternativeName]] = None
+    # Elliptic curve requested when keyAlgorithm is ecc. The property must be null for RSA certificates.
+    ecc_curve: Optional[EccCurve] = None
     # Hash Algorithm Options.
     hash_algorithm: Optional[HashAlgorithms] = None
-    # Key Size Options.
+    # Key algorithm requested for the certificate. If omitted, the service uses RSA for backward compatibility. The value cannot be changed after creation.
+    key_algorithm: Optional[CertificateProfileKeyAlgorithm] = None
+    # SCEP Key Size. Possible values are: size1024, size2048, size4096.
     key_size: Optional[KeySize] = None
     # Key Usage Options.
     key_usage: Optional[KeyUsages] = None
@@ -66,8 +72,10 @@ class AndroidDeviceOwnerScepCertificateProfile(AndroidDeviceOwnerCertificateProf
         from .android_device_owner_certificate_access_type import AndroidDeviceOwnerCertificateAccessType
         from .android_device_owner_certificate_profile_base import AndroidDeviceOwnerCertificateProfileBase
         from .android_device_owner_silent_certificate_access import AndroidDeviceOwnerSilentCertificateAccess
+        from .certificate_profile_key_algorithm import CertificateProfileKeyAlgorithm
         from .certificate_store import CertificateStore
         from .custom_subject_alternative_name import CustomSubjectAlternativeName
+        from .ecc_curve import EccCurve
         from .hash_algorithms import HashAlgorithms
         from .key_size import KeySize
         from .key_usages import KeyUsages
@@ -76,8 +84,10 @@ class AndroidDeviceOwnerScepCertificateProfile(AndroidDeviceOwnerCertificateProf
         from .android_device_owner_certificate_access_type import AndroidDeviceOwnerCertificateAccessType
         from .android_device_owner_certificate_profile_base import AndroidDeviceOwnerCertificateProfileBase
         from .android_device_owner_silent_certificate_access import AndroidDeviceOwnerSilentCertificateAccess
+        from .certificate_profile_key_algorithm import CertificateProfileKeyAlgorithm
         from .certificate_store import CertificateStore
         from .custom_subject_alternative_name import CustomSubjectAlternativeName
+        from .ecc_curve import EccCurve
         from .hash_algorithms import HashAlgorithms
         from .key_size import KeySize
         from .key_usages import KeyUsages
@@ -87,7 +97,9 @@ class AndroidDeviceOwnerScepCertificateProfile(AndroidDeviceOwnerCertificateProf
             "certificateAccessType": lambda n : setattr(self, 'certificate_access_type', n.get_enum_value(AndroidDeviceOwnerCertificateAccessType)),
             "certificateStore": lambda n : setattr(self, 'certificate_store', n.get_enum_value(CertificateStore)),
             "customSubjectAlternativeNames": lambda n : setattr(self, 'custom_subject_alternative_names', n.get_collection_of_object_values(CustomSubjectAlternativeName)),
+            "eccCurve": lambda n : setattr(self, 'ecc_curve', n.get_enum_value(EccCurve)),
             "hashAlgorithm": lambda n : setattr(self, 'hash_algorithm', n.get_collection_of_enum_values(HashAlgorithms)),
+            "keyAlgorithm": lambda n : setattr(self, 'key_algorithm', n.get_enum_value(CertificateProfileKeyAlgorithm)),
             "keySize": lambda n : setattr(self, 'key_size', n.get_enum_value(KeySize)),
             "keyUsage": lambda n : setattr(self, 'key_usage', n.get_collection_of_enum_values(KeyUsages)),
             "managedDeviceCertificateStates": lambda n : setattr(self, 'managed_device_certificate_states', n.get_collection_of_object_values(ManagedDeviceCertificateState)),
@@ -112,7 +124,9 @@ class AndroidDeviceOwnerScepCertificateProfile(AndroidDeviceOwnerCertificateProf
         writer.write_enum_value("certificateAccessType", self.certificate_access_type)
         writer.write_enum_value("certificateStore", self.certificate_store)
         writer.write_collection_of_object_values("customSubjectAlternativeNames", self.custom_subject_alternative_names)
+        writer.write_enum_value("eccCurve", self.ecc_curve)
         writer.write_enum_value("hashAlgorithm", self.hash_algorithm)
+        writer.write_enum_value("keyAlgorithm", self.key_algorithm)
         writer.write_enum_value("keySize", self.key_size)
         writer.write_enum_value("keyUsage", self.key_usage)
         writer.write_collection_of_object_values("managedDeviceCertificateStates", self.managed_device_certificate_states)

@@ -20,6 +20,7 @@ if TYPE_CHECKING:
     from .chat_message_type import ChatMessageType
     from .entity import Entity
     from .event_message_detail import EventMessageDetail
+    from .migration_details import MigrationDetails
     from .targeted_chat_message import TargetedChatMessage
 
 from .entity import Entity
@@ -46,8 +47,6 @@ class ChatMessage(Entity, Parsable):
     event_detail: Optional[EventMessageDetail] = None
     # Details of the sender of the chat message. Can only be set during migration.
     from_: Optional[ChatMessageFromIdentitySet] = None
-    # The hasReplies property
-    has_replies: Optional[bool] = None
     # Content in a message hosted by Microsoft Teams - for example, images or code snippets.
     hosted_contents: Optional[list[ChatMessageHostedContent]] = None
     # The importance property
@@ -64,6 +63,8 @@ class ChatMessage(Entity, Parsable):
     message_history: Optional[list[ChatMessageHistoryItem]] = None
     # The messageType property
     message_type: Optional[ChatMessageType] = None
+    # The migrationDetails property
+    migration_details: Optional[MigrationDetails] = None
     # The OdataType property
     odata_type: Optional[str] = None
     # User attribution of the message when bot sends a message on behalf of a user.
@@ -124,6 +125,7 @@ class ChatMessage(Entity, Parsable):
         from .chat_message_type import ChatMessageType
         from .entity import Entity
         from .event_message_detail import EventMessageDetail
+        from .migration_details import MigrationDetails
         from .targeted_chat_message import TargetedChatMessage
 
         from .channel_identity import ChannelIdentity
@@ -140,6 +142,7 @@ class ChatMessage(Entity, Parsable):
         from .chat_message_type import ChatMessageType
         from .entity import Entity
         from .event_message_detail import EventMessageDetail
+        from .migration_details import MigrationDetails
         from .targeted_chat_message import TargetedChatMessage
 
         fields: dict[str, Callable[[Any], None]] = {
@@ -153,7 +156,6 @@ class ChatMessage(Entity, Parsable):
             "etag": lambda n : setattr(self, 'etag', n.get_str_value()),
             "eventDetail": lambda n : setattr(self, 'event_detail', n.get_object_value(EventMessageDetail)),
             "from": lambda n : setattr(self, 'from_', n.get_object_value(ChatMessageFromIdentitySet)),
-            "hasReplies": lambda n : setattr(self, 'has_replies', n.get_bool_value()),
             "hostedContents": lambda n : setattr(self, 'hosted_contents', n.get_collection_of_object_values(ChatMessageHostedContent)),
             "importance": lambda n : setattr(self, 'importance', n.get_enum_value(ChatMessageImportance)),
             "lastEditedDateTime": lambda n : setattr(self, 'last_edited_date_time', n.get_datetime_value()),
@@ -162,6 +164,7 @@ class ChatMessage(Entity, Parsable):
             "mentions": lambda n : setattr(self, 'mentions', n.get_collection_of_object_values(ChatMessageMention)),
             "messageHistory": lambda n : setattr(self, 'message_history', n.get_collection_of_object_values(ChatMessageHistoryItem)),
             "messageType": lambda n : setattr(self, 'message_type', n.get_enum_value(ChatMessageType)),
+            "migrationDetails": lambda n : setattr(self, 'migration_details', n.get_object_value(MigrationDetails)),
             "onBehalfOf": lambda n : setattr(self, 'on_behalf_of', n.get_object_value(ChatMessageFromIdentitySet)),
             "policyViolation": lambda n : setattr(self, 'policy_violation', n.get_object_value(ChatMessagePolicyViolation)),
             "reactions": lambda n : setattr(self, 'reactions', n.get_collection_of_object_values(ChatMessageReaction)),
@@ -194,7 +197,6 @@ class ChatMessage(Entity, Parsable):
         writer.write_str_value("etag", self.etag)
         writer.write_object_value("eventDetail", self.event_detail)
         writer.write_object_value("from", self.from_)
-        writer.write_bool_value("hasReplies", self.has_replies)
         writer.write_collection_of_object_values("hostedContents", self.hosted_contents)
         writer.write_enum_value("importance", self.importance)
         writer.write_datetime_value("lastEditedDateTime", self.last_edited_date_time)
@@ -203,6 +205,7 @@ class ChatMessage(Entity, Parsable):
         writer.write_collection_of_object_values("mentions", self.mentions)
         writer.write_collection_of_object_values("messageHistory", self.message_history)
         writer.write_enum_value("messageType", self.message_type)
+        writer.write_object_value("migrationDetails", self.migration_details)
         writer.write_object_value("onBehalfOf", self.on_behalf_of)
         writer.write_object_value("policyViolation", self.policy_violation)
         writer.write_collection_of_object_values("reactions", self.reactions)

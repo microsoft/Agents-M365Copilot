@@ -46,6 +46,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string ResourceType { get; set; }
 #endif
+        /// <summary>The processing framework for this resource. A missing value or 0 identifies a DSC-based resource; 1 identifies a V2-framework resource. Set this property to 1 for resources that require the V2 framework.</summary>
+        public int? ResourceVersion { get; set; }
         /// <summary>
         /// Instantiates a new <see cref="global::Microsoft.Agents.M365Copilot.Beta.Models.BaselineResource"/> and sets the default values.
         /// </summary>
@@ -75,6 +77,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "properties", n => { Properties = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.OpenComplexDictionaryType>(global::Microsoft.Agents.M365Copilot.Beta.Models.OpenComplexDictionaryType.CreateFromDiscriminatorValue); } },
                 { "resourceType", n => { ResourceType = n.GetStringValue(); } },
+                { "resourceVersion", n => { ResourceVersion = n.GetIntValue(); } },
             };
         }
         /// <summary>
@@ -88,6 +91,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.OpenComplexDictionaryType>("properties", Properties);
             writer.WriteStringValue("resourceType", ResourceType);
+            writer.WriteIntValue("resourceVersion", ResourceVersion);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

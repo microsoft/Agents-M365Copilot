@@ -12,7 +12,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     public partial class CloudPcUserProfileSnapshot : global::Microsoft.Agents.M365Copilot.Beta.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The cloudProfileId property</summary>
+        /// <summary>Indicates the unique identifier of the user settings persistence profile that this snapshot belongs to. Used to associate a snapshot with its parent profile. Read-only. Not nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CloudProfileId { get; set; }
@@ -20,17 +20,17 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string CloudProfileId { get; set; }
 #endif
-        /// <summary>The createdDateTime property</summary>
+        /// <summary>Indicates the date and time at which the snapshot was taken. The value can&apos;t be modified and is automatically populated when the snapshot is created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 looks like this: 2014-01-01T00:00:00Z. Read-only. Not nullable.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
-        /// <summary>The expirationDateTime property</summary>
+        /// <summary>Indicates the date and time when the snapshot expires and is no longer available for restore or export. The value is automatically calculated by the system. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 looks like this: 2014-01-01T00:00:00Z. Read-only. Nullable.</summary>
         public DateTimeOffset? ExpirationDateTime { get; set; }
-        /// <summary>The lastRestoredDateTime property</summary>
+        /// <summary>Indicates the date and time when this snapshot was last used for a restore operation. The value is null if the snapshot was never restored. The timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 looks like this: 2014-01-01T00:00:00Z. Read-only. Nullable.</summary>
         public DateTimeOffset? LastRestoredDateTime { get; set; }
-        /// <summary>The snapshotSizeInGB property</summary>
+        /// <summary>Indicates the size of the snapshot in gigabytes (GB). Read-only. Nullable.</summary>
         public int? SnapshotSizeInGB { get; set; }
         /// <summary>The snapshotType property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.CloudPcUserSettingsPersistenceSnapshotType? SnapshotType { get; set; }
-        /// <summary>The userPrincipalName property</summary>
+        /// <summary>Indicates the user principal name (UPN) of the user who owns the profile. Example: json@contoso.com. Read-only. Not nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? UserPrincipalName { get; set; }

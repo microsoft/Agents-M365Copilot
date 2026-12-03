@@ -16,17 +16,17 @@ from .entity import Entity
 
 @dataclass
 class CloudPCUserSettingsPersistenceDetail(Entity, Parsable):
-    # The autoCleanupDetail property
+    # The specific settings which enables auto cleanup inactive detached profiles for user settings persistence. The default value is null
     auto_cleanup_detail: Optional[CloudPCUserSettingsPersistenceAutoCleanupDetail] = None
     # Indicates the grace period end time when user settings persistence exceeds the available quota. If usage exceeds the available quota when the grace period expires, the system automatically deletes the profile with the oldest last attached timestamp. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Read-only.
     grace_period_end_date_time: Optional[datetime.datetime] = None
     # The OdataType property
     odata_type: Optional[str] = None
-    # The snapshotConfiguration property
+    # The specific settings for automatic snapshots of user settings persistence profiles. The default value is null.
     snapshot_configuration: Optional[CloudPcUserSettingsPersistenceSnapshotConfiguration] = None
-    # The storageConfiguration property
+    # Configures the storage behavior for persisted user settings. When storageSizingType is fixed, allocatedStorageSizeCategory determines the hard storage cap. When dynamic, allocatedStorageSizeCategory represents the maximum the profile can grow to based on usage. Only applicable for sharedByEntraGroup provisioning policies.
     storage_configuration: Optional[CloudPcStorageConfiguration] = None
-    # The userProfileSnapshots property
+    # The collection of point-in-time snapshots of user settings persistence cloud profiles for this assignment. Snapshots are created either automatically by the background service based on snapshotConfiguration, or manually triggered by an IT admin via the bulkCreateUserProfileSnapshot action.
     user_profile_snapshots: Optional[list[CloudPcUserProfileSnapshot]] = None
     
     @staticmethod

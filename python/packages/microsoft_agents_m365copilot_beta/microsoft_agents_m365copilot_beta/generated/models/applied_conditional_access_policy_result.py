@@ -13,4 +13,5 @@ class AppliedConditionalAccessPolicyResult(str, Enum):
     ReportOnlyInterrupted = "reportOnlyInterrupted",
     NotAppliedAllAppsExclusion = "notAppliedAllAppsExclusion",
     ReportOnlyNotAppliedAllAppsExclusion = "reportOnlyNotAppliedAllAppsExclusion",
+    NotEnoughInformation = "notEnoughInformation",
 

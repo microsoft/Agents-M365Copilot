@@ -9,11 +9,11 @@ class FetchDetail(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # The durationMs property
+    # The duration of the read, in milliseconds.
     duration_ms: Optional[int] = None
     # The OdataType property
     odata_type: Optional[str] = None
-    # The path property
+    # The Microsoft Graph path of the side-channel read.
     path: Optional[str] = None
     
     @staticmethod

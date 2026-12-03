@@ -12,11 +12,11 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     public partial class AgentIdentityBlueprintPrincipal : global::Microsoft.Agents.M365Copilot.Beta.Models.ServicePrincipal, IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The lifecyclePolicyComplianceState property</summary>
+        /// <summary>The current lifecycle policy compliance state of the agent identity blueprint principal. Read-only. Returned only on $select.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.LifecyclePolicyComplianceState? LifecyclePolicyComplianceState { get; set; }
-        /// <summary>The lifecyclePolicyComplianceStateLastModifiedDateTime property</summary>
+        /// <summary>The date and time when the lifecycle policy compliance state was last updated. Read-only. Returned only on $select.</summary>
         public DateTimeOffset? LifecyclePolicyComplianceStateLastModifiedDateTime { get; set; }
-        /// <summary>The lifecyclePolicyComplianceStateReason property</summary>
+        /// <summary>The reason for the current lifecycle policy compliance state. Read-only. Returned only on $select.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LifecyclePolicyComplianceStateReason { get; set; }
@@ -24,7 +24,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string LifecyclePolicyComplianceStateReason { get; set; }
 #endif
-        /// <summary>The lifecyclePolicyNonComplianceDisablementDateTime property</summary>
+        /// <summary>The date and time when the agent identity blueprint principal was disabled because it was noncompliant with a lifecycle policy. Nullable. Read-only. Returned only on $select.</summary>
         public DateTimeOffset? LifecyclePolicyNonComplianceDisablementDateTime { get; set; }
         /// <summary>The collection of application IDs designated as managers of this agent identity blueprint principal&apos;s backing agentIdentityBlueprint. Read-only; the value is server-managed and reflects the managerApplications of the backing agentIdentityBlueprint. To change the managers, an owner or administrator must update the managerApplications property on the backing agentIdentityBlueprint in the tenant where it&apos;s registered. For multitenant agent identity blueprints, admins in a tenant where the blueprint is only consumed can&apos;t make this change — they must ask an owner or administrator in the blueprint&apos;s home tenant. Not nullable. Returned only on $select.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

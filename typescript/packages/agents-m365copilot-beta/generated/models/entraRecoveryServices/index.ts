@@ -18,11 +18,29 @@ export function createEntityTypeAndIdsFromDiscriminatorValue(parseNode: ParseNod
 /**
  * Creates a new instance of the appropriate class based on discriminator value
  * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {PremiumPlanConfiguration}
+ */
+// @ts-ignore
+export function createPremiumPlanConfigurationFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoPremiumPlanConfiguration;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
  * @returns {RecoveryChangeObjectBase}
  */
 // @ts-ignore
 export function createRecoveryChangeObjectBaseFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
     return deserializeIntoRecoveryChangeObjectBase;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {RecoveryConfiguration}
+ */
+// @ts-ignore
+export function createRecoveryConfigurationFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoRecoveryConfiguration;
 }
 /**
  * Creates a new instance of the appropriate class based on discriminator value
@@ -137,6 +155,19 @@ export function deserializeIntoEntityTypeAndIds(entityTypeAndIds: Partial<Entity
 }
 /**
  * The deserialization information for the current model
+ * @param PremiumPlanConfiguration The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoPremiumPlanConfiguration(premiumPlanConfiguration: Partial<PremiumPlanConfiguration> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        "enabledDateTime": n => { premiumPlanConfiguration.enabledDateTime = n.getDateValue(); },
+        "@odata.type": n => { premiumPlanConfiguration.odataType = n.getStringValue(); },
+        "status": n => { premiumPlanConfiguration.status = n.getEnumValue<PremiumPlanStatus>(PremiumPlanStatusObject); },
+    }
+}
+/**
+ * The deserialization information for the current model
  * @param Recovery The instance to deserialize into.
  * @returns {Record<string, (node: ParseNode) => void>}
  */
@@ -144,6 +175,7 @@ export function deserializeIntoEntityTypeAndIds(entityTypeAndIds: Partial<Entity
 export function deserializeIntoRecovery(recovery: Partial<Recovery> | undefined = {}) : Record<string, (node: ParseNode) => void> {
     return {
         ...deserializeIntoEntity(recovery),
+        "configuration": n => { recovery.configuration = n.getObjectValue<RecoveryConfiguration>(createRecoveryConfigurationFromDiscriminatorValue); },
         "jobs": n => { recovery.jobs = n.getCollectionOfObjectValues<RecoveryJobBase>(createRecoveryJobBaseFromDiscriminatorValue); },
         "snapshots": n => { recovery.snapshots = n.getCollectionOfObjectValues<Snapshot>(createSnapshotFromDiscriminatorValue); },
     }
@@ -161,6 +193,19 @@ export function deserializeIntoRecoveryChangeObjectBase(recoveryChangeObjectBase
         "entityTypeName": n => { recoveryChangeObjectBase.entityTypeName = n.getEnumValue<ResourceTypeName>(ResourceTypeNameObject); },
         "failureMessage": n => { recoveryChangeObjectBase.failureMessage = n.getStringValue(); },
         "recoveryAction": n => { recoveryChangeObjectBase.recoveryAction = n.getEnumValue<RecoveryAction>(RecoveryActionObject); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param RecoveryConfiguration The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoRecoveryConfiguration(recoveryConfiguration: Partial<RecoveryConfiguration> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoEntity(recoveryConfiguration),
+        "lastModifiedDateTime": n => { recoveryConfiguration.lastModifiedDateTime = n.getDateValue(); },
+        "premiumPlan": n => { recoveryConfiguration.premiumPlan = n.getObjectValue<PremiumPlanConfiguration>(createPremiumPlanConfigurationFromDiscriminatorValue); },
     }
 }
 /**
@@ -189,6 +234,7 @@ export function deserializeIntoRecoveryJobBase(recoveryJobBase: Partial<Recovery
         "filteringCriteria": n => { recoveryJobBase.filteringCriteria = n.getObjectValue<RecoveryJobFilteringCriteriaBase>(createRecoveryJobFilteringCriteriaBaseFromDiscriminatorValue); },
         "jobCompletionDateTime": n => { recoveryJobBase.jobCompletionDateTime = n.getDateValue(); },
         "jobStartDateTime": n => { recoveryJobBase.jobStartDateTime = n.getDateValue(); },
+        "servicePlan": n => { recoveryJobBase.servicePlan = n.getEnumValue<SnapshotTier>(SnapshotTierObject); },
         "status": n => { recoveryJobBase.status = n.getEnumValue<RecoveryStatus>(RecoveryStatusObject); },
         "targetStateDateTime": n => { recoveryJobBase.targetStateDateTime = n.getDateValue(); },
         "totalChangedLinksCalculated": n => { recoveryJobBase.totalChangedLinksCalculated = n.getNumberValue(); },
@@ -253,6 +299,7 @@ export function deserializeIntoSnapshot(snapshot: Partial<Snapshot> | undefined 
         "createdDateTime": n => { snapshot.createdDateTime = n.getDateValue(); },
         "recoveryJobs": n => { snapshot.recoveryJobs = n.getCollectionOfObjectValues<RecoveryJob>(createRecoveryJobFromDiscriminatorValue); },
         "recoveryPreviewJobs": n => { snapshot.recoveryPreviewJobs = n.getCollectionOfObjectValues<RecoveryPreviewJob>(createRecoveryPreviewJobFromDiscriminatorValue); },
+        "servicePlan": n => { snapshot.servicePlan = n.getEnumValue<SnapshotTier>(SnapshotTierObject); },
         "totalChangedObjects": n => { snapshot.totalChangedObjects = n.getNumberValue(); },
     }
 }
@@ -270,7 +317,29 @@ export interface EntityTypeAndIds extends AdditionalDataHolder, Parsable {
      */
     odataType?: string | null;
 }
+/**
+ * Represents the tenant's Microsoft Entra Backup Premium plan configuration.
+ */
+export interface PremiumPlanConfiguration extends AdditionalDataHolder, Parsable {
+    /**
+     * The enabledDateTime property
+     */
+    enabledDateTime?: Date | null;
+    /**
+     * The OdataType property
+     */
+    odataType?: string | null;
+    /**
+     * The status property
+     */
+    status?: PremiumPlanStatus | null;
+}
+export type PremiumPlanStatus = (typeof PremiumPlanStatusObject)[keyof typeof PremiumPlanStatusObject];
 export interface Recovery extends Entity, Parsable {
+    /**
+     * The configuration property
+     */
+    configuration?: RecoveryConfiguration | null;
     /**
      * Collection of all recovery jobs (both preview and recovery) for the tenant.
      */
@@ -299,6 +368,19 @@ export interface RecoveryChangeObjectBase extends Entity, Parsable {
      */
     recoveryAction?: RecoveryAction | null;
 }
+/**
+ * Represents the tenant's Microsoft Entra Backup and Recovery configuration.
+ */
+export interface RecoveryConfiguration extends Entity, Parsable {
+    /**
+     * The lastModifiedDateTime property
+     */
+    lastModifiedDateTime?: Date | null;
+    /**
+     * Represents the tenant's Microsoft Entra Backup Premium plan configuration.
+     */
+    premiumPlan?: PremiumPlanConfiguration | null;
+}
 export interface RecoveryJob extends Parsable, RecoveryJobBase {
     /**
      * The count of changes (including both objects and links) that failed to apply during recovery.
@@ -326,6 +408,10 @@ export interface RecoveryJobBase extends Entity, Parsable {
      * The date and time when the job started.
      */
     jobStartDateTime?: Date | null;
+    /**
+     * The servicePlan property
+     */
+    servicePlan?: SnapshotTier | null;
     /**
      * The status property
      */
@@ -382,6 +468,19 @@ export function serializeEntityTypeAndIds(writer: SerializationWriter, entityTyp
 /**
  * Serializes information the current object
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param PremiumPlanConfiguration The instance to serialize from.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializePremiumPlanConfiguration(writer: SerializationWriter, premiumPlanConfiguration: Partial<PremiumPlanConfiguration> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!premiumPlanConfiguration || isSerializingDerivedType) { return; }
+    writer.writeStringValue("@odata.type", premiumPlanConfiguration.odataType);
+    writer.writeEnumValue<PremiumPlanStatus>("status", premiumPlanConfiguration.status);
+    writer.writeAdditionalData(premiumPlanConfiguration.additionalData);
+}
+/**
+ * Serializes information the current object
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param Recovery The instance to serialize from.
  * @param writer Serialization writer to use to serialize this model
  */
@@ -389,6 +488,7 @@ export function serializeEntityTypeAndIds(writer: SerializationWriter, entityTyp
 export function serializeRecovery(writer: SerializationWriter, recovery: Partial<Recovery> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
     if (!recovery || isSerializingDerivedType) { return; }
     serializeEntity(writer, recovery, isSerializingDerivedType)
+    writer.writeObjectValue<RecoveryConfiguration>("configuration", recovery.configuration, serializeRecoveryConfiguration);
     writer.writeCollectionOfObjectValues<RecoveryJobBase>("jobs", recovery.jobs, serializeRecoveryJobBase);
     writer.writeCollectionOfObjectValues<Snapshot>("snapshots", recovery.snapshots, serializeSnapshot);
 }
@@ -406,6 +506,18 @@ export function serializeRecoveryChangeObjectBase(writer: SerializationWriter, r
     writer.writeEnumValue<ResourceTypeName>("entityTypeName", recoveryChangeObjectBase.entityTypeName);
     writer.writeStringValue("failureMessage", recoveryChangeObjectBase.failureMessage);
     writer.writeEnumValue<RecoveryAction>("recoveryAction", recoveryChangeObjectBase.recoveryAction);
+}
+/**
+ * Serializes information the current object
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param RecoveryConfiguration The instance to serialize from.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeRecoveryConfiguration(writer: SerializationWriter, recoveryConfiguration: Partial<RecoveryConfiguration> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!recoveryConfiguration || isSerializingDerivedType) { return; }
+    serializeEntity(writer, recoveryConfiguration, isSerializingDerivedType)
+    writer.writeObjectValue<PremiumPlanConfiguration>("premiumPlan", recoveryConfiguration.premiumPlan, serializePremiumPlanConfiguration);
 }
 /**
  * Serializes information the current object
@@ -434,6 +546,7 @@ export function serializeRecoveryJobBase(writer: SerializationWriter, recoveryJo
     writer.writeObjectValue<RecoveryJobFilteringCriteriaBase>("filteringCriteria", recoveryJobBase.filteringCriteria, serializeRecoveryJobFilteringCriteriaBase);
     writer.writeDateValue("jobCompletionDateTime", recoveryJobBase.jobCompletionDateTime);
     writer.writeDateValue("jobStartDateTime", recoveryJobBase.jobStartDateTime);
+    writer.writeEnumValue<SnapshotTier>("servicePlan", recoveryJobBase.servicePlan);
     writer.writeEnumValue<RecoveryStatus>("status", recoveryJobBase.status);
     writer.writeDateValue("targetStateDateTime", recoveryJobBase.targetStateDateTime);
     writer.writeNumberValue("totalChangedLinksCalculated", recoveryJobBase.totalChangedLinksCalculated);
@@ -516,6 +629,7 @@ export function serializeSnapshot(writer: SerializationWriter, snapshot: Partial
     writer.writeDateValue("createdDateTime", snapshot.createdDateTime);
     writer.writeCollectionOfObjectValues<RecoveryJob>("recoveryJobs", snapshot.recoveryJobs, serializeRecoveryJob);
     writer.writeCollectionOfObjectValues<RecoveryPreviewJob>("recoveryPreviewJobs", snapshot.recoveryPreviewJobs, serializeRecoveryPreviewJob);
+    writer.writeEnumValue<SnapshotTier>("servicePlan", snapshot.servicePlan);
     writer.writeNumberValue("totalChangedObjects", snapshot.totalChangedObjects);
 }
 export interface Snapshot extends Entity, Parsable {
@@ -532,10 +646,22 @@ export interface Snapshot extends Entity, Parsable {
      */
     recoveryPreviewJobs?: RecoveryPreviewJob[] | null;
     /**
+     * The servicePlan property
+     */
+    servicePlan?: SnapshotTier | null;
+    /**
      * The total number of changed objects identified in this snapshot.
      */
     totalChangedObjects?: number | null;
 }
+export type SnapshotTier = (typeof SnapshotTierObject)[keyof typeof SnapshotTierObject];
+export const PremiumPlanStatusObject = {
+    Disabled: "disabled",
+    Enabled: "enabled",
+    ProtectionPaused: "protectionPaused",
+    BillingStopped: "billingStopped",
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
 export const RecoveryActionObject = {
     /** Represents a soft delete action during recovery */
     SoftDelete: "softDelete",
@@ -591,6 +717,14 @@ export const ResourceTypeNameObject = {
     AppRoleAssignment: "appRoleAssignment",
     /** Represents the organization entity. */
     Organization: "organization",
+} as const;
+export const SnapshotTierObject = {
+    /** The standard tier for all standard, existing, and legacy snapshots. */
+    Basic: "basic",
+    /** The advanced offering with recovery up to 30 days back and improved performance. */
+    Premium: "premium",
+    /** Evolvable enumeration sentinel value. Do not use. */
+    UnknownFutureValue: "unknownFutureValue",
 } as const;
 /* tslint:enable */
 /* eslint-enable */

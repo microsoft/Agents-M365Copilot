@@ -7,4 +7,5 @@ class RiskLevel(str, Enum):
     Hidden = "hidden",
     None_ = "none",
     UnknownFutureValue = "unknownFutureValue",
+    NotEvaluated = "notEvaluated",
 
