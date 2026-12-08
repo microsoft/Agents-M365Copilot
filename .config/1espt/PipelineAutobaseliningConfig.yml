@@ -58,13 +58,18 @@ pipelines:
         credscan:
           lastModifiedDate: 2025-07-16
         eslint:
-          lastModifiedDate: 2025-07-16
+          lastModifiedDate: 2026-12-08
         psscriptanalyzer:
-          lastModifiedDate: 2025-07-16
+          lastModifiedDate: 2026-12-08
         armory:
-          lastModifiedDate: 2025-07-16
+          lastModifiedDate: 2026-12-08
         accessibilityinsights:
           lastModifiedDate: 2025-07-16
+      binary:
+        binskim:
+          lastModifiedDate: 2026-12-08
+        spotbugs:
+          lastModifiedDate: 2026-12-08
   639:
     retail:
       source:
@@ -129,18 +134,13 @@ pipelines:
     retail:
       source:
         eslint:
-          lastModifiedDate: 2026-12-08
+          lastModifiedDate: 2025-10-28
         psscriptanalyzer:
-          lastModifiedDate: 2026-12-08
+          lastModifiedDate: 2025-10-28
         armory:
-          lastModifiedDate: 2026-12-08
+          lastModifiedDate: 2025-10-28
         accessibilityinsights:
           lastModifiedDate: 2025-10-28
-      binary:
-        binskim:
-          lastModifiedDate: 2026-12-08
-        spotbugs:
-          lastModifiedDate: 2026-12-08
   655:
     retail:
       source:
