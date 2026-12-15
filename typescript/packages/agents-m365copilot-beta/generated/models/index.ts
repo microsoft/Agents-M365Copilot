@@ -16920,7 +16920,7 @@ export interface ChannelUnsetAsFavoriteByDefaultEventMessageDetail extends Event
 export type ChassisType = (typeof ChassisTypeObject)[keyof typeof ChassisTypeObject];
 export interface Chat extends Entity, Parsable {
     /**
-     * The channelMigrationDetails property
+     * Details about the migration of the chat to a channel, including the destination channel and team, when the migration occurred, and who initiated it. null if the chat wasn't migrated. Read-only. Returned by the Get chat and List chats operations. Supports $select. Doesn't support $filter.
      */
     channelMigrationDetails?: ChatToChannelMigrationDetails | null;
     /**
@@ -17125,7 +17125,7 @@ export interface ChatMessage extends Entity, Parsable {
      */
     messageType?: ChatMessageType | null;
     /**
-     * The migrationDetails property
+     * Details of a migration that this message took part in, such as when the message was copied to a channel because the chat that contained it was converted to a channel. null if the message wasn't migrated. Read-only.
      */
     migrationDetails?: MigrationDetails | null;
     /**
@@ -17433,7 +17433,7 @@ export interface ChatMessageReactionIdentitySet extends IdentitySet, Parsable {
 export type ChatMessageType = (typeof ChatMessageTypeObject)[keyof typeof ChatMessageTypeObject];
 export interface ChatMigrationSource extends MigrationSource, Parsable {
     /**
-     * The chatId property
+     * ID of the source chat. Read-only.
      */
     chatId?: string | null;
 }
@@ -17477,11 +17477,11 @@ export interface ChatRestrictions extends AdditionalDataHolder, Parsable {
 }
 export interface ChatToChannelMigrationDetails extends AdditionalDataHolder, Parsable {
     /**
-     * The initiator property
+     * Identity of the user who initiated the migration. Read-only.
      */
     initiator?: IdentitySet | null;
     /**
-     * The migratedAtDateTime property
+     * Date and time when the chat was migrated, in UTC. The timestamp uses ISO 8601 format. Read-only.
      */
     migratedAtDateTime?: Date | null;
     /**
@@ -17489,25 +17489,25 @@ export interface ChatToChannelMigrationDetails extends AdditionalDataHolder, Par
      */
     odataType?: string | null;
     /**
-     * The targetChannel property
+     * Identity of the channel that the chat was migrated to, and the team that contains it. Read-only.
      */
     targetChannel?: ChannelIdentity | null;
 }
 export interface ChatToChannelMigrationEventMessageDetail extends EventMessageDetail, Parsable {
     /**
-     * The initiator property
+     * Identity of the user who initiated the migration. Read-only.
      */
     initiator?: IdentitySet | null;
     /**
-     * The migratedAtDateTime property
+     * Date and time when the chat was migrated, in UTC. The timestamp uses ISO 8601 format. Read-only.
      */
     migratedAtDateTime?: Date | null;
     /**
-     * The sourceChatId property
+     * ID of the chat that was migrated. Read-only.
      */
     sourceChatId?: string | null;
     /**
-     * The targetChannel property
+     * Identity of the channel that the chat was migrated to, and the team that contains it. Read-only.
      */
     targetChannel?: ChannelIdentity | null;
 }
@@ -157058,7 +157058,7 @@ export interface Group extends DirectoryObject, Parsable {
      */
     description?: string | null;
     /**
-     * Indicates whether other groups can be added as members of this group. The default value is false. When set to true, other groups can't be added as members. You can set this property only for security groups that have isAssignableToRole set to false. The property is read-only for Microsoft 365 groups and groups that have isAssignableToRole set to true. Not nullable. Requires $select to retrieve. Supports $filter (eq). The least privileged permission to read or write this property is Group-NestingSupport.ReadWrite.All.
+     * Indicates whether other groups can be added as members of this group. The default value is false. When set to true, other groups can't be added as members. You can set this property only when you create a security group that has isAssignableToRole set to false. After the group is created, this property is read-only. Not nullable. Requires $select to retrieve. Supports $filter (eq).
      */
     disableNesting?: boolean | null;
     /**
@@ -172129,7 +172129,7 @@ export interface MicrosoftTunnelSite extends Entity, Parsable {
 }
 export interface MigrationDetails extends AdditionalDataHolder, Parsable {
     /**
-     * The migratedAtDateTime property
+     * Date and time of the migration, in UTC. The timestamp uses ISO 8601 format. Read-only.
      */
     migratedAtDateTime?: Date | null;
     /**
@@ -172137,7 +172137,7 @@ export interface MigrationDetails extends AdditionalDataHolder, Parsable {
      */
     migrationReason?: ChatMessageMigrationReason | null;
     /**
-     * The migrationSource property
+     * The source of the migration. Read-only.
      */
     migrationSource?: MigrationSource | null;
     /**
@@ -172152,7 +172152,7 @@ export interface MigrationSource extends AdditionalDataHolder, Parsable {
      */
     odataType?: string | null;
     /**
-     * The tenantId property
+     * ID of the tenant that contains the source. Read-only.
      */
     tenantId?: string | null;
 }
@@ -281698,7 +281698,7 @@ export interface User extends DirectoryObject, Parsable {
      */
     cloudRealtimeCommunicationInfo?: CloudRealtimeCommunicationInfo | null;
     /**
-     * The user's communications settings on Teams.
+     * The user's communications settings on Teams. The userCloudCommunication resource is deprecated and will stop returning data on December 31, 2026. For administrative scenarios, use Get-CsUserCallingSettings to view delegates and delegators instead.
      */
     communications?: UserCloudCommunication | null;
     /**
@@ -282202,7 +282202,7 @@ export interface User extends DirectoryObject, Parsable {
      */
     solutions?: UserSolutionRoot | null;
     /**
-     * Directory objects that this user sponsors, such as guest users, agent users, agent blueprints, agent blueprint principals, and agent identities. If the user is a member of a group that's a sponsor, the objects sponsored by that group are also included. Read-only. Nullable. Supports $filter, $count, $select, $expand, $top, and $skip.
+     * Directory objects that this user sponsors, such as guest users, agent users, agent blueprints, agent blueprint principals, and agent identities. If the user is a member of a group that's a sponsor, the objects sponsored by that group are also included. Read-only. Nullable. Supports $filter, $count, $select, $expand, and $top.
      */
     sponsorOf?: DirectoryObject[] | null;
     /**
