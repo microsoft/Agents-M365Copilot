@@ -40,7 +40,7 @@ import { createContentManagementRepositoryFromDiscriminatorValue, deserializeInt
 // @ts-ignore
 import { deserializeIntoBaseAuditRecord, deserializeIntoComplianceBaseAuditRecord, deserializeIntoComplianceDLPBaseAuditRecord, deserializeIntoComplianceDlpEndpointAuditRecord, deserializeIntoComplianceDlpExchangeAuditRecord, deserializeIntoComplianceDlpSharePointAuditRecord, serializeBaseAuditRecord, serializeComplianceBaseAuditRecord, serializeComplianceDLPBaseAuditRecord, serializeComplianceDlpEndpointAuditRecord, serializeComplianceDlpExchangeAuditRecord, serializeComplianceDlpSharePointAuditRecord, type BaseAuditRecord, type ComplianceBaseAuditRecord, type ComplianceDLPBaseAuditRecord, type ComplianceDlpEndpointAuditRecord, type ComplianceDlpExchangeAuditRecord, type ComplianceDlpSharePointAuditRecord } from './security/dlp/index.js';
 // @ts-ignore
-import { BehaviorDuringRetentionPeriodObject, createSecurityFromDiscriminatorValue, deserializeIntoAnalyzedEmail, deserializeIntoArticle, deserializeIntoArticleIndicator, deserializeIntoArtifact, deserializeIntoAuditCoreRoot, deserializeIntoAuditLogQuery, deserializeIntoAuditLogRecord, deserializeIntoAuthorityTemplate, deserializeIntoAutoAuditingConfiguration, deserializeIntoCaseEscaped as I37cd244c827cc12e6afd54da886d4015de48f0e73fe62131919e456fc292ec01, deserializeIntoCaseManagementRoot, deserializeIntoCaseOperation as I12d9133cf1079b20cb6d84c5b2d58854c98284e0aeb81b155236c7e7fe40c033, deserializeIntoCasesRoot, deserializeIntoCategoryTemplate, deserializeIntoCitationTemplate, deserializeIntoCloudAppDiscoveryReport, deserializeIntoCollaborationRoot, deserializeIntoDataDiscoveryReport, deserializeIntoDataDiscoveryRoot, deserializeIntoDataSet, deserializeIntoDataSource as Id9b0a727e6f17076cc51e67ac2bfc38b794a027925094bb5ed99e5d8b3decd4f, deserializeIntoDataSourceContainer as Ieb128e9bad2eb125749e05fb436b4f403516c5fe034be7cbbc0106c9a5e7d05f, deserializeIntoDepartmentTemplate, deserializeIntoDetectionRule, deserializeIntoDiscoveredCloudAppDetail, deserializeIntoDiscoveredCloudAppInfo, deserializeIntoDispositionReviewStage, deserializeIntoEdiscoveryAddToReviewSetOperation, deserializeIntoEdiscoveryCase, deserializeIntoEdiscoveryCaseMember, deserializeIntoEdiscoveryCaseSettings, deserializeIntoEdiscoveryCustodian, deserializeIntoEdiscoveryEstimateOperation, deserializeIntoEdiscoveryExportOperation, deserializeIntoEdiscoveryFile, deserializeIntoEdiscoveryHoldOperation, deserializeIntoEdiscoveryHoldPolicy, deserializeIntoEdiscoveryHoldPolicySyncOperation, deserializeIntoEdiscoveryIndexOperation, deserializeIntoEdiscoveryNoncustodialDataSource, deserializeIntoEdiscoveryPurgeDataOperation, deserializeIntoEdiscoveryReviewSet, deserializeIntoEdiscoveryReviewSetQuery, deserializeIntoEdiscoveryReviewTag, deserializeIntoEdiscoverySearch, deserializeIntoEdiscoverySearchExportOperation, deserializeIntoEdiscoveryTagOperation, deserializeIntoEmailContentThreatSubmission, deserializeIntoEmailThreatSubmission, deserializeIntoEmailThreatSubmissionPolicy, deserializeIntoEmailUrlThreatSubmission, deserializeIntoEndpointDiscoveredCloudAppDetail, deserializeIntoEnvironment, deserializeIntoFile as I8c51ef6208bc2008f02b9900b8ba617c23dbc62b8d7ff0f1ffb088863969f5f5, deserializeIntoFileContentThreatSubmission, deserializeIntoFilePlanDescriptor, deserializeIntoFilePlanDescriptorTemplate, deserializeIntoFilePlanReferenceTemplate, deserializeIntoFileThreatSubmission, deserializeIntoFileUrlThreatSubmission, deserializeIntoHealthIssue, deserializeIntoHost, deserializeIntoHostComponent, deserializeIntoHostCookie, deserializeIntoHostname, deserializeIntoHostPair, deserializeIntoHostPort, deserializeIntoHostReputation, deserializeIntoHostSslCertificate, deserializeIntoHostTracker, deserializeIntoHuntingSavedFunction, deserializeIntoIdentityAccounts, deserializeIntoIdentityContainer, deserializeIntoIncident, deserializeIntoIncidentTask, deserializeIntoIndicator, deserializeIntoInformationProtectionPolicySetting, deserializeIntoIntelligenceProfile, deserializeIntoIntelligenceProfileIndicator, deserializeIntoIpAddress, deserializeIntoLabelsRoot, deserializeIntoManualAlert, deserializeIntoNetworkAdapter, deserializeIntoPassiveDnsRecord, deserializeIntoRetentionEvent, deserializeIntoRetentionEventType, deserializeIntoRetentionLabel, deserializeIntoRulesRoot, deserializeIntoSearch, deserializeIntoSecurity, deserializeIntoSensor, deserializeIntoSensorCandidate, deserializeIntoSensorCandidateActivationConfiguration, deserializeIntoSensorMigration, deserializeIntoSettingsContainer, deserializeIntoSiteSource as Ib93448482335a67237a642e77b3f56f985f0e2560cedcac7afa16117192c6352, deserializeIntoSslCertificate, deserializeIntoSubcategoryTemplate, deserializeIntoSubdomain, deserializeIntoSubmissionUserIdentity, deserializeIntoTag as I8e877656b09384a841f57d69438ad5cc6b3475df5dec819caad1a180643b57ac, deserializeIntoThreatIntelligence, deserializeIntoThreatSubmission, deserializeIntoThreatSubmissionRoot, deserializeIntoTriggersRoot, deserializeIntoTriggerTypesRoot, deserializeIntoUnclassifiedArtifact, deserializeIntoUnifiedGroupSource as I5aa97cc8866c0b0703a3aab8e4c7f8bbf9b4f9c21784adbf747bde07e9d02447, deserializeIntoUrlThreatSubmission, deserializeIntoUserSource as I2adf807fc87ec5511ff315cfc1e313c71b47f51b5ad0b38478c652e7358ce1ce, deserializeIntoVulnerability, deserializeIntoVulnerabilityComponent, deserializeIntoWhoisBaseRecord, deserializeIntoWhoisHistoryRecord, deserializeIntoWhoisRecord, deserializeIntoWorkbookContent, deserializeIntoZone, serializeAnalyzedEmail, serializeArticle, serializeArticleIndicator, serializeArtifact, serializeAuditCoreRoot, serializeAuditLogQuery, serializeAuditLogRecord, serializeAuthorityTemplate, serializeAutoAuditingConfiguration, serializeCaseEscaped as Id60b513ace83dc6184ded7ebb308acd3539d57251448d783686c47abedca6302, serializeCaseManagementRoot, serializeCaseOperation as Iff449d1d221f4caa92e8e867fadae9c7bd8a5ade0e788da0d8908168ab7733ae, serializeCasesRoot, serializeCategoryTemplate, serializeCitationTemplate, serializeCloudAppDiscoveryReport, serializeCollaborationRoot, serializeDataDiscoveryReport, serializeDataDiscoveryRoot, serializeDataSet, serializeDataSource as I71bb24af5fa86d998a1e0b78c63e0c3d1388ef7e3627859afd1224b1115d0f1a, serializeDataSourceContainer as I79f180f92da150806055125334008da470e726ca011c7fcd0891a921a2e0ab93, serializeDepartmentTemplate, serializeDetectionRule, serializeDiscoveredCloudAppDetail, serializeDiscoveredCloudAppInfo, serializeDispositionReviewStage, serializeEdiscoveryAddToReviewSetOperation, serializeEdiscoveryCase, serializeEdiscoveryCaseMember, serializeEdiscoveryCaseSettings, serializeEdiscoveryCustodian, serializeEdiscoveryEstimateOperation, serializeEdiscoveryExportOperation, serializeEdiscoveryFile, serializeEdiscoveryHoldOperation, serializeEdiscoveryHoldPolicy, serializeEdiscoveryHoldPolicySyncOperation, serializeEdiscoveryIndexOperation, serializeEdiscoveryNoncustodialDataSource, serializeEdiscoveryPurgeDataOperation, serializeEdiscoveryReviewSet, serializeEdiscoveryReviewSetQuery, serializeEdiscoveryReviewTag, serializeEdiscoverySearch, serializeEdiscoverySearchExportOperation, serializeEdiscoveryTagOperation, serializeEmailContentThreatSubmission, serializeEmailThreatSubmission, serializeEmailThreatSubmissionPolicy, serializeEmailUrlThreatSubmission, serializeEndpointDiscoveredCloudAppDetail, serializeEnvironment, serializeFile as Ief95b2d4be3c6e0d4ce3c7d29d0cfac2f90f04d82d6d4e04408b8d890d1288af, serializeFileContentThreatSubmission, serializeFilePlanDescriptor, serializeFilePlanDescriptorTemplate, serializeFilePlanReferenceTemplate, serializeFileThreatSubmission, serializeFileUrlThreatSubmission, serializeHealthIssue, serializeHost, serializeHostComponent, serializeHostCookie, serializeHostname, serializeHostPair, serializeHostPort, serializeHostReputation, serializeHostSslCertificate, serializeHostTracker, serializeHuntingSavedFunction, serializeIdentityAccounts, serializeIdentityContainer, serializeIncident, serializeIncidentTask, serializeIndicator, serializeInformationProtectionPolicySetting, serializeIntelligenceProfile, serializeIntelligenceProfileIndicator, serializeIpAddress, serializeLabelsRoot, serializeManualAlert, serializeNetworkAdapter, serializePassiveDnsRecord, serializeRetentionEvent, serializeRetentionEventType, serializeRetentionLabel, serializeRulesRoot, serializeSearch, serializeSecurity, serializeSensor, serializeSensorCandidate, serializeSensorCandidateActivationConfiguration, serializeSensorMigration, serializeSettingsContainer, serializeSiteSource as I2059735267bdbdd836d04a3a094fd77103026423502b67c264a099b0a58b1011, serializeSslCertificate, serializeSubcategoryTemplate, serializeSubdomain, serializeSubmissionUserIdentity, serializeTag as I33e6ba9ee8111fdab16633e5b5bdb08b44632f6151b3298bd68e2bd98aa0f29b, serializeThreatIntelligence, serializeThreatSubmission, serializeThreatSubmissionRoot, serializeTriggersRoot, serializeTriggerTypesRoot, serializeUnclassifiedArtifact, serializeUnifiedGroupSource as I5c3ec71b3d9b3a10e79f3827e03844360f5eb98b65296ba0fe12b6dce002cc6e, serializeUrlThreatSubmission, serializeUserSource as Id0b6aaf14e53f8fb9857219ce88d22188329d5f8254a1c7c8c575d30e5772d57, serializeVulnerability, serializeVulnerabilityComponent, serializeWhoisBaseRecord, serializeWhoisHistoryRecord, serializeWhoisRecord, serializeWorkbookContent, serializeZone, type AnalyzedEmail, type Article, type ArticleIndicator, type Artifact, type AuditCoreRoot, type AuditLogQuery, type AuditLogRecord, type AuthorityTemplate, type AutoAuditingConfiguration, type BehaviorDuringRetentionPeriod, type CaseEscaped as I056b7e7ba2ba3ae79985312931c794d4c7f7bb8b8c261c0224f8e48f3e890d55, type CaseManagementRoot, type CaseOperation as I474a86fe17582b1a59f140d8b00c643fa4e6bd1a7f53d93d5f30147abfc4b9d5, type CasesRoot, type CategoryTemplate, type CitationTemplate, type CloudAppDiscoveryReport, type CollaborationRoot, type DataDiscoveryReport, type DataDiscoveryRoot, type DataSet, type DataSource as I235eab0e11a7c35e1712827fc98c5f7778a6b21f84197f481b6a570289b4409e, type DataSourceContainer as Ib9b0050c11ae715a86267a3203ba18ae9b547f6051fcf294c2512fc11ad12281, type DepartmentTemplate, type DetectionRule, type DiscoveredCloudAppDetail, type DiscoveredCloudAppInfo, type DispositionReviewStage, type EdiscoveryAddToReviewSetOperation, type EdiscoveryCase, type EdiscoveryCaseMember, type EdiscoveryCaseSettings, type EdiscoveryCustodian, type EdiscoveryEstimateOperation, type EdiscoveryExportOperation, type EdiscoveryFile, type EdiscoveryHoldOperation, type EdiscoveryHoldPolicy, type EdiscoveryHoldPolicySyncOperation, type EdiscoveryIndexOperation, type EdiscoveryNoncustodialDataSource, type EdiscoveryPurgeDataOperation, type EdiscoveryReviewSet, type EdiscoveryReviewSetQuery, type EdiscoveryReviewTag, type EdiscoverySearch, type EdiscoverySearchExportOperation, type EdiscoveryTagOperation, type EmailContentThreatSubmission, type EmailThreatSubmission, type EmailThreatSubmissionPolicy, type EmailUrlThreatSubmission, type EndpointDiscoveredCloudAppDetail, type Environment, type File as I121ff53c401e5e6d7200a2af4d2a2554fa28f0aefd033858f8b07c3c8de8b241, type FileContentThreatSubmission, type FilePlanDescriptor, type FilePlanDescriptorTemplate, type FilePlanReferenceTemplate, type FileThreatSubmission, type FileUrlThreatSubmission, type HealthIssue, type Host, type HostComponent, type HostCookie, type Hostname, type HostPair, type HostPort, type HostReputation, type HostSslCertificate, type HostTracker, type HuntingSavedFunction, type IdentityAccounts, type IdentityContainer, type Incident, type IncidentTask, type Indicator, type InformationProtectionPolicySetting, type IntelligenceProfile, type IntelligenceProfileIndicator, type IpAddress, type LabelsRoot, type ManualAlert, type NetworkAdapter, type PassiveDnsRecord, type RetentionEvent, type RetentionEventType, type RetentionLabel, type RulesRoot, type Search, type Security, type Sensor, type SensorCandidate, type SensorCandidateActivationConfiguration, type SensorMigration, type SettingsContainer, type SiteSource as I6715970c68e6d00f3e86de69391c3f3b097bbf3c44c93c9d11fddb60bd738cf5, type SslCertificate, type SubcategoryTemplate, type Subdomain, type SubmissionUserIdentity, type Tag as Id9f643f7348717bf728e443b9e8f96d699cd83d838c282f9533848fdc4c717e1, type ThreatIntelligence, type ThreatSubmission, type ThreatSubmissionRoot, type TriggersRoot, type TriggerTypesRoot, type UnclassifiedArtifact, type UnifiedGroupSource as Ie6c56be36ba2dd11e093aeea8c2a523eba930034a0598fefef8fd796d8653357, type UrlThreatSubmission, type UserSource as Iac815e8338773ed11fb65317dfdc8778b6232dc6f30f8f2c607ea511f4e3bfa8, type Vulnerability, type VulnerabilityComponent, type WhoisBaseRecord, type WhoisHistoryRecord, type WhoisRecord, type WorkbookContent, type Zone } from './security/index.js';
+import { BehaviorDuringRetentionPeriodObject, createSecurityFromDiscriminatorValue, deserializeIntoAnalyzedEmail, deserializeIntoArticle, deserializeIntoArticleIndicator, deserializeIntoArtifact, deserializeIntoAuditCoreRoot, deserializeIntoAuditLogQuery, deserializeIntoAuditLogRecord, deserializeIntoAuthorityTemplate, deserializeIntoAutoAuditingConfiguration, deserializeIntoAutomationRoot, deserializeIntoCaseEscaped as I37cd244c827cc12e6afd54da886d4015de48f0e73fe62131919e456fc292ec01, deserializeIntoCaseManagementRoot, deserializeIntoCaseOperation as I12d9133cf1079b20cb6d84c5b2d58854c98284e0aeb81b155236c7e7fe40c033, deserializeIntoCasesRoot, deserializeIntoCategoryTemplate, deserializeIntoCitationTemplate, deserializeIntoCloudAppDiscoveryReport, deserializeIntoCollaborationRoot, deserializeIntoDataDiscoveryReport, deserializeIntoDataDiscoveryRoot, deserializeIntoDataSet, deserializeIntoDataSource as Id9b0a727e6f17076cc51e67ac2bfc38b794a027925094bb5ed99e5d8b3decd4f, deserializeIntoDataSourceContainer as Ieb128e9bad2eb125749e05fb436b4f403516c5fe034be7cbbc0106c9a5e7d05f, deserializeIntoDepartmentTemplate, deserializeIntoDetectionRule, deserializeIntoDiscoveredCloudAppDetail, deserializeIntoDiscoveredCloudAppInfo, deserializeIntoDispositionReviewStage, deserializeIntoEdiscoveryAddToReviewSetOperation, deserializeIntoEdiscoveryCase, deserializeIntoEdiscoveryCaseMember, deserializeIntoEdiscoveryCaseSettings, deserializeIntoEdiscoveryCustodian, deserializeIntoEdiscoveryEstimateOperation, deserializeIntoEdiscoveryExportOperation, deserializeIntoEdiscoveryFile, deserializeIntoEdiscoveryHoldOperation, deserializeIntoEdiscoveryHoldPolicy, deserializeIntoEdiscoveryHoldPolicySyncOperation, deserializeIntoEdiscoveryIndexOperation, deserializeIntoEdiscoveryNoncustodialDataSource, deserializeIntoEdiscoveryPurgeDataOperation, deserializeIntoEdiscoveryReviewSet, deserializeIntoEdiscoveryReviewSetQuery, deserializeIntoEdiscoveryReviewTag, deserializeIntoEdiscoverySearch, deserializeIntoEdiscoverySearchExportOperation, deserializeIntoEdiscoveryTagOperation, deserializeIntoEmailContentThreatSubmission, deserializeIntoEmailThreatSubmission, deserializeIntoEmailThreatSubmissionPolicy, deserializeIntoEmailUrlThreatSubmission, deserializeIntoEndpointDiscoveredCloudAppDetail, deserializeIntoEnvironment, deserializeIntoFile as I8c51ef6208bc2008f02b9900b8ba617c23dbc62b8d7ff0f1ffb088863969f5f5, deserializeIntoFileContentThreatSubmission, deserializeIntoFilePlanDescriptor, deserializeIntoFilePlanDescriptorTemplate, deserializeIntoFilePlanReferenceTemplate, deserializeIntoFileThreatSubmission, deserializeIntoFileUrlThreatSubmission, deserializeIntoHealthIssue, deserializeIntoHost, deserializeIntoHostComponent, deserializeIntoHostCookie, deserializeIntoHostname, deserializeIntoHostPair, deserializeIntoHostPort, deserializeIntoHostReputation, deserializeIntoHostSslCertificate, deserializeIntoHostTracker, deserializeIntoHuntingSavedFunction, deserializeIntoIdentityAccounts, deserializeIntoIdentityContainer, deserializeIntoIncident, deserializeIntoIncidentTask, deserializeIntoIndicator, deserializeIntoInformationProtectionPolicySetting, deserializeIntoIntelligenceProfile, deserializeIntoIntelligenceProfileIndicator, deserializeIntoIpAddress, deserializeIntoLabelsRoot, deserializeIntoManualAlert, deserializeIntoNetworkAdapter, deserializeIntoPassiveDnsRecord, deserializeIntoRetentionEvent, deserializeIntoRetentionEventType, deserializeIntoRetentionLabel, deserializeIntoRulesRoot, deserializeIntoSearch, deserializeIntoSecurity, deserializeIntoSensor, deserializeIntoSensorCandidate, deserializeIntoSensorCandidateActivationConfiguration, deserializeIntoSensorMigration, deserializeIntoSettingsContainer, deserializeIntoSiteSource as Ib93448482335a67237a642e77b3f56f985f0e2560cedcac7afa16117192c6352, deserializeIntoSslCertificate, deserializeIntoSubcategoryTemplate, deserializeIntoSubdomain, deserializeIntoSubmissionUserIdentity, deserializeIntoTag as I8e877656b09384a841f57d69438ad5cc6b3475df5dec819caad1a180643b57ac, deserializeIntoThreatIntelligence, deserializeIntoThreatSubmission, deserializeIntoThreatSubmissionRoot, deserializeIntoTriggersRoot, deserializeIntoTriggerTypesRoot, deserializeIntoUnclassifiedArtifact, deserializeIntoUnifiedGroupSource as I5aa97cc8866c0b0703a3aab8e4c7f8bbf9b4f9c21784adbf747bde07e9d02447, deserializeIntoUrlThreatSubmission, deserializeIntoUserSource as I2adf807fc87ec5511ff315cfc1e313c71b47f51b5ad0b38478c652e7358ce1ce, deserializeIntoVulnerability, deserializeIntoVulnerabilityComponent, deserializeIntoWhoisBaseRecord, deserializeIntoWhoisHistoryRecord, deserializeIntoWhoisRecord, deserializeIntoWorkbookContent, deserializeIntoZone, serializeAnalyzedEmail, serializeArticle, serializeArticleIndicator, serializeArtifact, serializeAuditCoreRoot, serializeAuditLogQuery, serializeAuditLogRecord, serializeAuthorityTemplate, serializeAutoAuditingConfiguration, serializeAutomationRoot, serializeCaseEscaped as Id60b513ace83dc6184ded7ebb308acd3539d57251448d783686c47abedca6302, serializeCaseManagementRoot, serializeCaseOperation as Iff449d1d221f4caa92e8e867fadae9c7bd8a5ade0e788da0d8908168ab7733ae, serializeCasesRoot, serializeCategoryTemplate, serializeCitationTemplate, serializeCloudAppDiscoveryReport, serializeCollaborationRoot, serializeDataDiscoveryReport, serializeDataDiscoveryRoot, serializeDataSet, serializeDataSource as I71bb24af5fa86d998a1e0b78c63e0c3d1388ef7e3627859afd1224b1115d0f1a, serializeDataSourceContainer as I79f180f92da150806055125334008da470e726ca011c7fcd0891a921a2e0ab93, serializeDepartmentTemplate, serializeDetectionRule, serializeDiscoveredCloudAppDetail, serializeDiscoveredCloudAppInfo, serializeDispositionReviewStage, serializeEdiscoveryAddToReviewSetOperation, serializeEdiscoveryCase, serializeEdiscoveryCaseMember, serializeEdiscoveryCaseSettings, serializeEdiscoveryCustodian, serializeEdiscoveryEstimateOperation, serializeEdiscoveryExportOperation, serializeEdiscoveryFile, serializeEdiscoveryHoldOperation, serializeEdiscoveryHoldPolicy, serializeEdiscoveryHoldPolicySyncOperation, serializeEdiscoveryIndexOperation, serializeEdiscoveryNoncustodialDataSource, serializeEdiscoveryPurgeDataOperation, serializeEdiscoveryReviewSet, serializeEdiscoveryReviewSetQuery, serializeEdiscoveryReviewTag, serializeEdiscoverySearch, serializeEdiscoverySearchExportOperation, serializeEdiscoveryTagOperation, serializeEmailContentThreatSubmission, serializeEmailThreatSubmission, serializeEmailThreatSubmissionPolicy, serializeEmailUrlThreatSubmission, serializeEndpointDiscoveredCloudAppDetail, serializeEnvironment, serializeFile as Ief95b2d4be3c6e0d4ce3c7d29d0cfac2f90f04d82d6d4e04408b8d890d1288af, serializeFileContentThreatSubmission, serializeFilePlanDescriptor, serializeFilePlanDescriptorTemplate, serializeFilePlanReferenceTemplate, serializeFileThreatSubmission, serializeFileUrlThreatSubmission, serializeHealthIssue, serializeHost, serializeHostComponent, serializeHostCookie, serializeHostname, serializeHostPair, serializeHostPort, serializeHostReputation, serializeHostSslCertificate, serializeHostTracker, serializeHuntingSavedFunction, serializeIdentityAccounts, serializeIdentityContainer, serializeIncident, serializeIncidentTask, serializeIndicator, serializeInformationProtectionPolicySetting, serializeIntelligenceProfile, serializeIntelligenceProfileIndicator, serializeIpAddress, serializeLabelsRoot, serializeManualAlert, serializeNetworkAdapter, serializePassiveDnsRecord, serializeRetentionEvent, serializeRetentionEventType, serializeRetentionLabel, serializeRulesRoot, serializeSearch, serializeSecurity, serializeSensor, serializeSensorCandidate, serializeSensorCandidateActivationConfiguration, serializeSensorMigration, serializeSettingsContainer, serializeSiteSource as I2059735267bdbdd836d04a3a094fd77103026423502b67c264a099b0a58b1011, serializeSslCertificate, serializeSubcategoryTemplate, serializeSubdomain, serializeSubmissionUserIdentity, serializeTag as I33e6ba9ee8111fdab16633e5b5bdb08b44632f6151b3298bd68e2bd98aa0f29b, serializeThreatIntelligence, serializeThreatSubmission, serializeThreatSubmissionRoot, serializeTriggersRoot, serializeTriggerTypesRoot, serializeUnclassifiedArtifact, serializeUnifiedGroupSource as I5c3ec71b3d9b3a10e79f3827e03844360f5eb98b65296ba0fe12b6dce002cc6e, serializeUrlThreatSubmission, serializeUserSource as Id0b6aaf14e53f8fb9857219ce88d22188329d5f8254a1c7c8c575d30e5772d57, serializeVulnerability, serializeVulnerabilityComponent, serializeWhoisBaseRecord, serializeWhoisHistoryRecord, serializeWhoisRecord, serializeWorkbookContent, serializeZone, type AnalyzedEmail, type Article, type ArticleIndicator, type Artifact, type AuditCoreRoot, type AuditLogQuery, type AuditLogRecord, type AuthorityTemplate, type AutoAuditingConfiguration, type AutomationRoot, type BehaviorDuringRetentionPeriod, type CaseEscaped as I056b7e7ba2ba3ae79985312931c794d4c7f7bb8b8c261c0224f8e48f3e890d55, type CaseManagementRoot, type CaseOperation as I474a86fe17582b1a59f140d8b00c643fa4e6bd1a7f53d93d5f30147abfc4b9d5, type CasesRoot, type CategoryTemplate, type CitationTemplate, type CloudAppDiscoveryReport, type CollaborationRoot, type DataDiscoveryReport, type DataDiscoveryRoot, type DataSet, type DataSource as I235eab0e11a7c35e1712827fc98c5f7778a6b21f84197f481b6a570289b4409e, type DataSourceContainer as Ib9b0050c11ae715a86267a3203ba18ae9b547f6051fcf294c2512fc11ad12281, type DepartmentTemplate, type DetectionRule, type DiscoveredCloudAppDetail, type DiscoveredCloudAppInfo, type DispositionReviewStage, type EdiscoveryAddToReviewSetOperation, type EdiscoveryCase, type EdiscoveryCaseMember, type EdiscoveryCaseSettings, type EdiscoveryCustodian, type EdiscoveryEstimateOperation, type EdiscoveryExportOperation, type EdiscoveryFile, type EdiscoveryHoldOperation, type EdiscoveryHoldPolicy, type EdiscoveryHoldPolicySyncOperation, type EdiscoveryIndexOperation, type EdiscoveryNoncustodialDataSource, type EdiscoveryPurgeDataOperation, type EdiscoveryReviewSet, type EdiscoveryReviewSetQuery, type EdiscoveryReviewTag, type EdiscoverySearch, type EdiscoverySearchExportOperation, type EdiscoveryTagOperation, type EmailContentThreatSubmission, type EmailThreatSubmission, type EmailThreatSubmissionPolicy, type EmailUrlThreatSubmission, type EndpointDiscoveredCloudAppDetail, type Environment, type File as I121ff53c401e5e6d7200a2af4d2a2554fa28f0aefd033858f8b07c3c8de8b241, type FileContentThreatSubmission, type FilePlanDescriptor, type FilePlanDescriptorTemplate, type FilePlanReferenceTemplate, type FileThreatSubmission, type FileUrlThreatSubmission, type HealthIssue, type Host, type HostComponent, type HostCookie, type Hostname, type HostPair, type HostPort, type HostReputation, type HostSslCertificate, type HostTracker, type HuntingSavedFunction, type IdentityAccounts, type IdentityContainer, type Incident, type IncidentTask, type Indicator, type InformationProtectionPolicySetting, type IntelligenceProfile, type IntelligenceProfileIndicator, type IpAddress, type LabelsRoot, type ManualAlert, type NetworkAdapter, type PassiveDnsRecord, type RetentionEvent, type RetentionEventType, type RetentionLabel, type RulesRoot, type Search, type Security, type Sensor, type SensorCandidate, type SensorCandidateActivationConfiguration, type SensorMigration, type SettingsContainer, type SiteSource as I6715970c68e6d00f3e86de69391c3f3b097bbf3c44c93c9d11fddb60bd738cf5, type SslCertificate, type SubcategoryTemplate, type Subdomain, type SubmissionUserIdentity, type Tag as Id9f643f7348717bf728e443b9e8f96d699cd83d838c282f9533848fdc4c717e1, type ThreatIntelligence, type ThreatSubmission, type ThreatSubmissionRoot, type TriggersRoot, type TriggerTypesRoot, type UnclassifiedArtifact, type UnifiedGroupSource as Ie6c56be36ba2dd11e093aeea8c2a523eba930034a0598fefef8fd796d8653357, type UrlThreatSubmission, type UserSource as Iac815e8338773ed11fb65317dfdc8778b6232dc6f30f8f2c607ea511f4e3bfa8, type Vulnerability, type VulnerabilityComponent, type WhoisBaseRecord, type WhoisHistoryRecord, type WhoisRecord, type WorkbookContent, type Zone } from './security/index.js';
 // @ts-ignore
 import { createWorkspaceFromDiscriminatorValue as I0a9ed65ce25a0713f77b16dfe6eecafd0a2193f80ec46254dcffde98ad967b65, deserializeIntoEvaluation, deserializeIntoPrompt, deserializeIntoSession as I591972e1ab7be815dc4e6a1414c5458c0f675a7462fcf3953a3605a97ae05e4d, serializeEvaluation, serializePrompt, serializeSession as Ic0f770bbd21fe4c665381d6835eca4c0acc15600433a3cd38a9dd5713596cf49, serializeWorkspace as Id337568008b6d99e6d587b62bd24a2a10d32a2304184352633e5d0caae8be390, type Evaluation, type Prompt, type Session as I8ed4e7a434940202d9c204a51bc800a6daaa7a6230b174852d4df7dfbd343640, type Workspace as I1e6bdc613e4a5ccd6efb83c7948b951dcc4d95d9d786c63d331460893422091d } from './security/securityCopilot/index.js';
 // @ts-ignore
@@ -173,6 +173,23 @@ export interface AccessDriftSummary extends Entity, Parsable {
 }
 export type AccessDriftType = (typeof AccessDriftTypeObject)[keyof typeof AccessDriftTypeObject];
 export type AccessEntityType = (typeof AccessEntityTypeObject)[keyof typeof AccessEntityTypeObject];
+/**
+ * Represents a tenant accessible to the signed-in user through a governance relationship.
+ */
+export interface AccessibleTenant extends AdditionalDataHolder, Parsable {
+    /**
+     * The OdataType property
+     */
+    odataType?: string | null;
+    /**
+     * The tenantId property
+     */
+    tenantId?: string | null;
+    /**
+     * The name of the tenant.
+     */
+    tenantName?: string | null;
+}
 export interface AccessPackage extends Entity, Parsable {
     /**
      * Read-only. Nullable. Supports $expand.
@@ -3294,7 +3311,7 @@ export interface AgentRegistration extends Entity, Parsable {
      */
     ownerIds?: string[] | null;
     /**
-     * Original agent identifier from source system.
+     * Original agent identifier from the source system.For Graph create requests, this property is required and must be a non-null,non-empty string containing a non-whitespace character. Legacy reads may return null.On PATCH, omission or null preserves the stored value; an empty string is applied.
      */
     sourceAgentId?: string | null;
     /**
@@ -8090,6 +8107,10 @@ export interface AndroidWorkProfileGeneralDeviceConfiguration extends DeviceConf
      */
     blockUnifiedPasswordForWorkProfile?: boolean | null;
     /**
+     * Indicates whether Intune collects and reports inventory for apps installed in the work profile. When true, Intune collects work profile app inventory and system or OEM-preinstalled apps exposed by Android. Apps installed in the personal profile are never collected. The default is false.
+     */
+    isAppInventoryCollectionEnabled?: boolean | null;
+    /**
      * Indicates whether or not to block face unlock.
      */
     passwordBlockFaceUnlock?: boolean | null;
@@ -12190,6 +12211,10 @@ export interface AuthenticationBehaviors extends AdditionalDataHolder, Parsable 
      * Indicates whether Cross-Origin-Opener-Policy (COOP) headers are enforced on browser-based authentication responses for the application. Set to true to enable enforcement, false to temporarily suppress enforcement, or null to use the service default. For how-to guidance, see Control Cross-Origin-Opener-Policy enforcement.
      */
     coopEnforcement?: boolean | null;
+    /**
+     * If true, the maximum refresh token lifetime is unlimited. Every new refresh token issued from an older refresh token receives a fresh 90-day lifetime. If false, the maximum refresh token lifetime is 7 days. After 7 days from the issuance of the first refresh token, refresh tokens can no longer extend their lifetime through re-issuance because the original request timestamp is preserved. If this flag is not set, the default behavior depends on the type: For applications, the maximum lifetime of refresh tokens is unlimited. For Agent Identities, the maximum lifetime of refresh tokens is limited to 7 days.
+     */
+    extendRefreshTokenLifetime?: boolean | null;
     /**
      * The OdataType property
      */
@@ -16707,6 +16732,10 @@ export interface Channel extends Entity, Parsable {
      */
     joinedUsers?: ConversationMember[] | null;
     /**
+     * The joinRequests property
+     */
+    joinRequests?: ChannelJoinRequest[] | null;
+    /**
      * The layout type of the channel. It can be set during creation and updated later. The possible values are: post, chat, unknownFutureValue. The default value is post. Channels with the post layout use a traditional post‑reply conversation format, and channels with the chat layout provide a chat‑like threading experience similar to group chats.
      */
     layoutType?: ChannelLayoutType | null;
@@ -16819,6 +16848,12 @@ export interface ChannelIdentity extends AdditionalDataHolder, Parsable {
      */
     teamId?: string | null;
 }
+export interface ChannelJoinRequest extends Entity, Parsable {
+    /**
+     * The requester property
+     */
+    requester?: IdentitySet | null;
+}
 export type ChannelLayoutType = (typeof ChannelLayoutTypeObject)[keyof typeof ChannelLayoutTypeObject];
 export type ChannelMembershipType = (typeof ChannelMembershipTypeObject)[keyof typeof ChannelMembershipTypeObject];
 export interface ChannelModerationSettings extends AdditionalDataHolder, Parsable {
@@ -16920,7 +16955,7 @@ export interface ChannelUnsetAsFavoriteByDefaultEventMessageDetail extends Event
 export type ChassisType = (typeof ChassisTypeObject)[keyof typeof ChassisTypeObject];
 export interface Chat extends Entity, Parsable {
     /**
-     * The channelMigrationDetails property
+     * Details about the migration of the chat to a channel, including the destination channel and team, when the migration occurred, and who initiated it. null if the chat wasn't migrated. Read-only. Returned by the Get chat and List chats operations. Supports $select. Doesn't support $filter.
      */
     channelMigrationDetails?: ChatToChannelMigrationDetails | null;
     /**
@@ -17125,7 +17160,7 @@ export interface ChatMessage extends Entity, Parsable {
      */
     messageType?: ChatMessageType | null;
     /**
-     * The migrationDetails property
+     * Details of a migration that this message took part in, such as when the message was copied to a channel because the chat that contained it was converted to a channel. null if the message wasn't migrated. Read-only.
      */
     migrationDetails?: MigrationDetails | null;
     /**
@@ -17433,7 +17468,7 @@ export interface ChatMessageReactionIdentitySet extends IdentitySet, Parsable {
 export type ChatMessageType = (typeof ChatMessageTypeObject)[keyof typeof ChatMessageTypeObject];
 export interface ChatMigrationSource extends MigrationSource, Parsable {
     /**
-     * The chatId property
+     * ID of the source chat. Read-only.
      */
     chatId?: string | null;
 }
@@ -17477,11 +17512,11 @@ export interface ChatRestrictions extends AdditionalDataHolder, Parsable {
 }
 export interface ChatToChannelMigrationDetails extends AdditionalDataHolder, Parsable {
     /**
-     * The initiator property
+     * Identity of the user who initiated the migration. Read-only.
      */
     initiator?: IdentitySet | null;
     /**
-     * The migratedAtDateTime property
+     * Date and time when the chat was migrated, in UTC. The timestamp uses ISO 8601 format. Read-only.
      */
     migratedAtDateTime?: Date | null;
     /**
@@ -17489,25 +17524,25 @@ export interface ChatToChannelMigrationDetails extends AdditionalDataHolder, Par
      */
     odataType?: string | null;
     /**
-     * The targetChannel property
+     * Identity of the channel that the chat was migrated to, and the team that contains it. Read-only.
      */
     targetChannel?: ChannelIdentity | null;
 }
 export interface ChatToChannelMigrationEventMessageDetail extends EventMessageDetail, Parsable {
     /**
-     * The initiator property
+     * Identity of the user who initiated the migration. Read-only.
      */
     initiator?: IdentitySet | null;
     /**
-     * The migratedAtDateTime property
+     * Date and time when the chat was migrated, in UTC. The timestamp uses ISO 8601 format. Read-only.
      */
     migratedAtDateTime?: Date | null;
     /**
-     * The sourceChatId property
+     * ID of the chat that was migrated. Read-only.
      */
     sourceChatId?: string | null;
     /**
-     * The targetChannel property
+     * Identity of the channel that the chat was migrated to, and the team that contains it. Read-only.
      */
     targetChannel?: ChannelIdentity | null;
 }
@@ -18114,6 +18149,7 @@ export interface CloudCertificationAuthority extends Entity, Parsable {
      */
     versions?: CloudCertificationAuthorityVersion[] | null;
 }
+export type CloudCertificationAuthorityCertificateAlgorithm = (typeof CloudCertificationAuthorityCertificateAlgorithmObject)[keyof typeof CloudCertificationAuthorityCertificateAlgorithmObject];
 export type CloudCertificationAuthorityCertificateKeySize = (typeof CloudCertificationAuthorityCertificateKeySizeObject)[keyof typeof CloudCertificationAuthorityCertificateKeySizeObject];
 export type CloudCertificationAuthorityHashingAlgorithm = (typeof CloudCertificationAuthorityHashingAlgorithmObject)[keyof typeof CloudCertificationAuthorityHashingAlgorithmObject];
 export type CloudCertificationAuthorityKeyPlatformType = (typeof CloudCertificationAuthorityKeyPlatformTypeObject)[keyof typeof CloudCertificationAuthorityKeyPlatformTypeObject];
@@ -18121,6 +18157,14 @@ export type CloudCertificationAuthorityKeyPlatformType = (typeof CloudCertificat
  * Entity that represents a leaf certificate issued by a cloud certification authority.
  */
 export interface CloudCertificationAuthorityLeafCertificate extends Entity, Parsable {
+    /**
+     * The certificateAlgorithm property
+     */
+    certificateAlgorithm?: CloudCertificationAuthorityCertificateAlgorithm | null;
+    /**
+     * Enum of possible cloud certification authority certificate cryptography and key size combinations.
+     */
+    certificateKeySize?: CloudCertificationAuthorityCertificateKeySize | null;
     /**
      * Enum type of possible leaf certificate statuses. These statuses indicate whether certificates are active and usable or unusable if they have been revoked or expired.
      */
@@ -18157,6 +18201,10 @@ export interface CloudCertificationAuthorityLeafCertificate extends Entity, Pars
      * Certificate extensions that further define the purpose of the public key contained in a certificate. Data is formatted as a comma-separated list of object identifiers (OID). For example a possible value is '1.3.6.1.5.5.7.3.2'. Read-only. Nullable.
      */
     extendedKeyUsages?: string[] | null;
+    /**
+     * Enum type of possible certificate hashing algorithms used by the certification authority to create certificates.
+     */
+    hashingAlgorithm?: CloudCertificationAuthorityHashingAlgorithm | null;
     /**
      * The globally unique identifier of the certification authority that issued the leaf certificate. Read-only.
      */
@@ -21712,6 +21760,84 @@ export interface ConditionalAccessPolicyDetail extends AdditionalDataHolder, Par
      */
     sessionControls?: ConditionalAccessSessionControls | null;
 }
+export interface ConditionalAccessPolicyPlan extends Parsable, PolicyDeletableItem {
+    /**
+     * The date and time the plan was created, in UTC. Read-only.
+     */
+    createdDateTime?: Date | null;
+    /**
+     * A free-text description of the plan's purpose and scope.
+     */
+    description?: string | null;
+    /**
+     * The administrator-defined display name for the plan.
+     */
+    displayName?: string | null;
+    /**
+     * The unique identifier for the plan. Read-only. Inherits from entity.
+     */
+    id?: string | null;
+    /**
+     * The date and time the plan was last modified, in UTC. Read-only.
+     */
+    modifiedDateTime?: Date | null;
+    /**
+     * The IDs of users and groups recorded as metadata owners of the plan. Does not grant any role or permission to the plan.
+     */
+    owners?: string[] | null;
+    /**
+     * The unordered collection of rules contained in the plan. Each rule defines scenario-specific conditions and enforcement controls.
+     */
+    rules?: ConditionalAccessPolicyRule[] | null;
+    /**
+     * The conditions that apply to every rule in the plan. During evaluation, these conditions are combined with each rule's conditions property; rules can add conditions but can't remove plan-level conditions.
+     */
+    sharedConditions?: ConditionalAccessConditionSet | null;
+    /**
+     * The administrator-defined tags used to categorize and organize the plan.
+     */
+    tags?: string[] | null;
+    /**
+     * The identifier of the Microsoft-managed template from which the plan was created. The value is null for custom plans.
+     */
+    templateId?: string | null;
+}
+export interface ConditionalAccessPolicyRule extends Entity, Parsable {
+    /**
+     * The conditions specific to the rule. During evaluation, these conditions are combined with the parent plan's sharedConditions property to determine the rule's effective targeting.
+     */
+    conditions?: ConditionalAccessConditionSet | null;
+    /**
+     * The controls property
+     */
+    controls?: ConditionalAccessPolicyRuleControls | null;
+    /**
+     * A free-text description of the rule's purpose.
+     */
+    description?: string | null;
+    /**
+     * The administrator-defined display name for the rule.
+     */
+    displayName?: string | null;
+    /**
+     * The state property
+     */
+    state?: ConditionalAccessPolicyState | null;
+}
+export interface ConditionalAccessPolicyRuleControls extends AdditionalDataHolder, Parsable {
+    /**
+     * The grant controls to enforce, such as multifactor authentication, a compliant device, or blocking access.
+     */
+    grantControls?: ConditionalAccessGrantControls | null;
+    /**
+     * The OdataType property
+     */
+    odataType?: string | null;
+    /**
+     * The session controls to enforce, such as sign-in frequency or persistent browser settings.
+     */
+    sessionControls?: ConditionalAccessSessionControls | null;
+}
 export type ConditionalAccessPolicyState = (typeof ConditionalAccessPolicyStateObject)[keyof typeof ConditionalAccessPolicyStateObject];
 export interface ConditionalAccessRoot extends Entity, Parsable {
     /**
@@ -21734,6 +21860,10 @@ export interface ConditionalAccessRoot extends Entity, Parsable {
      * Read-only. Nullable. Returns a collection of the specified named locations.
      */
     namedLocations?: NamedLocation[] | null;
+    /**
+     * Read-only. Nullable. Returns a collection of Conditional Access policy plans.
+     */
+    plans?: ConditionalAccessPolicyPlan[] | null;
     /**
      * Read-only. Nullable. Returns a collection of the specified Conditional Access policies.
      */
@@ -22002,6 +22132,10 @@ export interface ConfigurationManagement extends Entity, Parsable {
      * A container for reusable, versioned configuration templates.
      */
     configurationTemplates?: ConfigurationTemplate[] | null;
+    /**
+     * The externalTenants property
+     */
+    externalTenants?: ExternalTenants | null;
 }
 export type ConfigurationManagerActionDeliveryStatus = (typeof ConfigurationManagerActionDeliveryStatusObject)[keyof typeof ConfigurationManagerActionDeliveryStatusObject];
 /**
@@ -23655,13 +23789,17 @@ export interface CopilotPackageRequestInfo extends AdditionalDataHolder, Parsabl
      */
     assignees?: CopilotPackageRequestPrincipal[] | null;
     /**
-     * The business request identifier returned by Governance, or null when unavailable. Not a requester identity, title identifier, correlation identifier, or Graph resource key or address. Uniqueness and lifetime stability are not guaranteed. No existing Graph operation in this proposal consumes this value.
+     * The business request identifier returned by Governance, or null when unavailable. Not a requester identity, title identifier, correlation identifier, or Graph resource key or address. Uniqueness and lifetime stability are not guaranteed. For supported access and hiring requests, the approve action accepts this value as the requestId of the current logical request under the bound title and the required packageVersion; it does not identify an immutable submission.
      */
     identifier?: string | null;
     /**
      * The OdataType property
      */
     odataType?: string | null;
+    /**
+     * The stored package version of this individual request. A nonblank source version is copied verbatim, without trimming or selecting a default. Null when the source version is missing, empty, whitespace-only, or otherwise unavailable. Not the package's current or latest version. A null value cannot be used as the required packageVersion for approve.
+     */
+    packageVersion?: string | null;
     /**
      * The display name and contact address of the first explicitly assigned principal. The address may be a mail address or user principal name. Null only when there are no explicit assignees; a present first assignee may have null name and address. The first principal may be a user, group, or agent; requestedBy does not identify the request creator.
      */
@@ -24577,6 +24715,15 @@ export function createAccessDriftReportFromDiscriminatorValue(parseNode: ParseNo
 // @ts-ignore
 export function createAccessDriftSummaryFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
     return deserializeIntoAccessDriftSummary;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {AccessibleTenant}
+ */
+// @ts-ignore
+export function createAccessibleTenantFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoAccessibleTenant;
 }
 /**
  * Creates a new instance of the appropriate class based on discriminator value
@@ -29458,6 +29605,8 @@ export function createAuthenticationMethodConfigurationFromDiscriminatorValue(pa
                     return deserializeIntoHardwareOathAuthenticationMethodConfiguration;
                 case "#microsoft.graph.microsoftAuthenticatorAuthenticationMethodConfiguration":
                     return deserializeIntoMicrosoftAuthenticatorAuthenticationMethodConfiguration;
+                case "#microsoft.graph.passwordAuthenticationMethodConfiguration":
+                    return deserializeIntoPasswordAuthenticationMethodConfiguration;
                 case "#microsoft.graph.qrCodePinAuthenticationMethodConfiguration":
                     return deserializeIntoQrCodePinAuthenticationMethodConfiguration;
                 case "#microsoft.graph.smsAuthenticationMethodConfiguration":
@@ -32019,6 +32168,15 @@ export function createChannelIdentityFromDiscriminatorValue(parseNode: ParseNode
 /**
  * Creates a new instance of the appropriate class based on discriminator value
  * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {ChannelJoinRequest}
+ */
+// @ts-ignore
+export function createChannelJoinRequestFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoChannelJoinRequest;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
  * @returns {ChannelModerationSettings}
  */
 // @ts-ignore
@@ -34307,6 +34465,33 @@ export function createConditionalAccessPolicyFromDiscriminatorValue(parseNode: P
 /**
  * Creates a new instance of the appropriate class based on discriminator value
  * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {ConditionalAccessPolicyPlan}
+ */
+// @ts-ignore
+export function createConditionalAccessPolicyPlanFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoConditionalAccessPolicyPlan;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {ConditionalAccessPolicyRuleControls}
+ */
+// @ts-ignore
+export function createConditionalAccessPolicyRuleControlsFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoConditionalAccessPolicyRuleControls;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {ConditionalAccessPolicyRule}
+ */
+// @ts-ignore
+export function createConditionalAccessPolicyRuleFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoConditionalAccessPolicyRule;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
  * @returns {ConditionalAccessRoot}
  */
 // @ts-ignore
@@ -34413,6 +34598,17 @@ export function createConfigurationBaselineFromDiscriminatorValue(parseNode: Par
  */
 // @ts-ignore
 export function createConfigurationDriftFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    if(!parseNode) throw new Error("parseNode cannot be undefined");
+    const mappingValueNode = parseNode?.getChildNode("@odata.type");
+    if (mappingValueNode) {
+        const mappingValue = mappingValueNode.getStringValue();
+        if (mappingValue) {
+            switch (mappingValue) {
+                case "#microsoft.graph.externalConfigurationDrift":
+                    return deserializeIntoExternalConfigurationDrift;
+            }
+        }
+    }
     return deserializeIntoConfigurationDrift;
 }
 /**
@@ -34485,6 +34681,17 @@ export function createConfigurationManagerCollectionAssignmentTargetFromDiscrimi
  */
 // @ts-ignore
 export function createConfigurationMonitorFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    if(!parseNode) throw new Error("parseNode cannot be undefined");
+    const mappingValueNode = parseNode?.getChildNode("@odata.type");
+    if (mappingValueNode) {
+        const mappingValue = mappingValueNode.getStringValue();
+        if (mappingValue) {
+            switch (mappingValue) {
+                case "#microsoft.graph.externalConfigurationMonitor":
+                    return deserializeIntoExternalConfigurationMonitor;
+            }
+        }
+    }
     return deserializeIntoConfigurationMonitor;
 }
 /**
@@ -34494,6 +34701,17 @@ export function createConfigurationMonitorFromDiscriminatorValue(parseNode: Pars
  */
 // @ts-ignore
 export function createConfigurationMonitoringResultFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    if(!parseNode) throw new Error("parseNode cannot be undefined");
+    const mappingValueNode = parseNode?.getChildNode("@odata.type");
+    if (mappingValueNode) {
+        const mappingValue = mappingValueNode.getStringValue();
+        if (mappingValue) {
+            switch (mappingValue) {
+                case "#microsoft.graph.externalConfigurationMonitoringResult":
+                    return deserializeIntoExternalConfigurationMonitoringResult;
+            }
+        }
+    }
     return deserializeIntoConfigurationMonitoringResult;
 }
 /**
@@ -36995,6 +37213,15 @@ export function createDelegatedAdminCustomerFromDiscriminatorValue(parseNode: Pa
 /**
  * Creates a new instance of the appropriate class based on discriminator value
  * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {DelegatedAdminCustomerViewpoint}
+ */
+// @ts-ignore
+export function createDelegatedAdminCustomerViewpointFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoDelegatedAdminCustomerViewpoint;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
  * @returns {DelegatedAdministrationRoleAssignment}
  */
 // @ts-ignore
@@ -38347,6 +38574,15 @@ export function createDeviceEnrollmentPlatformRestrictionsConfigurationFromDiscr
 // @ts-ignore
 export function createDeviceEnrollmentWindowsHelloForBusinessConfigurationFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
     return deserializeIntoDeviceEnrollmentWindowsHelloForBusinessConfiguration;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {DeviceESimStatus}
+ */
+// @ts-ignore
+export function createDeviceESimStatusFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoDeviceESimStatus;
 }
 /**
  * Creates a new instance of the appropriate class based on discriminator value
@@ -43403,6 +43639,8 @@ export function createEntityFromDiscriminatorValue(parseNode: ParseNode | undefi
                     return deserializeIntoChangeTrackedEntity;
                 case "#microsoft.graph.channel":
                     return deserializeIntoChannel;
+                case "#microsoft.graph.channelJoinRequest":
+                    return deserializeIntoChannelJoinRequest;
                 case "#microsoft.graph.chat":
                     return deserializeIntoChat;
                 case "#microsoft.graph.chatActivityStatistics":
@@ -43561,6 +43799,8 @@ export function createEntityFromDiscriminatorValue(parseNode: ParseNode | undefi
                     return deserializeIntoCompanySubscription;
                 case "#microsoft.graph.complianceManagementPartner":
                     return deserializeIntoComplianceManagementPartner;
+                case "#microsoft.graph.conditionalAccessPolicyRule":
+                    return deserializeIntoConditionalAccessPolicyRule;
                 case "#microsoft.graph.conditionalAccessRoot":
                     return deserializeIntoConditionalAccessRoot;
                 case "#microsoft.graph.conditionalAccessSettings":
@@ -43895,6 +44135,8 @@ export function createEntityFromDiscriminatorValue(parseNode: ParseNode | undefi
                     return deserializeIntoDeviceEnrollmentPlatformRestrictionsConfiguration;
                 case "#microsoft.graph.deviceEnrollmentWindowsHelloForBusinessConfiguration":
                     return deserializeIntoDeviceEnrollmentWindowsHelloForBusinessConfiguration;
+                case "#microsoft.graph.deviceESimStatus":
+                    return deserializeIntoDeviceESimStatus;
                 case "#microsoft.graph.deviceHealthScript":
                     return deserializeIntoDeviceHealthScript;
                 case "#microsoft.graph.deviceHealthScriptAssignment":
@@ -44367,6 +44609,12 @@ export function createEntityFromDiscriminatorValue(parseNode: ParseNode | undefi
                     return deserializeIntoExternalAuthenticationMethod;
                 case "#microsoft.graph.externalAuthenticationMethodConfiguration":
                     return deserializeIntoExternalAuthenticationMethodConfiguration;
+                case "#microsoft.graph.externalConfigurationDrift":
+                    return deserializeIntoExternalConfigurationDrift;
+                case "#microsoft.graph.externalConfigurationMonitor":
+                    return deserializeIntoExternalConfigurationMonitor;
+                case "#microsoft.graph.externalConfigurationMonitoringResult":
+                    return deserializeIntoExternalConfigurationMonitoringResult;
                 case "#microsoft.graph.externalConnection":
                     return deserializeIntoExternalConnection;
                 case "#microsoft.graph.externalConnectors.connectionOperation":
@@ -44409,6 +44657,8 @@ export function createEntityFromDiscriminatorValue(parseNode: ParseNode | undefi
                     return deserializeIntoExternalOriginResourceConnector;
                 case "#microsoft.graph.externalProfile":
                     return deserializeIntoExternalProfile;
+                case "#microsoft.graph.externalTenants":
+                    return deserializeIntoExternalTenants;
                 case "#microsoft.graph.externalUserProfile":
                     return deserializeIntoExternalUserProfile;
                 case "#microsoft.graph.externalUsersSelfServiceSignUpEventsFlow":
@@ -45713,6 +45963,8 @@ export function createEntityFromDiscriminatorValue(parseNode: ParseNode | undefi
                     return deserializeIntoPasskeyProfile;
                 case "#microsoft.graph.passwordAuthenticationMethod":
                     return deserializeIntoPasswordAuthenticationMethod;
+                case "#microsoft.graph.passwordAuthenticationMethodConfiguration":
+                    return deserializeIntoPasswordAuthenticationMethodConfiguration;
                 case "#microsoft.graph.passwordlessMicrosoftAuthenticatorAuthenticationMethod":
                     return deserializeIntoPasswordlessMicrosoftAuthenticatorAuthenticationMethod;
                 case "#microsoft.graph.payload":
@@ -46199,6 +46451,8 @@ export function createEntityFromDiscriminatorValue(parseNode: ParseNode | undefi
                     return deserializeIntoAuthorityTemplate;
                 case "#microsoft.graph.security.autoAuditingConfiguration":
                     return deserializeIntoAutoAuditingConfiguration;
+                case "#microsoft.graph.security.automationRoot":
+                    return deserializeIntoAutomationRoot;
                 case "#microsoft.graph.security.case":
                     return I37cd244c827cc12e6afd54da886d4015de48f0e73fe62131919e456fc292ec01;
                 case "#microsoft.graph.security.caseManagement.activity":
@@ -46777,6 +47031,8 @@ export function createEntityFromDiscriminatorValue(parseNode: ParseNode | undefi
                     return deserializeIntoTeam;
                 case "#microsoft.graph.teamInfo":
                     return deserializeIntoTeamInfo;
+                case "#microsoft.graph.teamJoinRequest":
+                    return deserializeIntoTeamJoinRequest;
                 case "#microsoft.graph.teamsAdministration.numberAssignment":
                     return deserializeIntoNumberAssignment;
                 case "#microsoft.graph.teamsAdministration.policyIdentifierDetail":
@@ -47827,6 +48083,15 @@ export function createErrorEscapedFromDiscriminatorValue(parseNode: ParseNode | 
 /**
  * Creates a new instance of the appropriate class based on discriminator value
  * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {ESimProfile}
+ */
+// @ts-ignore
+export function createESimProfileFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoESimProfile;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
  * @returns {EvaluateLabelJobResponse}
  */
 // @ts-ignore
@@ -48362,6 +48627,33 @@ export function createExternalAuthenticationMethodFromDiscriminatorValue(parseNo
 /**
  * Creates a new instance of the appropriate class based on discriminator value
  * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {ExternalConfigurationDrift}
+ */
+// @ts-ignore
+export function createExternalConfigurationDriftFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoExternalConfigurationDrift;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {ExternalConfigurationMonitor}
+ */
+// @ts-ignore
+export function createExternalConfigurationMonitorFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoExternalConfigurationMonitor;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {ExternalConfigurationMonitoringResult}
+ */
+// @ts-ignore
+export function createExternalConfigurationMonitoringResultFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoExternalConfigurationMonitoringResult;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
  * @returns {ExternalConnection}
  */
 // @ts-ignore
@@ -48560,6 +48852,15 @@ export function createExternalSponsorsFromDiscriminatorValue(parseNode: ParseNod
 // @ts-ignore
 export function createExternalTenantMonitorsFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
     return deserializeIntoExternalTenantMonitors;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {ExternalTenants}
+ */
+// @ts-ignore
+export function createExternalTenantsFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoExternalTenants;
 }
 /**
  * Creates a new instance of the appropriate class based on discriminator value
@@ -58788,6 +59089,15 @@ export function createPasskeyProfileFromDiscriminatorValue(parseNode: ParseNode 
 /**
  * Creates a new instance of the appropriate class based on discriminator value
  * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {PasswordAuthenticationMethodConfiguration}
+ */
+// @ts-ignore
+export function createPasswordAuthenticationMethodConfigurationFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoPasswordAuthenticationMethodConfiguration;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
  * @returns {PasswordAuthenticationMethod}
  */
 // @ts-ignore
@@ -60493,6 +60803,8 @@ export function createPolicyDeletableItemFromDiscriminatorValue(parseNode: Parse
                     return deserializeIntoCompliantNetworkNamedLocation;
                 case "#microsoft.graph.conditionalAccessPolicy":
                     return deserializeIntoConditionalAccessPolicy;
+                case "#microsoft.graph.conditionalAccessPolicyPlan":
+                    return deserializeIntoConditionalAccessPolicyPlan;
                 case "#microsoft.graph.countryNamedLocation":
                     return deserializeIntoCountryNamedLocation;
                 case "#microsoft.graph.crossTenantAccessPolicyConfigurationPartner":
@@ -67201,6 +67513,15 @@ export function createTeamJoiningDisabledEventMessageDetailFromDiscriminatorValu
 // @ts-ignore
 export function createTeamJoiningEnabledEventMessageDetailFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
     return deserializeIntoTeamJoiningEnabledEventMessageDetail;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {TeamJoinRequest}
+ */
+// @ts-ignore
+export function createTeamJoinRequestFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoTeamJoinRequest;
 }
 /**
  * Creates a new instance of the appropriate class based on discriminator value
@@ -76387,6 +76708,23 @@ export interface DelegatedAdminCustomer extends Entity, Parsable {
      * The Microsoft Entra ID-assigned tenant ID of the customer. Read-only.
      */
     tenantId?: string | null;
+    /**
+     * The signed-in user's assigned GDAP roles for this customer. Read-only. Nullable. Returned only when explicitly selected with $select. Populated by filterByCurrentUser; null when selected on ordinary customer list or get requests. Supports $filter (any with eq on unifiedRoles/roleDefinitionId) only through filterByCurrentUser.
+     */
+    viewpoint?: DelegatedAdminCustomerViewpoint | null;
+}
+/**
+ * The signed-in user's GDAP role assignments for a delegated admin customer. This viewpoint has no independent identity or route.
+ */
+export interface DelegatedAdminCustomerViewpoint extends AdditionalDataHolder, Parsable {
+    /**
+     * The OdataType property
+     */
+    odataType?: string | null;
+    /**
+     * The distinct role definition IDs assigned to the signed-in user through qualifying GDAP security-group assignments for this customer. Read-only. Not nullable. Supports $filter (any with eq on roleDefinitionId) only through filterByCurrentUser. Filtering customers by a role doesn't reduce this collection; it retains all qualifying assigned roles.
+     */
+    unifiedRoles?: UnifiedRole[] | null;
 }
 export interface DelegatedAdministrationRoleAssignment extends AdditionalDataHolder, Parsable {
     /**
@@ -77456,6 +77794,19 @@ export function deserializeIntoAccessDriftSummary(accessDriftSummary: Partial<Ac
         "driftCounts": n => { accessDriftSummary.driftCounts = n.getObjectValue<DriftCounts>(createDriftCountsFromDiscriminatorValue); },
         "driftSource": n => { accessDriftSummary.driftSource = n.getEnumValue<AccessDriftSource>(AccessDriftSourceObject); },
         "resource": n => { accessDriftSummary.resource = n.getObjectValue<DriftResourceInfo>(createDriftResourceInfoFromDiscriminatorValue); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param AccessibleTenant The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoAccessibleTenant(accessibleTenant: Partial<AccessibleTenant> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        "@odata.type": n => { accessibleTenant.odataType = n.getStringValue(); },
+        "tenantId": n => { accessibleTenant.tenantId = n.getStringValue(); },
+        "tenantName": n => { accessibleTenant.tenantName = n.getStringValue(); },
     }
 }
 /**
@@ -82184,6 +82535,7 @@ export function deserializeIntoAndroidWorkProfileGeneralDeviceConfiguration(andr
         ...deserializeIntoDeviceConfiguration(androidWorkProfileGeneralDeviceConfiguration),
         "allowedGoogleAccountDomains": n => { androidWorkProfileGeneralDeviceConfiguration.allowedGoogleAccountDomains = n.getCollectionOfPrimitiveValues<string>("string"); },
         "blockUnifiedPasswordForWorkProfile": n => { androidWorkProfileGeneralDeviceConfiguration.blockUnifiedPasswordForWorkProfile = n.getBooleanValue(); },
+        "isAppInventoryCollectionEnabled": n => { androidWorkProfileGeneralDeviceConfiguration.isAppInventoryCollectionEnabled = n.getBooleanValue(); },
         "passwordBlockFaceUnlock": n => { androidWorkProfileGeneralDeviceConfiguration.passwordBlockFaceUnlock = n.getBooleanValue(); },
         "passwordBlockFingerprintUnlock": n => { androidWorkProfileGeneralDeviceConfiguration.passwordBlockFingerprintUnlock = n.getBooleanValue(); },
         "passwordBlockIrisUnlock": n => { androidWorkProfileGeneralDeviceConfiguration.passwordBlockIrisUnlock = n.getBooleanValue(); },
@@ -84711,6 +85063,7 @@ export function deserializeIntoAuthenticationBehaviors(authenticationBehaviors: 
     return {
         "blockAzureADGraphAccess": n => { authenticationBehaviors.blockAzureADGraphAccess = n.getBooleanValue(); },
         "coopEnforcement": n => { authenticationBehaviors.coopEnforcement = n.getBooleanValue(); },
+        "extendRefreshTokenLifetime": n => { authenticationBehaviors.extendRefreshTokenLifetime = n.getBooleanValue(); },
         "@odata.type": n => { authenticationBehaviors.odataType = n.getStringValue(); },
         "removeUnverifiedEmailClaim": n => { authenticationBehaviors.removeUnverifiedEmailClaim = n.getBooleanValue(); },
         "requireClientServicePrincipal": n => { authenticationBehaviors.requireClientServicePrincipal = n.getBooleanValue(); },
@@ -88164,6 +88517,7 @@ export function deserializeIntoChannel(channel: Partial<Channel> | undefined = {
         "isArchived": n => { channel.isArchived = n.getBooleanValue(); },
         "isFavoriteByDefault": n => { channel.isFavoriteByDefault = n.getBooleanValue(); },
         "joinedUsers": n => { channel.joinedUsers = n.getCollectionOfObjectValues<ConversationMember>(createConversationMemberFromDiscriminatorValue); },
+        "joinRequests": n => { channel.joinRequests = n.getCollectionOfObjectValues<ChannelJoinRequest>(createChannelJoinRequestFromDiscriminatorValue); },
         "layoutType": n => { channel.layoutType = n.getEnumValue<ChannelLayoutType>(ChannelLayoutTypeObject); },
         "members": n => { channel.members = n.getCollectionOfObjectValues<ConversationMember>(createConversationMemberFromDiscriminatorValue); },
         "membershipType": n => { channel.membershipType = n.getEnumValue<ChannelMembershipType>(ChannelMembershipTypeObject); },
@@ -88233,6 +88587,18 @@ export function deserializeIntoChannelIdentity(channelIdentity: Partial<ChannelI
         "channelId": n => { channelIdentity.channelId = n.getStringValue(); },
         "@odata.type": n => { channelIdentity.odataType = n.getStringValue(); },
         "teamId": n => { channelIdentity.teamId = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param ChannelJoinRequest The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoChannelJoinRequest(channelJoinRequest: Partial<ChannelJoinRequest> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoEntity(channelJoinRequest),
+        "requester": n => { channelJoinRequest.requester = n.getObjectValue<IdentitySet>(createIdentitySetFromDiscriminatorValue); },
     }
 }
 /**
@@ -89149,6 +89515,8 @@ export function deserializeIntoCloudCertificationAuthority(cloudCertificationAut
 export function deserializeIntoCloudCertificationAuthorityLeafCertificate(cloudCertificationAuthorityLeafCertificate: Partial<CloudCertificationAuthorityLeafCertificate> | undefined = {}) : Record<string, (node: ParseNode) => void> {
     return {
         ...deserializeIntoEntity(cloudCertificationAuthorityLeafCertificate),
+        "certificateAlgorithm": n => { cloudCertificationAuthorityLeafCertificate.certificateAlgorithm = n.getEnumValue<CloudCertificationAuthorityCertificateAlgorithm>(CloudCertificationAuthorityCertificateAlgorithmObject); },
+        "certificateKeySize": n => { cloudCertificationAuthorityLeafCertificate.certificateKeySize = n.getEnumValue<CloudCertificationAuthorityCertificateKeySize>(CloudCertificationAuthorityCertificateKeySizeObject); },
         "certificateStatus": n => { cloudCertificationAuthorityLeafCertificate.certificateStatus = n.getEnumValue<CloudCertificationAuthorityLeafCertificateStatus>(CloudCertificationAuthorityLeafCertificateStatusObject); },
         "certificationAuthorityIssuerUri": n => { cloudCertificationAuthorityLeafCertificate.certificationAuthorityIssuerUri = n.getStringValue(); },
         "certificationAuthorityVersionNumber": n => { cloudCertificationAuthorityLeafCertificate.certificationAuthorityVersionNumber = n.getNumberValue(); },
@@ -89158,6 +89526,7 @@ export function deserializeIntoCloudCertificationAuthorityLeafCertificate(cloudC
         "deviceName": n => { cloudCertificationAuthorityLeafCertificate.deviceName = n.getStringValue(); },
         "devicePlatform": n => { cloudCertificationAuthorityLeafCertificate.devicePlatform = n.getStringValue(); },
         "extendedKeyUsages": n => { cloudCertificationAuthorityLeafCertificate.extendedKeyUsages = n.getCollectionOfPrimitiveValues<string>("string"); },
+        "hashingAlgorithm": n => { cloudCertificationAuthorityLeafCertificate.hashingAlgorithm = n.getEnumValue<CloudCertificationAuthorityHashingAlgorithm>(CloudCertificationAuthorityHashingAlgorithmObject); },
         "issuerId": n => { cloudCertificationAuthorityLeafCertificate.issuerId = n.getStringValue(); },
         "issuerName": n => { cloudCertificationAuthorityLeafCertificate.issuerName = n.getStringValue(); },
         "keyUsages": n => { cloudCertificationAuthorityLeafCertificate.keyUsages = n.getCollectionOfPrimitiveValues<string>("string"); },
@@ -91664,6 +92033,56 @@ export function deserializeIntoConditionalAccessPolicyDetail(conditionalAccessPo
 }
 /**
  * The deserialization information for the current model
+ * @param ConditionalAccessPolicyPlan The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoConditionalAccessPolicyPlan(conditionalAccessPolicyPlan: Partial<ConditionalAccessPolicyPlan> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoPolicyDeletableItem(conditionalAccessPolicyPlan),
+        "createdDateTime": n => { conditionalAccessPolicyPlan.createdDateTime = n.getDateValue(); },
+        "description": n => { conditionalAccessPolicyPlan.description = n.getStringValue(); },
+        "displayName": n => { conditionalAccessPolicyPlan.displayName = n.getStringValue(); },
+        "id": n => { conditionalAccessPolicyPlan.id = n.getStringValue(); },
+        "modifiedDateTime": n => { conditionalAccessPolicyPlan.modifiedDateTime = n.getDateValue(); },
+        "owners": n => { conditionalAccessPolicyPlan.owners = n.getCollectionOfPrimitiveValues<string>("string"); },
+        "rules": n => { conditionalAccessPolicyPlan.rules = n.getCollectionOfObjectValues<ConditionalAccessPolicyRule>(createConditionalAccessPolicyRuleFromDiscriminatorValue); },
+        "sharedConditions": n => { conditionalAccessPolicyPlan.sharedConditions = n.getObjectValue<ConditionalAccessConditionSet>(createConditionalAccessConditionSetFromDiscriminatorValue); },
+        "tags": n => { conditionalAccessPolicyPlan.tags = n.getCollectionOfPrimitiveValues<string>("string"); },
+        "templateId": n => { conditionalAccessPolicyPlan.templateId = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param ConditionalAccessPolicyRule The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoConditionalAccessPolicyRule(conditionalAccessPolicyRule: Partial<ConditionalAccessPolicyRule> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoEntity(conditionalAccessPolicyRule),
+        "conditions": n => { conditionalAccessPolicyRule.conditions = n.getObjectValue<ConditionalAccessConditionSet>(createConditionalAccessConditionSetFromDiscriminatorValue); },
+        "controls": n => { conditionalAccessPolicyRule.controls = n.getObjectValue<ConditionalAccessPolicyRuleControls>(createConditionalAccessPolicyRuleControlsFromDiscriminatorValue); },
+        "description": n => { conditionalAccessPolicyRule.description = n.getStringValue(); },
+        "displayName": n => { conditionalAccessPolicyRule.displayName = n.getStringValue(); },
+        "state": n => { conditionalAccessPolicyRule.state = n.getEnumValue<ConditionalAccessPolicyState>(ConditionalAccessPolicyStateObject); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param ConditionalAccessPolicyRuleControls The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoConditionalAccessPolicyRuleControls(conditionalAccessPolicyRuleControls: Partial<ConditionalAccessPolicyRuleControls> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        "grantControls": n => { conditionalAccessPolicyRuleControls.grantControls = n.getObjectValue<ConditionalAccessGrantControls>(createConditionalAccessGrantControlsFromDiscriminatorValue); },
+        "@odata.type": n => { conditionalAccessPolicyRuleControls.odataType = n.getStringValue(); },
+        "sessionControls": n => { conditionalAccessPolicyRuleControls.sessionControls = n.getObjectValue<ConditionalAccessSessionControls>(createConditionalAccessSessionControlsFromDiscriminatorValue); },
+    }
+}
+/**
+ * The deserialization information for the current model
  * @param ConditionalAccessRoot The instance to deserialize into.
  * @returns {Record<string, (node: ParseNode) => void>}
  */
@@ -91676,6 +92095,7 @@ export function deserializeIntoConditionalAccessRoot(conditionalAccessRoot: Part
         "authenticationStrengths": n => { conditionalAccessRoot.authenticationStrengths = n.getObjectValue<AuthenticationStrengthRoot>(createAuthenticationStrengthRootFromDiscriminatorValue); },
         "deletedItems": n => { conditionalAccessRoot.deletedItems = n.getObjectValue<CaPoliciesDeletableRoot>(createCaPoliciesDeletableRootFromDiscriminatorValue); },
         "namedLocations": n => { conditionalAccessRoot.namedLocations = n.getCollectionOfObjectValues<NamedLocation>(createNamedLocationFromDiscriminatorValue); },
+        "plans": n => { conditionalAccessRoot.plans = n.getCollectionOfObjectValues<ConditionalAccessPolicyPlan>(createConditionalAccessPolicyPlanFromDiscriminatorValue); },
         "policies": n => { conditionalAccessRoot.policies = n.getCollectionOfObjectValues<ConditionalAccessPolicy>(createConditionalAccessPolicyFromDiscriminatorValue); },
         "settings": n => { conditionalAccessRoot.settings = n.getObjectValue<ConditionalAccessSettings>(createConditionalAccessSettingsFromDiscriminatorValue); },
         "templates": n => { conditionalAccessRoot.templates = n.getCollectionOfObjectValues<ConditionalAccessTemplate>(createConditionalAccessTemplateFromDiscriminatorValue); },
@@ -91852,6 +92272,7 @@ export function deserializeIntoConfigurationManagement(configurationManagement: 
         "configurationSnapshotJobs": n => { configurationManagement.configurationSnapshotJobs = n.getCollectionOfObjectValues<ConfigurationSnapshotJob>(createConfigurationSnapshotJobFromDiscriminatorValue); },
         "configurationSnapshots": n => { configurationManagement.configurationSnapshots = n.getCollectionOfObjectValues<ConfigurationBaseline>(createConfigurationBaselineFromDiscriminatorValue); },
         "configurationTemplates": n => { configurationManagement.configurationTemplates = n.getCollectionOfObjectValues<ConfigurationTemplate>(createConfigurationTemplateFromDiscriminatorValue); },
+        "externalTenants": n => { configurationManagement.externalTenants = n.getObjectValue<ExternalTenants>(createExternalTenantsFromDiscriminatorValue); },
     }
 }
 /**
@@ -92954,6 +93375,7 @@ export function deserializeIntoCopilotPackageRequestInfo(copilotPackageRequestIn
         "assignees": n => { copilotPackageRequestInfo.assignees = n.getCollectionOfObjectValues<CopilotPackageRequestPrincipal>(createCopilotPackageRequestPrincipalFromDiscriminatorValue); },
         "identifier": n => { copilotPackageRequestInfo.identifier = n.getStringValue(); },
         "@odata.type": n => { copilotPackageRequestInfo.odataType = n.getStringValue(); },
+        "packageVersion": n => { copilotPackageRequestInfo.packageVersion = n.getStringValue(); },
         "requestedBy": n => { copilotPackageRequestInfo.requestedBy = n.getObjectValue<EmailAddress>(createEmailAddressFromDiscriminatorValue); },
         "requestedDateTime": n => { copilotPackageRequestInfo.requestedDateTime = n.getDateValue(); },
     }
@@ -95393,6 +95815,19 @@ export function deserializeIntoDelegatedAdminCustomer(delegatedAdminCustomer: Pa
         "displayName": n => { delegatedAdminCustomer.displayName = n.getStringValue(); },
         "serviceManagementDetails": n => { delegatedAdminCustomer.serviceManagementDetails = n.getCollectionOfObjectValues<DelegatedAdminServiceManagementDetail>(createDelegatedAdminServiceManagementDetailFromDiscriminatorValue); },
         "tenantId": n => { delegatedAdminCustomer.tenantId = n.getStringValue(); },
+        "viewpoint": n => { delegatedAdminCustomer.viewpoint = n.getObjectValue<DelegatedAdminCustomerViewpoint>(createDelegatedAdminCustomerViewpointFromDiscriminatorValue); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param DelegatedAdminCustomerViewpoint The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoDelegatedAdminCustomerViewpoint(delegatedAdminCustomerViewpoint: Partial<DelegatedAdminCustomerViewpoint> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        "@odata.type": n => { delegatedAdminCustomerViewpoint.odataType = n.getStringValue(); },
+        "unifiedRoles": n => { delegatedAdminCustomerViewpoint.unifiedRoles = n.getCollectionOfObjectValues<UnifiedRole>(createUnifiedRoleFromDiscriminatorValue); },
     }
 }
 /**
@@ -97051,6 +97486,19 @@ export function deserializeIntoDeviceEnrollmentWindowsHelloForBusinessConfigurat
 }
 /**
  * The deserialization information for the current model
+ * @param DeviceESimStatus The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoDeviceESimStatus(deviceESimStatus: Partial<DeviceESimStatus> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoEntity(deviceESimStatus),
+        "eSimProfiles": n => { deviceESimStatus.eSimProfiles = n.getCollectionOfObjectValues<ESimProfile>(createESimProfileFromDiscriminatorValue); },
+        "lastSyncDateTime": n => { deviceESimStatus.lastSyncDateTime = n.getDateValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
  * @param DeviceExchangeAccessStateSummary The instance to deserialize into.
  * @returns {Record<string, (node: ParseNode) => void>}
  */
@@ -97521,6 +97969,7 @@ export function deserializeIntoDeviceManagement(deviceManagement: Partial<Device
         "deviceConfigurationUserStateSummaries": n => { deviceManagement.deviceConfigurationUserStateSummaries = n.getObjectValue<DeviceConfigurationUserStateSummary>(createDeviceConfigurationUserStateSummaryFromDiscriminatorValue); },
         "deviceCustomAttributeShellScripts": n => { deviceManagement.deviceCustomAttributeShellScripts = n.getCollectionOfObjectValues<DeviceCustomAttributeShellScript>(createDeviceCustomAttributeShellScriptFromDiscriminatorValue); },
         "deviceEnrollmentConfigurations": n => { deviceManagement.deviceEnrollmentConfigurations = n.getCollectionOfObjectValues<DeviceEnrollmentConfiguration>(createDeviceEnrollmentConfigurationFromDiscriminatorValue); },
+        "deviceESimStatuses": n => { deviceManagement.deviceESimStatuses = n.getCollectionOfObjectValues<DeviceESimStatus>(createDeviceESimStatusFromDiscriminatorValue); },
         "deviceHealthScripts": n => { deviceManagement.deviceHealthScripts = n.getCollectionOfObjectValues<DeviceHealthScript>(createDeviceHealthScriptFromDiscriminatorValue); },
         "deviceManagementPartners": n => { deviceManagement.deviceManagementPartners = n.getCollectionOfObjectValues<DeviceManagementPartner>(createDeviceManagementPartnerFromDiscriminatorValue); },
         "deviceManagementScripts": n => { deviceManagement.deviceManagementScripts = n.getCollectionOfObjectValues<DeviceManagementScript>(createDeviceManagementScriptFromDiscriminatorValue); },
@@ -103087,6 +103536,42 @@ export function deserializeIntoErrorEscaped(errorEscaped: Partial<ErrorEscaped> 
 }
 /**
  * The deserialization information for the current model
+ * @param ESimProfile The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoESimProfile(eSimProfile: Partial<ESimProfile> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        "autoEnable": n => { eSimProfile.autoEnable = n.getBooleanValue(); },
+        "carrierSettingsVersion": n => { eSimProfile.carrierSettingsVersion = n.getStringValue(); },
+        "configuredBy": n => { eSimProfile.configuredBy = n.getStringValue(); },
+        "discoveryState": n => { eSimProfile.discoveryState = n.getEnumValue<ESimDiscoveryState>(ESimDiscoveryStateObject); },
+        "downloadErrorDetail": n => { eSimProfile.downloadErrorDetail = n.getEnumValue<ESimProfileErrorDetail>(ESimProfileErrorDetailObject); },
+        "downloadServerName": n => { eSimProfile.downloadServerName = n.getStringValue(); },
+        "eid": n => { eSimProfile.eid = n.getStringValue(); },
+        "entityId": n => { eSimProfile.entityId = n.getStringValue(); },
+        "errorDetail": n => { eSimProfile.errorDetail = n.getEnumValue<ESimProfileErrorDetail>(ESimProfileErrorDetailObject); },
+        "iccid": n => { eSimProfile.iccid = n.getStringValue(); },
+        "imei": n => { eSimProfile.imei = n.getStringValue(); },
+        "isActive": n => { eSimProfile.isActive = n.getBooleanValue(); },
+        "isDiscoveryServer": n => { eSimProfile.isDiscoveryServer = n.getBooleanValue(); },
+        "isEnabled": n => { eSimProfile.isEnabled = n.getBooleanValue(); },
+        "label": n => { eSimProfile.label = n.getStringValue(); },
+        "labelId": n => { eSimProfile.labelId = n.getStringValue(); },
+        "matchingId": n => { eSimProfile.matchingId = n.getStringValue(); },
+        "maximumAttempts": n => { eSimProfile.maximumAttempts = n.getNumberValue(); },
+        "meid": n => { eSimProfile.meid = n.getStringValue(); },
+        "@odata.type": n => { eSimProfile.odataType = n.getStringValue(); },
+        "phoneNumber": n => { eSimProfile.phoneNumber = n.getStringValue(); },
+        "serverName": n => { eSimProfile.serverName = n.getStringValue(); },
+        "slot": n => { eSimProfile.slot = n.getStringValue(); },
+        "state": n => { eSimProfile.state = n.getEnumValue<ESimProfileState>(ESimProfileStateObject); },
+        "subscriberCarrierNetwork": n => { eSimProfile.subscriberCarrierNetwork = n.getStringValue(); },
+        "windowsESimId": n => { eSimProfile.windowsESimId = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
  * @param EvaluateLabelJobResponse The instance to deserialize into.
  * @returns {Record<string, (node: ParseNode) => void>}
  */
@@ -103745,6 +104230,48 @@ export function deserializeIntoExternalAuthenticationMethodConfiguration(externa
 }
 /**
  * The deserialization information for the current model
+ * @param ExternalConfigurationDrift The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoExternalConfigurationDrift(externalConfigurationDrift: Partial<ExternalConfigurationDrift> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoConfigurationDrift(externalConfigurationDrift),
+        "statusDetail": n => { externalConfigurationDrift.statusDetail = n.getStringValue(); },
+        "tenantDisplayName": n => { externalConfigurationDrift.tenantDisplayName = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param ExternalConfigurationMonitor The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoExternalConfigurationMonitor(externalConfigurationMonitor: Partial<ExternalConfigurationMonitor> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoConfigurationMonitor(externalConfigurationMonitor),
+        "configurationTemplateId": n => { externalConfigurationMonitor.configurationTemplateId = n.getStringValue(); },
+        "configurationTemplateVersion": n => { externalConfigurationMonitor.configurationTemplateVersion = n.getStringValue(); },
+        "monitorId": n => { externalConfigurationMonitor.monitorId = n.getStringValue(); },
+        "statusDetail": n => { externalConfigurationMonitor.statusDetail = n.getStringValue(); },
+        "tenantDisplayName": n => { externalConfigurationMonitor.tenantDisplayName = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param ExternalConfigurationMonitoringResult The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoExternalConfigurationMonitoringResult(externalConfigurationMonitoringResult: Partial<ExternalConfigurationMonitoringResult> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoConfigurationMonitoringResult(externalConfigurationMonitoringResult),
+        "statusDetail": n => { externalConfigurationMonitoringResult.statusDetail = n.getStringValue(); },
+        "tenantDisplayName": n => { externalConfigurationMonitoringResult.tenantDisplayName = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
  * @param ExternalConnection The instance to deserialize into.
  * @returns {Record<string, (node: ParseNode) => void>}
  */
@@ -104023,6 +104550,20 @@ export function deserializeIntoExternalTenantMonitors(externalTenantMonitors: Pa
         "monitors": n => { externalTenantMonitors.monitors = n.getCollectionOfObjectValues<ConfigurationMonitor>(createConfigurationMonitorFromDiscriminatorValue); },
         "@odata.type": n => { externalTenantMonitors.odataType = n.getStringValue(); },
         "tenantId": n => { externalTenantMonitors.tenantId = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param ExternalTenants The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoExternalTenants(externalTenants: Partial<ExternalTenants> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoEntity(externalTenants),
+        "configurationDrifts": n => { externalTenants.configurationDrifts = n.getCollectionOfObjectValues<ExternalConfigurationDrift>(createExternalConfigurationDriftFromDiscriminatorValue); },
+        "configurationMonitoringResults": n => { externalTenants.configurationMonitoringResults = n.getCollectionOfObjectValues<ExternalConfigurationMonitoringResult>(createExternalConfigurationMonitoringResultFromDiscriminatorValue); },
+        "configurationMonitors": n => { externalTenants.configurationMonitors = n.getCollectionOfObjectValues<ExternalConfigurationMonitor>(createExternalConfigurationMonitorFromDiscriminatorValue); },
     }
 }
 /**
@@ -105265,6 +105806,7 @@ export function deserializeIntoGovernanceRelationship(governanceRelationship: Pa
         ...deserializeIntoEntity(governanceRelationship),
         "createdType": n => { governanceRelationship.createdType = n.getEnumValue<RelationshipCreationType>(RelationshipCreationTypeObject); },
         "creationDateTime": n => { governanceRelationship.creationDateTime = n.getDateValue(); },
+        "expirationDateTime": n => { governanceRelationship.expirationDateTime = n.getDateValue(); },
         "governedTenantId": n => { governanceRelationship.governedTenantId = n.getStringValue(); },
         "governedTenantName": n => { governanceRelationship.governedTenantName = n.getStringValue(); },
         "governingTenantId": n => { governanceRelationship.governingTenantId = n.getStringValue(); },
@@ -105290,6 +105832,7 @@ export function deserializeIntoGovernanceRequest(governanceRequest: Partial<Gove
         "governingTenantName": n => { governanceRequest.governingTenantName = n.getStringValue(); },
         "policySnapshot": n => { governanceRequest.policySnapshot = n.getObjectValue<RelationshipPolicy>(createRelationshipPolicyFromDiscriminatorValue); },
         "requestDateTime": n => { governanceRequest.requestDateTime = n.getDateValue(); },
+        "requestType": n => { governanceRequest.requestType = n.getEnumValue<GovernanceRequestType>(GovernanceRequestTypeObject); },
         "status": n => { governanceRequest.status = n.getEnumValue<RequestStatus>(RequestStatusObject); },
     }
 }
@@ -105603,6 +106146,7 @@ export function deserializeIntoGroup(group: Partial<Group> | undefined = {}) : R
         "serviceProvisioningErrors": n => { group.serviceProvisioningErrors = n.getCollectionOfObjectValues<ServiceProvisioningError>(createServiceProvisioningErrorFromDiscriminatorValue); },
         "settings": n => { group.settings = n.getCollectionOfObjectValues<DirectorySetting>(createDirectorySettingFromDiscriminatorValue); },
         "sites": n => { group.sites = n.getCollectionOfObjectValues<Site>(createSiteFromDiscriminatorValue); },
+        "sponsorOf": n => { group.sponsorOf = n.getCollectionOfObjectValues<DirectoryObject>(createDirectoryObjectFromDiscriminatorValue); },
         "team": n => { group.team = n.getObjectValue<Team>(createTeamFromDiscriminatorValue); },
         "theme": n => { group.theme = n.getStringValue(); },
         "threads": n => { group.threads = n.getCollectionOfObjectValues<ConversationThread>(createConversationThreadFromDiscriminatorValue); },
@@ -118760,6 +119304,18 @@ export function deserializeIntoPasswordAuthenticationMethod(passwordAuthenticati
 }
 /**
  * The deserialization information for the current model
+ * @param PasswordAuthenticationMethodConfiguration The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoPasswordAuthenticationMethodConfiguration(passwordAuthenticationMethodConfiguration: Partial<PasswordAuthenticationMethodConfiguration> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoAuthenticationMethodConfiguration(passwordAuthenticationMethodConfiguration),
+        "allowPasswordChangeAfterSecureSignIn": n => { passwordAuthenticationMethodConfiguration.allowPasswordChangeAfterSecureSignIn = n.getBooleanValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
  * @param PasswordCredential The instance to deserialize into.
  * @returns {Record<string, (node: ParseNode) => void>}
  */
@@ -119788,7 +120344,9 @@ export function deserializeIntoPlaceExecutionResult(placeExecutionResult: Partia
         "children": n => { placeExecutionResult.children = n.getCollectionOfObjectValues<PlaceExecutionResult>(createPlaceExecutionResultFromDiscriminatorValue); },
         "error": n => { placeExecutionResult.errorEscaped = n.getObjectValue<PublicError>(createPublicErrorFromDiscriminatorValue); },
         "@odata.type": n => { placeExecutionResult.odataType = n.getStringValue(); },
+        "operationType": n => { placeExecutionResult.operationType = n.getEnumValue<PlaceOperationType>(PlaceOperationTypeObject); },
         "succeededPlace": n => { placeExecutionResult.succeededPlace = n.getObjectValue<Place>(createPlaceFromDiscriminatorValue); },
+        "targetId": n => { placeExecutionResult.targetId = n.getStringValue(); },
     }
 }
 /**
@@ -124370,6 +124928,7 @@ export function deserializeIntoRelationshipPolicy(relationshipPolicy: Partial<Re
         "multiTenantApplicationsToProvision": n => { relationshipPolicy.multiTenantApplicationsToProvision = n.getCollectionOfObjectValues<MultiTenantApplicationsToProvisionSnapshot>(createMultiTenantApplicationsToProvisionSnapshotFromDiscriminatorValue); },
         "@odata.type": n => { relationshipPolicy.odataType = n.getStringValue(); },
         "policyId": n => { relationshipPolicy.policyId = n.getStringValue(); },
+        "relationshipLifetimeInDays": n => { relationshipPolicy.relationshipLifetimeInDays = n.getNumberValue(); },
         "version": n => { relationshipPolicy.version = n.getNumberValue(); },
     }
 }
@@ -125938,6 +126497,7 @@ export function deserializeIntoRoom(room: Partial<Room> | undefined = {}) : Reco
         "floorLabel": n => { room.floorLabel = n.getStringValue(); },
         "floorNumber": n => { room.floorNumber = n.getNumberValue(); },
         "isTeamsEnabled": n => { room.isTeamsEnabled = n.getBooleanValue(); },
+        "mode": n => { room.mode = n.getObjectValue<PlaceMode>(createPlaceModeFromDiscriminatorValue); },
         "nickname": n => { room.nickname = n.getStringValue(); },
         "teamsEnabledState": n => { room.teamsEnabledState = n.getEnumValue<PlaceFeatureEnablement>(PlaceFeatureEnablementObject); },
         "videoDeviceName": n => { room.videoDeviceName = n.getStringValue(); },
@@ -128679,6 +129239,10 @@ export function deserializeIntoSharingLink(sharingLink: Partial<SharingLink> | u
     return {
         "application": n => { sharingLink.application = n.getObjectValue<Identity>(createIdentityFromDiscriminatorValue); },
         "configuratorUrl": n => { sharingLink.configuratorUrl = n.getStringValue(); },
+        "createdBy": n => { sharingLink.createdBy = n.getObjectValue<SharePointIdentitySet>(createSharePointIdentitySetFromDiscriminatorValue); },
+        "createdDateTime": n => { sharingLink.createdDateTime = n.getDateValue(); },
+        "lastModifiedBy": n => { sharingLink.lastModifiedBy = n.getObjectValue<SharePointIdentitySet>(createSharePointIdentitySetFromDiscriminatorValue); },
+        "lastModifiedDateTime": n => { sharingLink.lastModifiedDateTime = n.getDateValue(); },
         "@odata.type": n => { sharingLink.odataType = n.getStringValue(); },
         "preventsDownload": n => { sharingLink.preventsDownload = n.getBooleanValue(); },
         "scope": n => { sharingLink.scope = n.getStringValue(); },
@@ -131177,6 +131741,7 @@ export function deserializeIntoTeam(team: Partial<Team> | undefined = {}) : Reco
         "internalId": n => { team.internalId = n.getStringValue(); },
         "isArchived": n => { team.isArchived = n.getBooleanValue(); },
         "isMembershipLimitedToOwners": n => { team.isMembershipLimitedToOwners = n.getBooleanValue(); },
+        "joinRequests": n => { team.joinRequests = n.getCollectionOfObjectValues<TeamJoinRequest>(createTeamJoinRequestFromDiscriminatorValue); },
         "members": n => { team.members = n.getCollectionOfObjectValues<ConversationMember>(createConversationMemberFromDiscriminatorValue); },
         "memberSettings": n => { team.memberSettings = n.getObjectValue<TeamMemberSettings>(createTeamMemberSettingsFromDiscriminatorValue); },
         "messagingSettings": n => { team.messagingSettings = n.getObjectValue<TeamMessagingSettings>(createTeamMessagingSettingsFromDiscriminatorValue); },
@@ -131316,6 +131881,19 @@ export function deserializeIntoTeamJoiningEnabledEventMessageDetail(teamJoiningE
         ...deserializeIntoEventMessageDetail(teamJoiningEnabledEventMessageDetail),
         "initiator": n => { teamJoiningEnabledEventMessageDetail.initiator = n.getObjectValue<IdentitySet>(createIdentitySetFromDiscriminatorValue); },
         "teamId": n => { teamJoiningEnabledEventMessageDetail.teamId = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param TeamJoinRequest The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoTeamJoinRequest(teamJoinRequest: Partial<TeamJoinRequest> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoEntity(teamJoinRequest),
+        "requester": n => { teamJoinRequest.requester = n.getObjectValue<IdentitySet>(createIdentitySetFromDiscriminatorValue); },
+        "sponsors": n => { teamJoinRequest.sponsors = n.getCollectionOfObjectValues<IdentitySet>(createIdentitySetFromDiscriminatorValue); },
     }
 }
 /**
@@ -132598,6 +133176,7 @@ export function deserializeIntoTenantGovernancePolicyTemplate(tenantGovernancePo
         "governedTenantCanTerminate": n => { tenantGovernancePolicyTemplate.governedTenantCanTerminate = n.getBooleanValue(); },
         "lastModifiedDateTime": n => { tenantGovernancePolicyTemplate.lastModifiedDateTime = n.getDateValue(); },
         "multiTenantApplicationsToProvision": n => { tenantGovernancePolicyTemplate.multiTenantApplicationsToProvision = n.getCollectionOfObjectValues<MultiTenantApplicationsToProvision>(createMultiTenantApplicationsToProvisionFromDiscriminatorValue); },
+        "relationshipLifetimeInDays": n => { tenantGovernancePolicyTemplate.relationshipLifetimeInDays = n.getNumberValue(); },
         "version": n => { tenantGovernancePolicyTemplate.version = n.getStringValue(); },
     }
 }
@@ -134684,6 +135263,7 @@ export function deserializeIntoUser(user: Partial<User> | undefined = {}) : Reco
     return {
         ...deserializeIntoDirectoryObject(user),
         "aboutMe": n => { user.aboutMe = n.getStringValue(); },
+        "accessibleTenants": n => { user.accessibleTenants = n.getCollectionOfObjectValues<AccessibleTenant>(createAccessibleTenantFromDiscriminatorValue); },
         "accountEnabled": n => { user.accountEnabled = n.getBooleanValue(); },
         "activities": n => { user.activities = n.getCollectionOfObjectValues<UserActivity>(createUserActivityFromDiscriminatorValue); },
         "adhocCalls": n => { user.adhocCalls = n.getCollectionOfObjectValues<AdhocCall>(createAdhocCallFromDiscriminatorValue); },
@@ -136217,6 +136797,7 @@ export function deserializeIntoUserPFXCertificate(userPFXCertificate: Partial<Us
         "encryptedPfxPassword": n => { userPFXCertificate.encryptedPfxPassword = n.getStringValue(); },
         "expirationDateTime": n => { userPFXCertificate.expirationDateTime = n.getDateValue(); },
         "intendedPurpose": n => { userPFXCertificate.intendedPurpose = n.getEnumValue<UserPfxIntendedPurpose>(UserPfxIntendedPurposeObject); },
+        "keyAlgorithm": n => { userPFXCertificate.keyAlgorithm = n.getEnumValue<UserPfxCertificateKeyAlgorithm>(UserPfxCertificateKeyAlgorithmObject); },
         "keyName": n => { userPFXCertificate.keyName = n.getStringValue(); },
         "lastModifiedDateTime": n => { userPFXCertificate.lastModifiedDateTime = n.getDateValue(); },
         "paddingScheme": n => { userPFXCertificate.paddingScheme = n.getEnumValue<UserPfxPaddingScheme>(UserPfxPaddingSchemeObject); },
@@ -141845,6 +142426,8 @@ export function deserializeIntoWinGetApp(winGetApp: Partial<WinGetApp> | undefin
         "installExperience": n => { winGetApp.installExperience = n.getObjectValue<WinGetAppInstallExperience>(createWinGetAppInstallExperienceFromDiscriminatorValue); },
         "manifestHash": n => { winGetApp.manifestHash = n.getStringValue(); },
         "packageIdentifier": n => { winGetApp.packageIdentifier = n.getStringValue(); },
+        "repositoryDetail": n => { winGetApp.repositoryDetail = n.getStringValue(); },
+        "repositoryType": n => { winGetApp.repositoryType = n.getEnumValue<WinGetRepositoryType>(WinGetRepositoryTypeObject); },
     }
 }
 /**
@@ -145152,6 +145735,19 @@ export interface DeviceEnrollmentWindowsHelloForBusinessConfiguration extends De
      */
     unlockWithBiometricsEnabled?: boolean | null;
 }
+/**
+ * Represents the eSIM status for a managed device, including all installed eSIM profiles.
+ */
+export interface DeviceESimStatus extends Entity, Parsable {
+    /**
+     * The eSIM profiles installed on the device. This property is read-only.
+     */
+    eSimProfiles?: ESimProfile[] | null;
+    /**
+     * The date and time that the eSIM status was last synced with Intune. This property is read-only.
+     */
+    lastSyncDateTime?: Date | null;
+}
 export type DeviceEventLevel = (typeof DeviceEventLevelObject)[keyof typeof DeviceEventLevelObject];
 /**
  * Device Exchange Access State summary
@@ -146132,6 +146728,10 @@ export interface DeviceManagement extends Entity, Parsable {
      * The list of device enrollment configurations
      */
     deviceEnrollmentConfigurations?: DeviceEnrollmentConfiguration[] | null;
+    /**
+     * The collection of eSIM statuses for managed devices.
+     */
+    deviceESimStatuses?: DeviceESimStatus[] | null;
     /**
      * The list of device health scripts associated with the tenant.
      */
@@ -153848,6 +154448,118 @@ export interface ErrorEscaped extends AdditionalDataHolder, Parsable {
      */
     odataType?: string | null;
 }
+export type ESimDiscoveryState = (typeof ESimDiscoveryStateObject)[keyof typeof ESimDiscoveryStateObject];
+/**
+ * Represents an eSIM profile installed on a managed device.
+ */
+export interface ESimProfile extends AdditionalDataHolder, Parsable {
+    /**
+     * Indicates whether the discovered profile must be enabled automatically after install. Windows only. This property is read-only.
+     */
+    autoEnable?: boolean | null;
+    /**
+     * The version of the carrier settings. This value is available in iOS 12 and later. Apple only. This property is read-only.
+     */
+    carrierSettingsVersion?: string | null;
+    /**
+     * The identifier of the entity (user or policy) that configured the eSIM profile. This property is read-only.
+     */
+    configuredBy?: string | null;
+    /**
+     * Current state of the discovery operation for an eSIM download server.
+     */
+    discoveryState?: ESimDiscoveryState | null;
+    /**
+     * Indicates the detailed error condition for an eSIM profile operation.
+     */
+    downloadErrorDetail?: ESimProfileErrorDetail | null;
+    /**
+     * The name of the download server (SM-DP+ / discovery server). Windows only. This property is read-only.
+     */
+    downloadServerName?: string | null;
+    /**
+     * The eUICC Identifier (EID) of the eSIM card. This property is read-only.
+     */
+    eid?: string | null;
+    /**
+     * The composite inventory entity identifier for this eSIM profile instance. This property is read-only.
+     */
+    entityId?: string | null;
+    /**
+     * Indicates the detailed error condition for an eSIM profile operation.
+     */
+    errorDetail?: ESimProfileErrorDetail | null;
+    /**
+     * The Integrated Circuit Card Identifier (ICCID) of the eSIM profile. This property is read-only.
+     */
+    iccid?: string | null;
+    /**
+     * The device International Mobile Equipment Identity (IMEI) number. This value is available in iOS 12 and later. Apple only. This property is read-only.
+     */
+    imei?: string | null;
+    /**
+     * Indicates whether the eSIM profile is the currently active profile on the device. This property is read-only.
+     */
+    isActive?: boolean | null;
+    /**
+     * Indicates whether the server is a discovery server or if it is used for bulk download. Windows only. This property is read-only.
+     */
+    isDiscoveryServer?: boolean | null;
+    /**
+     * Indicates whether the eSIM profile is currently enabled. This property is read-only.
+     */
+    isEnabled?: boolean | null;
+    /**
+     * The label of this subscription. This value is available in iOS 12 and later. Apple only. This property is read-only.
+     */
+    label?: string | null;
+    /**
+     * The unique identifier for this subscription. This value is available in iOS 12 and later. Apple only. This property is read-only.
+     */
+    labelId?: string | null;
+    /**
+     * The matching identifier used to download the eSIM profile. This property is read-only.
+     */
+    matchingId?: string | null;
+    /**
+     * How many times profile download should be attempted before giving up. Windows only. This property is read-only.
+     */
+    maximumAttempts?: number | null;
+    /**
+     * The device Mobile Equipment Identifier (MEID) number. This value is available in iOS 12 and later. Apple only. This property is read-only.
+     */
+    meid?: string | null;
+    /**
+     * The OdataType property
+     */
+    odataType?: string | null;
+    /**
+     * The raw phone number without punctuation and including country code. This value is available in iOS 12 and later. Apple only. This property is read-only.
+     */
+    phoneNumber?: string | null;
+    /**
+     * The name of the SM-DP+ server for the eSIM profile. This property is read-only.
+     */
+    serverName?: string | null;
+    /**
+     * The description of the slot that contains the SIM representing this subscription. This value is available in iOS 12 and later. Apple only. This property is read-only.
+     */
+    slot?: string | null;
+    /**
+     * Indicates the state of an eSIM profile on a managed device.
+     */
+    state?: ESimProfileState | null;
+    /**
+     * The name of the home carrier network. This value is available in iOS 16 and later. Apple only. This property is read-only.
+     */
+    subscriberCarrierNetwork?: string | null;
+    /**
+     * The Windows eSIM identifier used as part of the composite inventory entity identifier. This property is read-only.
+     */
+    windowsESimId?: string | null;
+}
+export type ESimProfileErrorDetail = (typeof ESimProfileErrorDetailObject)[keyof typeof ESimProfileErrorDetailObject];
+export type ESimProfileState = (typeof ESimProfileStateObject)[keyof typeof ESimProfileStateObject];
 export interface EvaluateLabelJobResponse extends JobResponseBase, Parsable {
     /**
      * The result property
@@ -154798,6 +155510,48 @@ export interface ExternalAuthenticationMethodConfiguration extends Authenticatio
     openIdConnectSetting?: OpenIdConnectSetting | null;
 }
 export type ExternalAuthenticationType = (typeof ExternalAuthenticationTypeObject)[keyof typeof ExternalAuthenticationTypeObject];
+export interface ExternalConfigurationDrift extends ConfigurationDrift, Parsable {
+    /**
+     * The statusDetail property
+     */
+    statusDetail?: string | null;
+    /**
+     * The tenantDisplayName property
+     */
+    tenantDisplayName?: string | null;
+}
+export interface ExternalConfigurationMonitor extends ConfigurationMonitor, Parsable {
+    /**
+     * The configurationTemplateId property
+     */
+    configurationTemplateId?: string | null;
+    /**
+     * The configurationTemplateVersion property
+     */
+    configurationTemplateVersion?: string | null;
+    /**
+     * The monitorId property
+     */
+    monitorId?: string | null;
+    /**
+     * The statusDetail property
+     */
+    statusDetail?: string | null;
+    /**
+     * The tenantDisplayName property
+     */
+    tenantDisplayName?: string | null;
+}
+export interface ExternalConfigurationMonitoringResult extends ConfigurationMonitoringResult, Parsable {
+    /**
+     * The statusDetail property
+     */
+    statusDetail?: string | null;
+    /**
+     * The tenantDisplayName property
+     */
+    tenantDisplayName?: string | null;
+}
 export interface ExternalConnection extends Entity, Parsable {
     /**
      * The configuration property
@@ -155111,6 +155865,20 @@ export interface ExternalTenantMonitors extends AdditionalDataHolder, Parsable {
      * The identifier of the tenant that owns the referenced monitors. The key of this resource. Read-only.
      */
     tenantId?: string | null;
+}
+export interface ExternalTenants extends Entity, Parsable {
+    /**
+     * The configurationDrifts property
+     */
+    configurationDrifts?: ExternalConfigurationDrift[] | null;
+    /**
+     * The configurationMonitoringResults property
+     */
+    configurationMonitoringResults?: ExternalConfigurationMonitoringResult[] | null;
+    /**
+     * The configurationMonitors property
+     */
+    configurationMonitors?: ExternalConfigurationMonitor[] | null;
 }
 export interface ExternalTokenBasedSapIagConnectionInfo extends ConnectionInfo, Parsable {
     /**
@@ -156560,6 +157328,10 @@ export interface GovernanceRelationship extends Entity, Parsable {
      */
     creationDateTime?: Date | null;
     /**
+     * The date and time when the relationship expires, in ISO 8601 format and UTC. When the governed tenant accepts an initial or renewal request with a policy lifetime, the expiration is the acceptance time plus that lifetime. An early renewal replaces the prior expiration; it doesn't add time to it. This value is separate from the governance request's expiration. Nullable; older relationships might not have an expiration date. Read-only.
+     */
+    expirationDateTime?: Date | null;
+    /**
      * The Microsoft Entra tenant ID of the governed tenant. Supports $filter (eq, ne) and $orderBy.
      */
     governedTenantId?: string | null;
@@ -156618,10 +157390,15 @@ export interface GovernanceRequest extends Entity, Parsable {
      */
     requestDateTime?: Date | null;
     /**
+     * The requestType property
+     */
+    requestType?: GovernanceRequestType | null;
+    /**
      * The status property
      */
     status?: RequestStatus | null;
 }
+export type GovernanceRequestType = (typeof GovernanceRequestTypeObject)[keyof typeof GovernanceRequestTypeObject];
 export interface GovernanceResource extends Entity, Parsable {
     /**
      * The display name of the resource.
@@ -157058,7 +157835,7 @@ export interface Group extends DirectoryObject, Parsable {
      */
     description?: string | null;
     /**
-     * Indicates whether other groups can be added as members of this group. The default value is false. When set to true, other groups can't be added as members. You can set this property only for security groups that have isAssignableToRole set to false. The property is read-only for Microsoft 365 groups and groups that have isAssignableToRole set to true. Not nullable. Requires $select to retrieve. Supports $filter (eq). The least privileged permission to read or write this property is Group-NestingSupport.ReadWrite.All.
+     * Indicates whether other groups can be added as members of this group. The default value is false. When set to true, other groups can't be added as members. You can set this property only when you create a security group that has isAssignableToRole set to false. After the group is created, this property is read-only. Not nullable. Requires $select to retrieve. Supports $filter (eq).
      */
     disableNesting?: boolean | null;
     /**
@@ -157293,6 +158070,10 @@ export interface Group extends DirectoryObject, Parsable {
      * The list of SharePoint sites in this group. Access the default site with /sites/root.
      */
     sites?: Site[] | null;
+    /**
+     * The directory objects that the group directly sponsors. Can include applications, service principals, users, and their derived types. Doesn't include objects sponsored separately by group members. Read-only.
+     */
+    sponsorOf?: DirectoryObject[] | null;
     /**
      * The team associated with this group.
      */
@@ -172129,7 +172910,7 @@ export interface MicrosoftTunnelSite extends Entity, Parsable {
 }
 export interface MigrationDetails extends AdditionalDataHolder, Parsable {
     /**
-     * The migratedAtDateTime property
+     * Date and time of the migration, in UTC. The timestamp uses ISO 8601 format. Read-only.
      */
     migratedAtDateTime?: Date | null;
     /**
@@ -172137,7 +172918,7 @@ export interface MigrationDetails extends AdditionalDataHolder, Parsable {
      */
     migrationReason?: ChatMessageMigrationReason | null;
     /**
-     * The migrationSource property
+     * The source of the migration. Read-only.
      */
     migrationSource?: MigrationSource | null;
     /**
@@ -172152,7 +172933,7 @@ export interface MigrationSource extends AdditionalDataHolder, Parsable {
      */
     odataType?: string | null;
     /**
-     * The tenantId property
+     * ID of the tenant that contains the source. Read-only.
      */
     tenantId?: string | null;
 }
@@ -177910,6 +178691,12 @@ export interface PasswordAuthenticationMethod extends AuthenticationMethod, Pars
      */
     password?: string | null;
 }
+export interface PasswordAuthenticationMethodConfiguration extends AuthenticationMethodConfiguration, Parsable {
+    /**
+     * Whether users who are registered only for passwordless authentication methods can change their password through the My Sign-ins portal. The default value is false. Not nullable. Applies tenant-wide, without group-level or password-profile-level targeting. Supported in workforce tenants only.
+     */
+    allowPasswordChangeAfterSecureSignIn?: boolean | null;
+}
 export interface PasswordCredential extends AdditionalDataHolder, Parsable {
     /**
      * Do not use.
@@ -179298,9 +180085,17 @@ export interface PlaceExecutionResult extends AdditionalDataHolder, Parsable {
      */
     odataType?: string | null;
     /**
+     * The operationType property
+     */
+    operationType?: PlaceOperationType | null;
+    /**
      * The succeededPlace property
      */
     succeededPlace?: Place | null;
+    /**
+     * The targetId property
+     */
+    targetId?: string | null;
 }
 export type PlaceFeatureEnablement = (typeof PlaceFeatureEnablementObject)[keyof typeof PlaceFeatureEnablementObject];
 export interface PlaceMode extends AdditionalDataHolder, Parsable {
@@ -179342,6 +180137,7 @@ export interface PlaceOperationProgress extends AdditionalDataHolder, Parsable {
     totalPlaceCount?: number | null;
 }
 export type PlaceOperationStatus = (typeof PlaceOperationStatusObject)[keyof typeof PlaceOperationStatusObject];
+export type PlaceOperationType = (typeof PlaceOperationTypeObject)[keyof typeof PlaceOperationTypeObject];
 export interface PlaceServicePlanInfo extends AdditionalDataHolder, Parsable {
     /**
      * The OdataType property
@@ -186371,6 +187167,10 @@ export interface RelationshipPolicy extends AdditionalDataHolder, Parsable {
      */
     policyId?: string | null;
     /**
+     * The relationship lifetime in whole days captured from the policy template when the snapshot was taken. Nullable. Read-only.
+     */
+    relationshipLifetimeInDays?: number | null;
+    /**
      * The version property
      */
     version?: number | null;
@@ -188723,6 +189523,10 @@ export interface Room extends Parsable, Place {
      */
     isTeamsEnabled?: boolean | null;
     /**
+     * The mode property
+     */
+    mode?: PlaceMode | null;
+    /**
      * A short, friendly name for the room, often used for easier identification or display in UI.
      */
     nickname?: string | null;
@@ -190819,6 +191623,18 @@ export function serializeAccessDriftSummary(writer: SerializationWriter, accessD
     writer.writeObjectValue<DriftCounts>("driftCounts", accessDriftSummary.driftCounts, serializeDriftCounts);
     writer.writeEnumValue<AccessDriftSource>("driftSource", accessDriftSummary.driftSource);
     writer.writeObjectValue<DriftResourceInfo>("resource", accessDriftSummary.resource, serializeDriftResourceInfo);
+}
+/**
+ * Serializes information the current object
+ * @param AccessibleTenant The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeAccessibleTenant(writer: SerializationWriter, accessibleTenant: Partial<AccessibleTenant> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!accessibleTenant || isSerializingDerivedType) { return; }
+    writer.writeStringValue("@odata.type", accessibleTenant.odataType);
+    writer.writeAdditionalData(accessibleTenant.additionalData);
 }
 /**
  * Serializes information the current object
@@ -195908,6 +196724,7 @@ export function serializeAndroidWorkProfileGeneralDeviceConfiguration(writer: Se
     serializeDeviceConfiguration(writer, androidWorkProfileGeneralDeviceConfiguration, isSerializingDerivedType)
     writer.writeCollectionOfPrimitiveValues<string>("allowedGoogleAccountDomains", androidWorkProfileGeneralDeviceConfiguration.allowedGoogleAccountDomains);
     writer.writeBooleanValue("blockUnifiedPasswordForWorkProfile", androidWorkProfileGeneralDeviceConfiguration.blockUnifiedPasswordForWorkProfile);
+    writer.writeBooleanValue("isAppInventoryCollectionEnabled", androidWorkProfileGeneralDeviceConfiguration.isAppInventoryCollectionEnabled);
     writer.writeBooleanValue("passwordBlockFaceUnlock", androidWorkProfileGeneralDeviceConfiguration.passwordBlockFaceUnlock);
     writer.writeBooleanValue("passwordBlockFingerprintUnlock", androidWorkProfileGeneralDeviceConfiguration.passwordBlockFingerprintUnlock);
     writer.writeBooleanValue("passwordBlockIrisUnlock", androidWorkProfileGeneralDeviceConfiguration.passwordBlockIrisUnlock);
@@ -198634,6 +199451,7 @@ export function serializeAuthenticationBehaviors(writer: SerializationWriter, au
     if (!authenticationBehaviors || isSerializingDerivedType) { return; }
     writer.writeBooleanValue("blockAzureADGraphAccess", authenticationBehaviors.blockAzureADGraphAccess);
     writer.writeBooleanValue("coopEnforcement", authenticationBehaviors.coopEnforcement);
+    writer.writeBooleanValue("extendRefreshTokenLifetime", authenticationBehaviors.extendRefreshTokenLifetime);
     writer.writeStringValue("@odata.type", authenticationBehaviors.odataType);
     writer.writeBooleanValue("removeUnverifiedEmailClaim", authenticationBehaviors.removeUnverifiedEmailClaim);
     writer.writeBooleanValue("requireClientServicePrincipal", authenticationBehaviors.requireClientServicePrincipal);
@@ -199011,6 +199829,9 @@ export function serializeAuthenticationMethodConfiguration(writer: Serialization
         break;
         case "#microsoft.graph.microsoftAuthenticatorAuthenticationMethodConfiguration":
             serializeMicrosoftAuthenticatorAuthenticationMethodConfiguration(writer, authenticationMethodConfiguration, true);
+        break;
+        case "#microsoft.graph.passwordAuthenticationMethodConfiguration":
+            serializePasswordAuthenticationMethodConfiguration(writer, authenticationMethodConfiguration, true);
         break;
         case "#microsoft.graph.qrCodePinAuthenticationMethodConfiguration":
             serializeQrCodePinAuthenticationMethodConfiguration(writer, authenticationMethodConfiguration, true);
@@ -202747,6 +203568,7 @@ export function serializeChannel(writer: SerializationWriter, channel: Partial<C
     writer.writeBooleanValue("isArchived", channel.isArchived);
     writer.writeBooleanValue("isFavoriteByDefault", channel.isFavoriteByDefault);
     writer.writeCollectionOfObjectValues<ConversationMember>("joinedUsers", channel.joinedUsers, serializeConversationMember);
+    writer.writeCollectionOfObjectValues<ChannelJoinRequest>("joinRequests", channel.joinRequests, serializeChannelJoinRequest);
     writer.writeEnumValue<ChannelLayoutType>("layoutType", channel.layoutType);
     writer.writeCollectionOfObjectValues<ConversationMember>("members", channel.members, serializeConversationMember);
     writer.writeEnumValue<ChannelMembershipType>("membershipType", channel.membershipType);
@@ -202817,6 +203639,18 @@ export function serializeChannelIdentity(writer: SerializationWriter, channelIde
     writer.writeStringValue("@odata.type", channelIdentity.odataType);
     writer.writeStringValue("teamId", channelIdentity.teamId);
     writer.writeAdditionalData(channelIdentity.additionalData);
+}
+/**
+ * Serializes information the current object
+ * @param ChannelJoinRequest The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeChannelJoinRequest(writer: SerializationWriter, channelJoinRequest: Partial<ChannelJoinRequest> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!channelJoinRequest || isSerializingDerivedType) { return; }
+    serializeEntity(writer, channelJoinRequest, isSerializingDerivedType)
+    writer.writeObjectValue<IdentitySet>("requester", channelJoinRequest.requester, serializeIdentitySet);
 }
 /**
  * Serializes information the current object
@@ -203785,6 +204619,8 @@ export function serializeCloudCertificationAuthority(writer: SerializationWriter
 export function serializeCloudCertificationAuthorityLeafCertificate(writer: SerializationWriter, cloudCertificationAuthorityLeafCertificate: Partial<CloudCertificationAuthorityLeafCertificate> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
     if (!cloudCertificationAuthorityLeafCertificate || isSerializingDerivedType) { return; }
     serializeEntity(writer, cloudCertificationAuthorityLeafCertificate, isSerializingDerivedType)
+    writer.writeEnumValue<CloudCertificationAuthorityCertificateAlgorithm>("certificateAlgorithm", cloudCertificationAuthorityLeafCertificate.certificateAlgorithm);
+    writer.writeEnumValue<CloudCertificationAuthorityCertificateKeySize>("certificateKeySize", cloudCertificationAuthorityLeafCertificate.certificateKeySize);
     writer.writeEnumValue<CloudCertificationAuthorityLeafCertificateStatus>("certificateStatus", cloudCertificationAuthorityLeafCertificate.certificateStatus);
     writer.writeStringValue("certificationAuthorityIssuerUri", cloudCertificationAuthorityLeafCertificate.certificationAuthorityIssuerUri);
     writer.writeNumberValue("certificationAuthorityVersionNumber", cloudCertificationAuthorityLeafCertificate.certificationAuthorityVersionNumber);
@@ -203794,6 +204630,7 @@ export function serializeCloudCertificationAuthorityLeafCertificate(writer: Seri
     writer.writeStringValue("deviceName", cloudCertificationAuthorityLeafCertificate.deviceName);
     writer.writeStringValue("devicePlatform", cloudCertificationAuthorityLeafCertificate.devicePlatform);
     writer.writeCollectionOfPrimitiveValues<string>("extendedKeyUsages", cloudCertificationAuthorityLeafCertificate.extendedKeyUsages);
+    writer.writeEnumValue<CloudCertificationAuthorityHashingAlgorithm>("hashingAlgorithm", cloudCertificationAuthorityLeafCertificate.hashingAlgorithm);
     writer.writeStringValue("issuerId", cloudCertificationAuthorityLeafCertificate.issuerId);
     writer.writeStringValue("issuerName", cloudCertificationAuthorityLeafCertificate.issuerName);
     writer.writeCollectionOfPrimitiveValues<string>("keyUsages", cloudCertificationAuthorityLeafCertificate.keyUsages);
@@ -206566,6 +207403,57 @@ export function serializeConditionalAccessPolicyDetail(writer: SerializationWrit
 }
 /**
  * Serializes information the current object
+ * @param ConditionalAccessPolicyPlan The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeConditionalAccessPolicyPlan(writer: SerializationWriter, conditionalAccessPolicyPlan: Partial<ConditionalAccessPolicyPlan> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!conditionalAccessPolicyPlan || isSerializingDerivedType) { return; }
+    serializePolicyDeletableItem(writer, conditionalAccessPolicyPlan, isSerializingDerivedType)
+    writer.writeDateValue("createdDateTime", conditionalAccessPolicyPlan.createdDateTime);
+    writer.writeStringValue("description", conditionalAccessPolicyPlan.description);
+    writer.writeStringValue("displayName", conditionalAccessPolicyPlan.displayName);
+    writer.writeStringValue("id", conditionalAccessPolicyPlan.id);
+    writer.writeDateValue("modifiedDateTime", conditionalAccessPolicyPlan.modifiedDateTime);
+    writer.writeCollectionOfPrimitiveValues<string>("owners", conditionalAccessPolicyPlan.owners);
+    writer.writeCollectionOfObjectValues<ConditionalAccessPolicyRule>("rules", conditionalAccessPolicyPlan.rules, serializeConditionalAccessPolicyRule);
+    writer.writeObjectValue<ConditionalAccessConditionSet>("sharedConditions", conditionalAccessPolicyPlan.sharedConditions, serializeConditionalAccessConditionSet);
+    writer.writeCollectionOfPrimitiveValues<string>("tags", conditionalAccessPolicyPlan.tags);
+    writer.writeStringValue("templateId", conditionalAccessPolicyPlan.templateId);
+}
+/**
+ * Serializes information the current object
+ * @param ConditionalAccessPolicyRule The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeConditionalAccessPolicyRule(writer: SerializationWriter, conditionalAccessPolicyRule: Partial<ConditionalAccessPolicyRule> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!conditionalAccessPolicyRule || isSerializingDerivedType) { return; }
+    serializeEntity(writer, conditionalAccessPolicyRule, isSerializingDerivedType)
+    writer.writeObjectValue<ConditionalAccessConditionSet>("conditions", conditionalAccessPolicyRule.conditions, serializeConditionalAccessConditionSet);
+    writer.writeObjectValue<ConditionalAccessPolicyRuleControls>("controls", conditionalAccessPolicyRule.controls, serializeConditionalAccessPolicyRuleControls);
+    writer.writeStringValue("description", conditionalAccessPolicyRule.description);
+    writer.writeStringValue("displayName", conditionalAccessPolicyRule.displayName);
+    writer.writeEnumValue<ConditionalAccessPolicyState>("state", conditionalAccessPolicyRule.state);
+}
+/**
+ * Serializes information the current object
+ * @param ConditionalAccessPolicyRuleControls The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeConditionalAccessPolicyRuleControls(writer: SerializationWriter, conditionalAccessPolicyRuleControls: Partial<ConditionalAccessPolicyRuleControls> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!conditionalAccessPolicyRuleControls || isSerializingDerivedType) { return; }
+    writer.writeObjectValue<ConditionalAccessGrantControls>("grantControls", conditionalAccessPolicyRuleControls.grantControls, serializeConditionalAccessGrantControls);
+    writer.writeStringValue("@odata.type", conditionalAccessPolicyRuleControls.odataType);
+    writer.writeObjectValue<ConditionalAccessSessionControls>("sessionControls", conditionalAccessPolicyRuleControls.sessionControls, serializeConditionalAccessSessionControls);
+    writer.writeAdditionalData(conditionalAccessPolicyRuleControls.additionalData);
+}
+/**
+ * Serializes information the current object
  * @param ConditionalAccessRoot The instance to serialize from.
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param writer Serialization writer to use to serialize this model
@@ -206579,6 +207467,7 @@ export function serializeConditionalAccessRoot(writer: SerializationWriter, cond
     writer.writeObjectValue<AuthenticationStrengthRoot>("authenticationStrengths", conditionalAccessRoot.authenticationStrengths, serializeAuthenticationStrengthRoot);
     writer.writeObjectValue<CaPoliciesDeletableRoot>("deletedItems", conditionalAccessRoot.deletedItems, serializeCaPoliciesDeletableRoot);
     writer.writeCollectionOfObjectValues<NamedLocation>("namedLocations", conditionalAccessRoot.namedLocations, serializeNamedLocation);
+    writer.writeCollectionOfObjectValues<ConditionalAccessPolicyPlan>("plans", conditionalAccessRoot.plans, serializeConditionalAccessPolicyPlan);
     writer.writeCollectionOfObjectValues<ConditionalAccessPolicy>("policies", conditionalAccessRoot.policies, serializeConditionalAccessPolicy);
     writer.writeObjectValue<ConditionalAccessSettings>("settings", conditionalAccessRoot.settings, serializeConditionalAccessSettings);
     writer.writeCollectionOfObjectValues<ConditionalAccessTemplate>("templates", conditionalAccessRoot.templates, serializeConditionalAccessTemplate);
@@ -206756,6 +207645,11 @@ export function serializeConfigurationDrift(writer: SerializationWriter, configu
     serializeEntity(writer, configurationDrift, isSerializingDerivedType)
     writer.writeObjectValue<OpenComplexDictionaryType>("resourceInstanceIdentifier", configurationDrift.resourceInstanceIdentifier, serializeOpenComplexDictionaryType);
     writer.writeEnumValue<DriftStatus>("status", configurationDrift.status);
+    switch (configurationDrift.odataType) {
+        case "#microsoft.graph.externalConfigurationDrift":
+            serializeExternalConfigurationDrift(writer, configurationDrift, true);
+        break;
+    }
 }
 /**
  * Serializes information the current object
@@ -206773,6 +207667,7 @@ export function serializeConfigurationManagement(writer: SerializationWriter, co
     writer.writeCollectionOfObjectValues<ConfigurationSnapshotJob>("configurationSnapshotJobs", configurationManagement.configurationSnapshotJobs, serializeConfigurationSnapshotJob);
     writer.writeCollectionOfObjectValues<ConfigurationBaseline>("configurationSnapshots", configurationManagement.configurationSnapshots, serializeConfigurationBaseline);
     writer.writeCollectionOfObjectValues<ConfigurationTemplate>("configurationTemplates", configurationManagement.configurationTemplates, serializeConfigurationTemplate);
+    writer.writeObjectValue<ExternalTenants>("externalTenants", configurationManagement.externalTenants, serializeExternalTenants);
 }
 /**
  * Serializes information the current object
@@ -206870,6 +207765,11 @@ export function serializeConfigurationMonitor(writer: SerializationWriter, confi
     writer.writeEnumValue<MonitorStatus>("status", configurationMonitor.status);
     writer.writeObjectValue<ConfigurationTemplateVersion>("template", configurationMonitor.template, serializeConfigurationTemplateVersion);
     writer.writeStringValue("templateOwnerTenantId", configurationMonitor.templateOwnerTenantId);
+    switch (configurationMonitor.odataType) {
+        case "#microsoft.graph.externalConfigurationMonitor":
+            serializeExternalConfigurationMonitor(writer, configurationMonitor, true);
+        break;
+    }
 }
 /**
  * Serializes information the current object
@@ -206882,6 +207782,11 @@ export function serializeConfigurationMonitoringResult(writer: SerializationWrit
     if (!configurationMonitoringResult || isSerializingDerivedType) { return; }
     serializeEntity(writer, configurationMonitoringResult, isSerializingDerivedType)
     writer.writeEnumValue<MonitorRunStatus>("runStatus", configurationMonitoringResult.runStatus);
+    switch (configurationMonitoringResult.odataType) {
+        case "#microsoft.graph.externalConfigurationMonitoringResult":
+            serializeExternalConfigurationMonitoringResult(writer, configurationMonitoringResult, true);
+        break;
+    }
 }
 /**
  * Serializes information the current object
@@ -210627,6 +211532,18 @@ export function serializeDelegatedAdminCustomer(writer: SerializationWriter, del
 }
 /**
  * Serializes information the current object
+ * @param DelegatedAdminCustomerViewpoint The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeDelegatedAdminCustomerViewpoint(writer: SerializationWriter, delegatedAdminCustomerViewpoint: Partial<DelegatedAdminCustomerViewpoint> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!delegatedAdminCustomerViewpoint || isSerializingDerivedType) { return; }
+    writer.writeStringValue("@odata.type", delegatedAdminCustomerViewpoint.odataType);
+    writer.writeAdditionalData(delegatedAdminCustomerViewpoint.additionalData);
+}
+/**
+ * Serializes information the current object
  * @param DelegatedAdministrationRoleAssignment The instance to serialize from.
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param writer Serialization writer to use to serialize this model
@@ -212894,6 +213811,18 @@ export function serializeDeviceEnrollmentWindowsHelloForBusinessConfiguration(wr
 }
 /**
  * Serializes information the current object
+ * @param DeviceESimStatus The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeDeviceESimStatus(writer: SerializationWriter, deviceESimStatus: Partial<DeviceESimStatus> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!deviceESimStatus || isSerializingDerivedType) { return; }
+    serializeEntity(writer, deviceESimStatus, isSerializingDerivedType)
+    writer.writeCollectionOfObjectValues<ESimProfile>("eSimProfiles", deviceESimStatus.eSimProfiles, serializeESimProfile);
+}
+/**
+ * Serializes information the current object
  * @param DeviceExchangeAccessStateSummary The instance to serialize from.
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param writer Serialization writer to use to serialize this model
@@ -213403,6 +214332,7 @@ export function serializeDeviceManagement(writer: SerializationWriter, deviceMan
     writer.writeObjectValue<DeviceConfigurationUserStateSummary>("deviceConfigurationUserStateSummaries", deviceManagement.deviceConfigurationUserStateSummaries, serializeDeviceConfigurationUserStateSummary);
     writer.writeCollectionOfObjectValues<DeviceCustomAttributeShellScript>("deviceCustomAttributeShellScripts", deviceManagement.deviceCustomAttributeShellScripts, serializeDeviceCustomAttributeShellScript);
     writer.writeCollectionOfObjectValues<DeviceEnrollmentConfiguration>("deviceEnrollmentConfigurations", deviceManagement.deviceEnrollmentConfigurations, serializeDeviceEnrollmentConfiguration);
+    writer.writeCollectionOfObjectValues<DeviceESimStatus>("deviceESimStatuses", deviceManagement.deviceESimStatuses, serializeDeviceESimStatus);
     writer.writeCollectionOfObjectValues<DeviceHealthScript>("deviceHealthScripts", deviceManagement.deviceHealthScripts, serializeDeviceHealthScript);
     writer.writeCollectionOfObjectValues<DeviceManagementPartner>("deviceManagementPartners", deviceManagement.deviceManagementPartners, serializeDeviceManagementPartner);
     writer.writeCollectionOfObjectValues<DeviceManagementScript>("deviceManagementScripts", deviceManagement.deviceManagementScripts, serializeDeviceManagementScript);
@@ -220624,6 +221554,9 @@ export function serializeEntity(writer: SerializationWriter, entity: Partial<Ent
         case "#microsoft.graph.channel":
             serializeChannel(writer, entity, true);
         break;
+        case "#microsoft.graph.channelJoinRequest":
+            serializeChannelJoinRequest(writer, entity, true);
+        break;
         case "#microsoft.graph.chat":
             serializeChat(writer, entity, true);
         break;
@@ -220860,6 +221793,9 @@ export function serializeEntity(writer: SerializationWriter, entity: Partial<Ent
         break;
         case "#microsoft.graph.complianceManagementPartner":
             serializeComplianceManagementPartner(writer, entity, true);
+        break;
+        case "#microsoft.graph.conditionalAccessPolicyRule":
+            serializeConditionalAccessPolicyRule(writer, entity, true);
         break;
         case "#microsoft.graph.conditionalAccessRoot":
             serializeConditionalAccessRoot(writer, entity, true);
@@ -221361,6 +222297,9 @@ export function serializeEntity(writer: SerializationWriter, entity: Partial<Ent
         break;
         case "#microsoft.graph.deviceEnrollmentWindowsHelloForBusinessConfiguration":
             serializeDeviceEnrollmentWindowsHelloForBusinessConfiguration(writer, entity, true);
+        break;
+        case "#microsoft.graph.deviceESimStatus":
+            serializeDeviceESimStatus(writer, entity, true);
         break;
         case "#microsoft.graph.deviceHealthScript":
             serializeDeviceHealthScript(writer, entity, true);
@@ -222070,6 +223009,15 @@ export function serializeEntity(writer: SerializationWriter, entity: Partial<Ent
         case "#microsoft.graph.externalAuthenticationMethodConfiguration":
             serializeExternalAuthenticationMethodConfiguration(writer, entity, true);
         break;
+        case "#microsoft.graph.externalConfigurationDrift":
+            serializeExternalConfigurationDrift(writer, entity, true);
+        break;
+        case "#microsoft.graph.externalConfigurationMonitor":
+            serializeExternalConfigurationMonitor(writer, entity, true);
+        break;
+        case "#microsoft.graph.externalConfigurationMonitoringResult":
+            serializeExternalConfigurationMonitoringResult(writer, entity, true);
+        break;
         case "#microsoft.graph.externalConnection":
             serializeExternalConnection(writer, entity, true);
         break;
@@ -222132,6 +223080,9 @@ export function serializeEntity(writer: SerializationWriter, entity: Partial<Ent
         break;
         case "#microsoft.graph.externalProfile":
             serializeExternalProfile(writer, entity, true);
+        break;
+        case "#microsoft.graph.externalTenants":
+            serializeExternalTenants(writer, entity, true);
         break;
         case "#microsoft.graph.externalUserProfile":
             serializeExternalUserProfile(writer, entity, true);
@@ -224089,6 +225040,9 @@ export function serializeEntity(writer: SerializationWriter, entity: Partial<Ent
         case "#microsoft.graph.passwordAuthenticationMethod":
             serializePasswordAuthenticationMethod(writer, entity, true);
         break;
+        case "#microsoft.graph.passwordAuthenticationMethodConfiguration":
+            serializePasswordAuthenticationMethodConfiguration(writer, entity, true);
+        break;
         case "#microsoft.graph.passwordlessMicrosoftAuthenticatorAuthenticationMethod":
             serializePasswordlessMicrosoftAuthenticatorAuthenticationMethod(writer, entity, true);
         break;
@@ -224817,6 +225771,9 @@ export function serializeEntity(writer: SerializationWriter, entity: Partial<Ent
         break;
         case "#microsoft.graph.security.autoAuditingConfiguration":
             serializeAutoAuditingConfiguration(writer, entity, true);
+        break;
+        case "#microsoft.graph.security.automationRoot":
+            serializeAutomationRoot(writer, entity, true);
         break;
         case "#microsoft.graph.security.case":
             Id60b513ace83dc6184ded7ebb308acd3539d57251448d783686c47abedca6302(writer, entity, true);
@@ -225684,6 +226641,9 @@ export function serializeEntity(writer: SerializationWriter, entity: Partial<Ent
         break;
         case "#microsoft.graph.teamInfo":
             serializeTeamInfo(writer, entity, true);
+        break;
+        case "#microsoft.graph.teamJoinRequest":
+            serializeTeamJoinRequest(writer, entity, true);
         break;
         case "#microsoft.graph.teamsAdministration.numberAssignment":
             serializeNumberAssignment(writer, entity, true);
@@ -227234,6 +228194,41 @@ export function serializeErrorEscaped(writer: SerializationWriter, errorEscaped:
 }
 /**
  * Serializes information the current object
+ * @param ESimProfile The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeESimProfile(writer: SerializationWriter, eSimProfile: Partial<ESimProfile> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!eSimProfile || isSerializingDerivedType) { return; }
+    writer.writeBooleanValue("autoEnable", eSimProfile.autoEnable);
+    writer.writeStringValue("carrierSettingsVersion", eSimProfile.carrierSettingsVersion);
+    writer.writeStringValue("configuredBy", eSimProfile.configuredBy);
+    writer.writeEnumValue<ESimDiscoveryState>("discoveryState", eSimProfile.discoveryState);
+    writer.writeEnumValue<ESimProfileErrorDetail>("downloadErrorDetail", eSimProfile.downloadErrorDetail);
+    writer.writeStringValue("downloadServerName", eSimProfile.downloadServerName);
+    writer.writeStringValue("eid", eSimProfile.eid);
+    writer.writeEnumValue<ESimProfileErrorDetail>("errorDetail", eSimProfile.errorDetail);
+    writer.writeStringValue("iccid", eSimProfile.iccid);
+    writer.writeStringValue("imei", eSimProfile.imei);
+    writer.writeBooleanValue("isActive", eSimProfile.isActive);
+    writer.writeBooleanValue("isDiscoveryServer", eSimProfile.isDiscoveryServer);
+    writer.writeBooleanValue("isEnabled", eSimProfile.isEnabled);
+    writer.writeStringValue("label", eSimProfile.label);
+    writer.writeStringValue("labelId", eSimProfile.labelId);
+    writer.writeStringValue("matchingId", eSimProfile.matchingId);
+    writer.writeNumberValue("maximumAttempts", eSimProfile.maximumAttempts);
+    writer.writeStringValue("meid", eSimProfile.meid);
+    writer.writeStringValue("@odata.type", eSimProfile.odataType);
+    writer.writeStringValue("phoneNumber", eSimProfile.phoneNumber);
+    writer.writeStringValue("serverName", eSimProfile.serverName);
+    writer.writeStringValue("slot", eSimProfile.slot);
+    writer.writeEnumValue<ESimProfileState>("state", eSimProfile.state);
+    writer.writeStringValue("subscriberCarrierNetwork", eSimProfile.subscriberCarrierNetwork);
+    writer.writeAdditionalData(eSimProfile.additionalData);
+}
+/**
+ * Serializes information the current object
  * @param EvaluateLabelJobResponse The instance to serialize from.
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param writer Serialization writer to use to serialize this model
@@ -228064,6 +229059,41 @@ export function serializeExternalAuthenticationMethodConfiguration(writer: Seria
 }
 /**
  * Serializes information the current object
+ * @param ExternalConfigurationDrift The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeExternalConfigurationDrift(writer: SerializationWriter, externalConfigurationDrift: Partial<ExternalConfigurationDrift> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!externalConfigurationDrift || isSerializingDerivedType) { return; }
+    serializeConfigurationDrift(writer, externalConfigurationDrift, isSerializingDerivedType)
+}
+/**
+ * Serializes information the current object
+ * @param ExternalConfigurationMonitor The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeExternalConfigurationMonitor(writer: SerializationWriter, externalConfigurationMonitor: Partial<ExternalConfigurationMonitor> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!externalConfigurationMonitor || isSerializingDerivedType) { return; }
+    serializeConfigurationMonitor(writer, externalConfigurationMonitor, isSerializingDerivedType)
+    writer.writeStringValue("configurationTemplateId", externalConfigurationMonitor.configurationTemplateId);
+    writer.writeStringValue("configurationTemplateVersion", externalConfigurationMonitor.configurationTemplateVersion);
+}
+/**
+ * Serializes information the current object
+ * @param ExternalConfigurationMonitoringResult The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeExternalConfigurationMonitoringResult(writer: SerializationWriter, externalConfigurationMonitoringResult: Partial<ExternalConfigurationMonitoringResult> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!externalConfigurationMonitoringResult || isSerializingDerivedType) { return; }
+    serializeConfigurationMonitoringResult(writer, externalConfigurationMonitoringResult, isSerializingDerivedType)
+}
+/**
+ * Serializes information the current object
  * @param ExternalConnection The instance to serialize from.
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param writer Serialization writer to use to serialize this model
@@ -228355,6 +229385,20 @@ export function serializeExternalTenantMonitors(writer: SerializationWriter, ext
     writer.writeStringValue("@odata.type", externalTenantMonitors.odataType);
     writer.writeStringValue("tenantId", externalTenantMonitors.tenantId);
     writer.writeAdditionalData(externalTenantMonitors.additionalData);
+}
+/**
+ * Serializes information the current object
+ * @param ExternalTenants The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeExternalTenants(writer: SerializationWriter, externalTenants: Partial<ExternalTenants> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!externalTenants || isSerializingDerivedType) { return; }
+    serializeEntity(writer, externalTenants, isSerializingDerivedType)
+    writer.writeCollectionOfObjectValues<ExternalConfigurationDrift>("configurationDrifts", externalTenants.configurationDrifts, serializeExternalConfigurationDrift);
+    writer.writeCollectionOfObjectValues<ExternalConfigurationMonitoringResult>("configurationMonitoringResults", externalTenants.configurationMonitoringResults, serializeExternalConfigurationMonitoringResult);
+    writer.writeCollectionOfObjectValues<ExternalConfigurationMonitor>("configurationMonitors", externalTenants.configurationMonitors, serializeExternalConfigurationMonitor);
 }
 /**
  * Serializes information the current object
@@ -229866,6 +230910,7 @@ export function serializeGovernanceRequest(writer: SerializationWriter, governan
     writer.writeStringValue("governingTenantName", governanceRequest.governingTenantName);
     writer.writeObjectValue<RelationshipPolicy>("policySnapshot", governanceRequest.policySnapshot, serializeRelationshipPolicy);
     writer.writeDateValue("requestDateTime", governanceRequest.requestDateTime);
+    writer.writeEnumValue<GovernanceRequestType>("requestType", governanceRequest.requestType);
     writer.writeEnumValue<RequestStatus>("status", governanceRequest.status);
 }
 /**
@@ -230190,6 +231235,7 @@ export function serializeGroup(writer: SerializationWriter, group: Partial<Group
     writer.writeCollectionOfObjectValues<ServiceProvisioningError>("serviceProvisioningErrors", group.serviceProvisioningErrors, serializeServiceProvisioningError);
     writer.writeCollectionOfObjectValues<DirectorySetting>("settings", group.settings, serializeDirectorySetting);
     writer.writeCollectionOfObjectValues<Site>("sites", group.sites, serializeSite);
+    writer.writeCollectionOfObjectValues<DirectoryObject>("sponsorOf", group.sponsorOf, serializeDirectoryObject);
     writer.writeObjectValue<Team>("team", group.team, serializeTeam);
     writer.writeStringValue("theme", group.theme);
     writer.writeCollectionOfObjectValues<ConversationThread>("threads", group.threads, serializeConversationThread);
@@ -244939,6 +245985,18 @@ export function serializePasswordAuthenticationMethod(writer: SerializationWrite
 /**
  * Serializes information the current object
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param PasswordAuthenticationMethodConfiguration The instance to serialize from.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializePasswordAuthenticationMethodConfiguration(writer: SerializationWriter, passwordAuthenticationMethodConfiguration: Partial<PasswordAuthenticationMethodConfiguration> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!passwordAuthenticationMethodConfiguration || isSerializingDerivedType) { return; }
+    serializeAuthenticationMethodConfiguration(writer, passwordAuthenticationMethodConfiguration, isSerializingDerivedType)
+    writer.writeBooleanValue("allowPasswordChangeAfterSecureSignIn", passwordAuthenticationMethodConfiguration.allowPasswordChangeAfterSecureSignIn);
+}
+/**
+ * Serializes information the current object
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param PasswordCredential The instance to serialize from.
  * @param writer Serialization writer to use to serialize this model
  */
@@ -247605,6 +248663,9 @@ export function serializePolicyDeletableItem(writer: SerializationWriter, policy
         break;
         case "#microsoft.graph.conditionalAccessPolicy":
             serializeConditionalAccessPolicy(writer, policyDeletableItem, true);
+        break;
+        case "#microsoft.graph.conditionalAccessPolicyPlan":
+            serializeConditionalAccessPolicyPlan(writer, policyDeletableItem, true);
         break;
         case "#microsoft.graph.countryNamedLocation":
             serializeCountryNamedLocation(writer, policyDeletableItem, true);
@@ -252947,6 +254008,7 @@ export function serializeRoom(writer: SerializationWriter, room: Partial<Room> |
     writer.writeStringValue("floorLabel", room.floorLabel);
     writer.writeNumberValue("floorNumber", room.floorNumber);
     writer.writeBooleanValue("isTeamsEnabled", room.isTeamsEnabled);
+    writer.writeObjectValue<PlaceMode>("mode", room.mode, serializePlaceMode);
     writer.writeStringValue("nickname", room.nickname);
     writer.writeEnumValue<PlaceFeatureEnablement>("teamsEnabledState", room.teamsEnabledState);
     writer.writeStringValue("videoDeviceName", room.videoDeviceName);
@@ -255876,6 +256938,10 @@ export function serializeSharingLink(writer: SerializationWriter, sharingLink: P
     if (!sharingLink || isSerializingDerivedType) { return; }
     writer.writeObjectValue<Identity>("application", sharingLink.application, serializeIdentity);
     writer.writeStringValue("configuratorUrl", sharingLink.configuratorUrl);
+    writer.writeObjectValue<SharePointIdentitySet>("createdBy", sharingLink.createdBy, serializeSharePointIdentitySet);
+    writer.writeDateValue("createdDateTime", sharingLink.createdDateTime);
+    writer.writeObjectValue<SharePointIdentitySet>("lastModifiedBy", sharingLink.lastModifiedBy, serializeSharePointIdentitySet);
+    writer.writeDateValue("lastModifiedDateTime", sharingLink.lastModifiedDateTime);
     writer.writeStringValue("@odata.type", sharingLink.odataType);
     writer.writeBooleanValue("preventsDownload", sharingLink.preventsDownload);
     writer.writeStringValue("scope", sharingLink.scope);
@@ -258574,6 +259640,7 @@ export function serializeTeam(writer: SerializationWriter, team: Partial<Team> |
     writer.writeStringValue("internalId", team.internalId);
     writer.writeBooleanValue("isArchived", team.isArchived);
     writer.writeBooleanValue("isMembershipLimitedToOwners", team.isMembershipLimitedToOwners);
+    writer.writeCollectionOfObjectValues<TeamJoinRequest>("joinRequests", team.joinRequests, serializeTeamJoinRequest);
     writer.writeCollectionOfObjectValues<ConversationMember>("members", team.members, serializeConversationMember);
     writer.writeObjectValue<TeamMemberSettings>("memberSettings", team.memberSettings, serializeTeamMemberSettings);
     writer.writeObjectValue<TeamMessagingSettings>("messagingSettings", team.messagingSettings, serializeTeamMessagingSettings);
@@ -258724,6 +259791,19 @@ export function serializeTeamJoiningEnabledEventMessageDetail(writer: Serializat
     serializeEventMessageDetail(writer, teamJoiningEnabledEventMessageDetail, isSerializingDerivedType)
     writer.writeObjectValue<IdentitySet>("initiator", teamJoiningEnabledEventMessageDetail.initiator, serializeIdentitySet);
     writer.writeStringValue("teamId", teamJoiningEnabledEventMessageDetail.teamId);
+}
+/**
+ * Serializes information the current object
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param TeamJoinRequest The instance to serialize from.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeTeamJoinRequest(writer: SerializationWriter, teamJoinRequest: Partial<TeamJoinRequest> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!teamJoinRequest || isSerializingDerivedType) { return; }
+    serializeEntity(writer, teamJoinRequest, isSerializingDerivedType)
+    writer.writeObjectValue<IdentitySet>("requester", teamJoinRequest.requester, serializeIdentitySet);
+    writer.writeCollectionOfObjectValues<IdentitySet>("sponsors", teamJoinRequest.sponsors, serializeIdentitySet);
 }
 /**
  * Serializes information the current object
@@ -260073,6 +261153,7 @@ export function serializeTenantGovernancePolicyTemplate(writer: SerializationWri
     writer.writeBooleanValue("governedTenantCanTerminate", tenantGovernancePolicyTemplate.governedTenantCanTerminate);
     writer.writeDateValue("lastModifiedDateTime", tenantGovernancePolicyTemplate.lastModifiedDateTime);
     writer.writeCollectionOfObjectValues<MultiTenantApplicationsToProvision>("multiTenantApplicationsToProvision", tenantGovernancePolicyTemplate.multiTenantApplicationsToProvision, serializeMultiTenantApplicationsToProvision);
+    writer.writeNumberValue("relationshipLifetimeInDays", tenantGovernancePolicyTemplate.relationshipLifetimeInDays);
     writer.writeStringValue("version", tenantGovernancePolicyTemplate.version);
 }
 /**
@@ -262333,6 +263414,7 @@ export function serializeUser(writer: SerializationWriter, user: Partial<User> |
     if (!user || isSerializingDerivedType) { return; }
     serializeDirectoryObject(writer, user, isSerializingDerivedType)
     writer.writeStringValue("aboutMe", user.aboutMe);
+    writer.writeCollectionOfObjectValues<AccessibleTenant>("accessibleTenants", user.accessibleTenants, serializeAccessibleTenant);
     writer.writeBooleanValue("accountEnabled", user.accountEnabled);
     writer.writeCollectionOfObjectValues<UserActivity>("activities", user.activities, serializeUserActivity);
     writer.writeCollectionOfObjectValues<AdhocCall>("adhocCalls", user.adhocCalls, serializeAdhocCall);
@@ -269936,6 +271018,8 @@ export function serializeWinGetApp(writer: SerializationWriter, winGetApp: Parti
     writer.writeObjectValue<WinGetAppInstallExperience>("installExperience", winGetApp.installExperience, serializeWinGetAppInstallExperience);
     writer.writeStringValue("manifestHash", winGetApp.manifestHash);
     writer.writeStringValue("packageIdentifier", winGetApp.packageIdentifier);
+    writer.writeStringValue("repositoryDetail", winGetApp.repositoryDetail);
+    writer.writeEnumValue<WinGetRepositoryType>("repositoryType", winGetApp.repositoryType);
 }
 /**
  * Serializes information the current object
@@ -273347,6 +274431,22 @@ export interface SharingLink extends AdditionalDataHolder, Parsable {
      * The configuratorUrl property
      */
     configuratorUrl?: string | null;
+    /**
+     * The createdBy property
+     */
+    createdBy?: SharePointIdentitySet | null;
+    /**
+     * The createdDateTime property
+     */
+    createdDateTime?: Date | null;
+    /**
+     * The lastModifiedBy property
+     */
+    lastModifiedBy?: SharePointIdentitySet | null;
+    /**
+     * The lastModifiedDateTime property
+     */
+    lastModifiedDateTime?: Date | null;
     /**
      * The OdataType property
      */
@@ -276798,6 +277898,10 @@ export interface Team extends Entity, Parsable {
      */
     isMembershipLimitedToOwners?: boolean | null;
     /**
+     * The joinRequests property
+     */
+    joinRequests?: TeamJoinRequest[] | null;
+    /**
      * Members and owners of the team.
      */
     members?: ConversationMember[] | null;
@@ -276987,6 +278091,16 @@ export interface TeamJoiningEnabledEventMessageDetail extends EventMessageDetail
      * Unique identifier of the team.
      */
     teamId?: string | null;
+}
+export interface TeamJoinRequest extends Entity, Parsable {
+    /**
+     * The requester property
+     */
+    requester?: IdentitySet | null;
+    /**
+     * The sponsors property
+     */
+    sponsors?: IdentitySet[] | null;
 }
 export interface TeamMemberSettings extends AdditionalDataHolder, Parsable {
     /**
@@ -278725,6 +279839,10 @@ export interface TenantGovernancePolicyTemplate extends Entity, Parsable {
      * A collection of multi-tenant applications to be provisioned in the governed tenant when the governance relationship is established.
      */
     multiTenantApplicationsToProvision?: MultiTenantApplicationsToProvision[] | null;
+    /**
+     * The relationship lifetime in whole days, from 1 through 730, inclusive. Nullable.
+     */
+    relationshipLifetimeInDays?: number | null;
     /**
      * The version of the policy template. Version count increased by 1 when updated. Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
      */
@@ -281590,6 +282708,10 @@ export interface User extends DirectoryObject, Parsable {
      */
     aboutMe?: string | null;
     /**
+     * The accessibleTenants property
+     */
+    accessibleTenants?: AccessibleTenant[] | null;
+    /**
      * true if the account is enabled; otherwise, false. This property is required when creating the object. Supports $filter (eq, ne, not, and in). This property is subject to sensitive action restrictions; only specific privileged administrator roles can update it.
      */
     accountEnabled?: boolean | null;
@@ -281698,7 +282820,7 @@ export interface User extends DirectoryObject, Parsable {
      */
     cloudRealtimeCommunicationInfo?: CloudRealtimeCommunicationInfo | null;
     /**
-     * The user's communications settings on Teams.
+     * The user's communications settings on Teams. The userCloudCommunication resource is deprecated and will stop returning data on December 31, 2026. For administrative scenarios, use Get-CsUserCallingSettings to view delegates and delegators instead.
      */
     communications?: UserCloudCommunication | null;
     /**
@@ -282202,7 +283324,7 @@ export interface User extends DirectoryObject, Parsable {
      */
     solutions?: UserSolutionRoot | null;
     /**
-     * Directory objects that this user sponsors, such as guest users, agent users, agent blueprints, agent blueprint principals, and agent identities. If the user is a member of a group that's a sponsor, the objects sponsored by that group are also included. Read-only. Nullable. Supports $filter, $count, $select, $expand, $top, and $skip.
+     * Directory objects that this user sponsors, such as guest users, agent users, agent blueprints, agent blueprint principals, and agent identities. If the user is a member of a group that's a sponsor, the objects sponsored by that group are also included. Read-only. Nullable. Supports $filter, $count, $select, $expand, and $top.
      */
     sponsorOf?: DirectoryObject[] | null;
     /**
@@ -284624,6 +285746,10 @@ export interface UserPFXCertificate extends Entity, Parsable {
      */
     intendedPurpose?: UserPfxIntendedPurpose | null;
     /**
+     * Public key algorithm inferred from the imported PFX certificate. Existing records default to unknown until evaluated by the service.
+     */
+    keyAlgorithm?: UserPfxCertificateKeyAlgorithm | null;
+    /**
      * Name of the key (within the provider) used to encrypt the blob.
      */
     keyName?: string | null;
@@ -284652,6 +285778,7 @@ export interface UserPFXCertificate extends Entity, Parsable {
      */
     userPrincipalName?: string | null;
 }
+export type UserPfxCertificateKeyAlgorithm = (typeof UserPfxCertificateKeyAlgorithmObject)[keyof typeof UserPfxCertificateKeyAlgorithmObject];
 export type UserPfxIntendedPurpose = (typeof UserPfxIntendedPurposeObject)[keyof typeof UserPfxIntendedPurposeObject];
 export type UserPfxPaddingScheme = (typeof UserPfxPaddingSchemeObject)[keyof typeof UserPfxPaddingSchemeObject];
 export interface UserPrint extends AdditionalDataHolder, Parsable {
@@ -295144,6 +296271,14 @@ export interface WinGetApp extends MobileApp, Parsable {
      * The PackageIdentifier from the WinGet source repository REST API. This also maps to the Id when using the WinGet client command line application. Required at creation time, cannot be modified on existing objects.
      */
     packageIdentifier?: string | null;
+    /**
+     * Additional repository-specific information interpreted according to repositoryType. For microsoftStore, this is a two-character market code, such as US. For windowsPackageManagerCommunity, this property is not used and is null.
+     */
+    repositoryDetail?: string | null;
+    /**
+     * The source repository type for a WinGet app.
+     */
+    repositoryType?: WinGetRepositoryType | null;
 }
 /**
  * Contains properties used to assign a WinGet app to a group.
@@ -295214,6 +296349,7 @@ export interface WinGetAppRestartSettings extends AdditionalDataHolder, Parsable
      */
     restartNotificationSnoozeDurationInMinutes?: number | null;
 }
+export type WinGetRepositoryType = (typeof WinGetRepositoryTypeObject)[keyof typeof WinGetRepositoryTypeObject];
 export type WiredNetworkAuthenticationMethod = (typeof WiredNetworkAuthenticationMethodObject)[keyof typeof WiredNetworkAuthenticationMethodObject];
 export type WiredNetworkAuthenticationType = (typeof WiredNetworkAuthenticationTypeObject)[keyof typeof WiredNetworkAuthenticationTypeObject];
 export type WiredNetworkInterface = (typeof WiredNetworkInterfaceObject)[keyof typeof WiredNetworkInterfaceObject];
@@ -298659,6 +299795,12 @@ export const AssociatedAssignmentPayloadTypeObject = {
     Win32app: "win32app",
     /** Indicates that this filter is associated with a configuration or compliance policy on Device Configuration v2 Infrastructure payload type */
     DeviceManagmentConfigurationAndCompliancePolicy: "deviceManagmentConfigurationAndCompliancePolicy",
+    /** Indicates that this filter is associated with a deployment plan payload type */
+    DeploymentPlan: "deploymentPlan",
+    /** Indicates that this filter is associated with a deployment payload type */
+    Deployment: "deployment",
+    /** Evolvable enumeration sentinel value. Do not use. */
+    UnknownFutureValue: "unknownFutureValue",
 } as const;
 export const AttackSimulationOperationTypeObject = {
     CreateSimualation: "createSimualation",
@@ -299680,6 +300822,12 @@ export const CloudAppSecuritySessionControlTypeObject = {
     McasConfigured: "mcasConfigured",
     MonitorOnly: "monitorOnly",
     BlockDownloads: "blockDownloads",
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
+export const CloudCertificationAuthorityCertificateAlgorithmObject = {
+    Unknown: "unknown",
+    Rsa: "rsa",
+    Ecc: "ecc",
     UnknownFutureValue: "unknownFutureValue",
 } as const;
 /**
@@ -303679,6 +304827,115 @@ export const ErrorCorrectionLevelObject = {
     H: "h",
     UnknownFutureValue: "unknownFutureValue",
 } as const;
+/**
+ * Current state of the discovery operation for an eSIM download server.
+ */
+export const ESimDiscoveryStateObject = {
+    /** Unknown state. */
+    Unknown: "unknown",
+    /** The discovery operation has been requested. */
+    Requested: "requested",
+    /** The discovery operation is executing. */
+    Executing: "executing",
+    /** The discovery operation has completed successfully. */
+    Completed: "completed",
+    /** The discovery operation has failed. */
+    Failed: "failed",
+    /** Evolvable enumeration sentinel value. Do not use. */
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
+/**
+ * Indicates the detailed error condition for an eSIM profile operation.
+ */
+export const ESimProfileErrorDetailObject = {
+    /** No error. */
+    None: "none",
+    /** The eSIM card encountered a general failure. */
+    CardGeneralFailure: "cardGeneralFailure",
+    /** The confirmation code provided was incorrect. */
+    ConfirmationCodeIncorrect: "confirmationCodeIncorrect",
+    /** The confirmation code was missing. */
+    ConfirmationCodeMissing: "confirmationCodeMissing",
+    /** The maximum number of retries for the confirmation code was exceeded. */
+    ConfirmationCodeMaxRetriesExceeded: "confirmationCodeMaxRetriesExceeded",
+    /** The operation is forbidden by policy. */
+    ForbiddenByPolicy: "forbiddenByPolicy",
+    /** The matching ID provided was invalid. */
+    InvalidMatchingId: "invalidMatchingId",
+    /** No eligible eSIM profile was found for this device. */
+    NoEligibleProfileForThisDevice: "noEligibleProfileForThisDevice",
+    /** There was not enough space on the eSIM card. */
+    NotEnoughSpaceOnCard: "notEnoughSpaceOnCard",
+    /** The operation was aborted. */
+    OperationAborted: "operationAborted",
+    /** The eSIM profile EID did not match the device. */
+    ProfileEidMismatch: "profileEidMismatch",
+    /** The eSIM profile is not available for a new binding. */
+    ProfileNotAvailableForNewBinding: "profileNotAvailableForNewBinding",
+    /** The eSIM profile has not been released by the operator. */
+    ProfileNotReleasedByOperator: "profileNotReleasedByOperator",
+    /** The remote server encountered a general failure. */
+    RemoteServerGeneralFailure: "remoteServerGeneralFailure",
+    /** The remote server was unreachable. */
+    RemoteServerUnreachable: "remoteServerUnreachable",
+    /** A timeout occurred while waiting for user consent. */
+    TimeoutWaitingForUserConsent: "timeoutWaitingForUserConsent",
+    /** The operation is prohibited by the eSIM profile class. */
+    OperationProhibitedByProfileClass: "operationProhibitedByProfileClass",
+    /** The provisioning profile is not present. */
+    ProvisioningProfileNotPresent: "provisioningProfileNotPresent",
+    /** There is no corresponding request for this operation. */
+    NoCorrespondingRequest: "noCorrespondingRequest",
+    /** A timeout occurred while waiting for a response. */
+    TimeoutWaitingForResponse: "timeoutWaitingForResponse",
+    /** The ICCID already exists on the device. */
+    IccidAlreadyExists: "iccidAlreadyExists",
+    /** An error occurred while processing the eSIM profile. */
+    ProfileProcessingError: "profileProcessingError",
+    /** The remote server is not trusted. */
+    RemoteServerNotTrusted: "remoteServerNotTrusted",
+    /** The maximum number of retries for profile download was exceeded. */
+    ProfileDownloadMaxRetriesExceeded: "profileDownloadMaxRetriesExceeded",
+    /** The WinHTTP name could not be resolved. */
+    WinhttpNameNotResolved: "winhttpNameNotResolved",
+    /** The WinHTTP operation was cancelled. */
+    WinhttpOperationCancelled: "winhttpOperationCancelled",
+    /** The status is unspecified. */
+    StatusUnspecified: "statusUnspecified",
+    /** The operation is in progress. */
+    InProgress: "inProgress",
+    /** The operation is pending user action. */
+    PendingUserAction: "pendingUserAction",
+    /** An error occurred while setup was in progress. */
+    ErrorSetupInProgress: "errorSetupInProgress",
+    /** The user denied the operation. */
+    ErrorUserDenied: "errorUserDenied",
+    /** An internal error occurred. */
+    InternalError: "internalError",
+    /** The ICCID was not found. */
+    ErrorIccIdNotFound: "errorIccIdNotFound",
+    /** Multiple active eSIMs are present but no slot is available. */
+    ErrorMultipleActiveEsimsNoAvailableSlot: "errorMultipleActiveEsimsNoAvailableSlot",
+    /** Evolvable enumeration sentinel value. Do not use. */
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
+/**
+ * Indicates the state of an eSIM profile on a managed device.
+ */
+export const ESimProfileStateObject = {
+    /** Unknown state. */
+    Unknown: "unknown",
+    /** The eSIM profile is being installed. */
+    Installing: "installing",
+    /** The eSIM profile has been successfully installed. */
+    Installed: "installed",
+    /** The eSIM profile is being deleted. */
+    Deleting: "deleting",
+    /** An error occurred while processing the eSIM profile. */
+    ErrorEscaped: "error",
+    /** Evolvable enumeration sentinel value. Do not use. */
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
 export const EvaluationErrorCategoryObject = {
     Unknown: "unknown",
     SystemLimit: "systemLimit",
@@ -304013,6 +305270,14 @@ export const GenmojiIosManagedAppConfigurationStateObject = {
 export const GiphyRatingTypeObject = {
     Strict: "strict",
     Moderate: "moderate",
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
+export const GovernanceRequestTypeObject = {
+    /** Represents an initial request to create a governance relationship. */
+    Initial: "initial",
+    /** Represents a request to renew an existing governance relationship. */
+    Renewal: "renewal",
+    /** This will help in making this enum evolvable and adding more values in the future. */
     UnknownFutureValue: "unknownFutureValue",
 } as const;
 export const GroupAccessTypeObject = {
@@ -306981,6 +308246,11 @@ export const PlaceOperationStatusObject = {
     Failed: "failed",
     PartiallySucceeded: "partiallySucceeded",
     Expired: "expired",
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
+export const PlaceOperationTypeObject = {
+    Upsert: "upsert",
+    Delete: "delete",
     UnknownFutureValue: "unknownFutureValue",
 } as const;
 export const PlannerApprovalStatusObject = {
@@ -311468,6 +312738,19 @@ export const UserPersonaObject = {
     UnknownFutureValue: "unknownFutureValue",
 } as const;
 /**
+ * Public key algorithm inferred from an imported PFX certificate.
+ */
+export const UserPfxCertificateKeyAlgorithmObject = {
+    /** The key algorithm is not known. */
+    Unknown: "unknown",
+    /** RSA key algorithm. */
+    Rsa: "rsa",
+    /** Elliptic curve key algorithm. */
+    Ecc: "ecc",
+    /** Evolvable enumeration sentinel value. Do not use. */
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
+/**
  * Supported values for the intended purpose of a user PFX certificate.
  */
 export const UserPfxIntendedPurposeObject = {
@@ -313390,6 +314673,17 @@ export const WinGetAppNotificationObject = {
     ShowReboot: "showReboot",
     /** Hide all notifications. */
     HideAll: "hideAll",
+    /** Evolvable enumeration sentinel value. Do not use. */
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
+/**
+ * The source repository type for a WinGet app.
+ */
+export const WinGetRepositoryTypeObject = {
+    /** The Microsoft Store WinGet repository. */
+    MicrosoftStore: "microsoftStore",
+    /** The public Windows Package Manager Community WinGet repository. */
+    WindowsPackageManagerCommunity: "windowsPackageManagerCommunity",
     /** Evolvable enumeration sentinel value. Do not use. */
     UnknownFutureValue: "unknownFutureValue",
 } as const;

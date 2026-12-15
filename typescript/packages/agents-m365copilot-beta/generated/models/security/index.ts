@@ -451,6 +451,38 @@ export interface AlertEvidence extends AdditionalDataHolder, Parsable {
      */
     verdict?: EvidenceVerdict | null;
 }
+export interface AlertGroupingConfiguration extends AdditionalDataHolder, Parsable {
+    /**
+     * The groupByAlertFields property
+     */
+    groupByAlertFields?: AlertGroupingFields[] | null;
+    /**
+     * The names of custom fields used to group alerts when matchingMethod is selected.
+     */
+    groupByCustomFields?: string[] | null;
+    /**
+     * The groupByEntities property
+     */
+    groupByEntities?: IncidentGroupingEntityTypes[] | null;
+    /**
+     * Indicates whether custom alert grouping is enabled. The default is false. This setting doesn't affect automatic incident correlation.
+     */
+    isEnabled?: boolean | null;
+    /**
+     * The period during which alerts are considered for custom grouping. The default is five hours (PT5H). When custom grouping is enabled, the duration must be from five minutes through seven days.
+     */
+    lookbackDuration?: Duration | null;
+    /**
+     * The matchingMethod property
+     */
+    matchingMethod?: AlertGroupingMatchingMethod | null;
+    /**
+     * The OdataType property
+     */
+    odataType?: string | null;
+}
+export type AlertGroupingFields = (typeof AlertGroupingFieldsObject)[keyof typeof AlertGroupingFieldsObject];
+export type AlertGroupingMatchingMethod = (typeof AlertGroupingMatchingMethodObject)[keyof typeof AlertGroupingMatchingMethodObject];
 export type AlertSeverity = (typeof AlertSeverityObject)[keyof typeof AlertSeverityObject];
 export type AlertStatus = (typeof AlertStatusObject)[keyof typeof AlertStatusObject];
 /**
@@ -1319,6 +1351,11 @@ export interface AutomatedActionSet extends AdditionalDataHolder, Parsable {
      */
     stopAndQuarantineFiles?: StopAndQuarantineFileAction[] | null;
 }
+/**
+ * Container for a tenant's security automation resources, exposed at /security/automation.
+ */
+export interface AutomationRoot extends Entity, Parsable {
+}
 export interface AutonomousSystem extends AdditionalDataHolder, Parsable {
     /**
      * The name of the autonomous system.
@@ -1967,6 +2004,28 @@ export interface ContainerRegistryEvidence extends AlertEvidence, Parsable {
     registry?: string | null;
 }
 export type ContentFormat = (typeof ContentFormatObject)[keyof typeof ContentFormatObject];
+export interface ContentProvenance extends AdditionalDataHolder, Parsable {
+    /**
+     * The contentId property
+     */
+    contentId?: string | null;
+    /**
+     * The contentVersion property
+     */
+    contentVersion?: string | null;
+    /**
+     * The OdataType property
+     */
+    odataType?: string | null;
+    /**
+     * The packageId property
+     */
+    packageId?: string | null;
+    /**
+     * The packageVersion property
+     */
+    packageVersion?: string | null;
+}
 /**
  * Audit data for Content Store Meta events.
  */
@@ -2484,6 +2543,15 @@ export function createAlertFromDiscriminatorValue(parseNode: ParseNode | undefin
         }
     }
     return deserializeIntoAlert;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {AlertGroupingConfiguration}
+ */
+// @ts-ignore
+export function createAlertGroupingConfigurationFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoAlertGroupingConfiguration;
 }
 /**
  * Creates a new instance of the appropriate class based on discriminator value
@@ -3709,6 +3777,15 @@ export function createAutomatedActionSetFromDiscriminatorValue(parseNode: ParseN
 /**
  * Creates a new instance of the appropriate class based on discriminator value
  * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {AutomationRoot}
+ */
+// @ts-ignore
+export function createAutomationRootFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoAutomationRoot;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
  * @returns {AutonomousSystem}
  */
 // @ts-ignore
@@ -4409,6 +4486,15 @@ export function createContainerImageEvidenceFromDiscriminatorValue(parseNode: Pa
 // @ts-ignore
 export function createContainerRegistryEvidenceFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
     return deserializeIntoContainerRegistryEvidence;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {ContentProvenance}
+ */
+// @ts-ignore
+export function createContentProvenanceFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoContentProvenance;
 }
 /**
  * Creates a new instance of the appropriate class based on discriminator value
@@ -10966,6 +11052,23 @@ export function deserializeIntoAlertEvidence(alertEvidence: Partial<AlertEvidenc
 }
 /**
  * The deserialization information for the current model
+ * @param AlertGroupingConfiguration The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoAlertGroupingConfiguration(alertGroupingConfiguration: Partial<AlertGroupingConfiguration> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        "groupByAlertFields": n => { alertGroupingConfiguration.groupByAlertFields = n.getCollectionOfEnumValues<AlertGroupingFields>(AlertGroupingFieldsObject); },
+        "groupByCustomFields": n => { alertGroupingConfiguration.groupByCustomFields = n.getCollectionOfPrimitiveValues<string>("string"); },
+        "groupByEntities": n => { alertGroupingConfiguration.groupByEntities = n.getCollectionOfEnumValues<IncidentGroupingEntityTypes>(IncidentGroupingEntityTypesObject); },
+        "isEnabled": n => { alertGroupingConfiguration.isEnabled = n.getBooleanValue(); },
+        "lookbackDuration": n => { alertGroupingConfiguration.lookbackDuration = n.getDurationValue(); },
+        "matchingMethod": n => { alertGroupingConfiguration.matchingMethod = n.getEnumValue<AlertGroupingMatchingMethod>(AlertGroupingMatchingMethodObject); },
+        "@odata.type": n => { alertGroupingConfiguration.odataType = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
  * @param AlertSubmissionAuditRecord The instance to deserialize into.
  * @returns {Record<string, (node: ParseNode) => void>}
  */
@@ -11508,6 +11611,17 @@ export function deserializeIntoAutomatedActionSet(automatedActionSet: Partial<Au
         "runAntivirusScans": n => { automatedActionSet.runAntivirusScans = n.getCollectionOfObjectValues<DeviceAction>(createDeviceActionFromDiscriminatorValue); },
         "softDeleteEmails": n => { automatedActionSet.softDeleteEmails = n.getCollectionOfObjectValues<EmailAction>(createEmailActionFromDiscriminatorValue); },
         "stopAndQuarantineFiles": n => { automatedActionSet.stopAndQuarantineFiles = n.getCollectionOfObjectValues<StopAndQuarantineFileAction>(createStopAndQuarantineFileActionFromDiscriminatorValue); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param AutomationRoot The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoAutomationRoot(automationRoot: Partial<AutomationRoot> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoEntity(automationRoot),
     }
 }
 /**
@@ -12409,6 +12523,21 @@ export function deserializeIntoContainerRegistryEvidence(containerRegistryEviden
 }
 /**
  * The deserialization information for the current model
+ * @param ContentProvenance The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoContentProvenance(contentProvenance: Partial<ContentProvenance> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        "contentId": n => { contentProvenance.contentId = n.getStringValue(); },
+        "contentVersion": n => { contentProvenance.contentVersion = n.getStringValue(); },
+        "@odata.type": n => { contentProvenance.odataType = n.getStringValue(); },
+        "packageId": n => { contentProvenance.packageId = n.getStringValue(); },
+        "packageVersion": n => { contentProvenance.packageVersion = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
  * @param ContentStoreMetadataRecord The instance to deserialize into.
  * @returns {Record<string, (node: ParseNode) => void>}
  */
@@ -12869,6 +12998,7 @@ export function deserializeIntoDetectionAction(detectionAction: Partial<Detectio
 export function deserializeIntoDetectionRule(detectionRule: Partial<DetectionRule> | undefined = {}) : Record<string, (node: ParseNode) => void> {
     return {
         ...deserializeIntoEntity(detectionRule),
+        "contentProvenance": n => { detectionRule.contentProvenance = n.getObjectValue<ContentProvenance>(createContentProvenanceFromDiscriminatorValue); },
         "createdBy": n => { detectionRule.createdBy = n.getStringValue(); },
         "createdDateTime": n => { detectionRule.createdDateTime = n.getDateValue(); },
         "description": n => { detectionRule.description = n.getStringValue(); },
@@ -14963,6 +15093,7 @@ export function deserializeIntoIncident(incident: Partial<Incident> | undefined 
 // @ts-ignore
 export function deserializeIntoIncidentConfiguration(incidentConfiguration: Partial<IncidentConfiguration> | undefined = {}) : Record<string, (node: ParseNode) => void> {
     return {
+        "alertGroupingConfiguration": n => { incidentConfiguration.alertGroupingConfiguration = n.getObjectValue<AlertGroupingConfiguration>(createAlertGroupingConfigurationFromDiscriminatorValue); },
         "isExcludedFromIncidentCorrelation": n => { incidentConfiguration.isExcludedFromIncidentCorrelation = n.getBooleanValue(); },
         "@odata.type": n => { incidentConfiguration.odataType = n.getStringValue(); },
     }
@@ -20243,6 +20374,10 @@ export interface DetectionAction extends AdditionalDataHolder, Parsable {
 }
 export interface DetectionRule extends Entity, Parsable {
     /**
+     * The contentProvenance property
+     */
+    contentProvenance?: ContentProvenance | null;
+    /**
      * Name of the user or application that created the rule. Read-only. Supports $filter (eq, ne, not, in, startsWith, endsWith, contains).
      */
     createdBy?: string | null;
@@ -22746,15 +22881,15 @@ export type HuntingRuleErrorCode = (typeof HuntingRuleErrorCodeObject)[keyof typ
 export type HuntingRuleRunStatus = (typeof HuntingRuleRunStatusObject)[keyof typeof HuntingRuleRunStatusObject];
 export interface HuntingSavedFunction extends Entity, Parsable {
     /**
-     * The body property
+     * KQL definition of the function. Omitted from collection responses; use Get to retrieve it.
      */
     body?: string | null;
     /**
-     * The createdBy property
+     * Identity of the function's creator. Read-only.
      */
     createdBy?: string | null;
     /**
-     * The description property
+     * Description of the function.
      */
     description?: string | null;
     /**
@@ -22762,39 +22897,39 @@ export interface HuntingSavedFunction extends Entity, Parsable {
      */
     functionType?: HuntingFunctionType | null;
     /**
-     * The inputParameters property
+     * Input parameter definitions owned by the function. Updated as a collection with the parent function; parameters aren't independently addressable resources.
      */
     inputParameters?: HuntingSchemaFunctionParameter[] | null;
     /**
-     * The isReadOnly property
+     * Indicates whether the function is read-only for the caller. Read-only.
      */
     isReadOnly?: boolean | null;
     /**
-     * The isShared property
+     * Indicates whether the function is shared with the organization. Set on creation and can't be changed. Application-only callers must set this property to true when creating a function.
      */
     isShared?: boolean | null;
     /**
-     * The lastModifiedBy property
+     * Identity of the last caller to modify the function. Read-only.
      */
     lastModifiedBy?: string | null;
     /**
-     * The lastModifiedDateTime property
+     * Date and time the function was last modified, in ISO 8601 format and UTC. Informational only; not a concurrency token. Read-only.
      */
     lastModifiedDateTime?: Date | null;
     /**
-     * The name property
+     * Name of the function.
      */
     name?: string | null;
     /**
-     * The outputColumns property
+     * Output column definitions computed from the KQL body. Columns aren't independently addressable resources. Read-only.
      */
     outputColumns?: HuntingSchemaTableColumn[] | null;
     /**
-     * The path property
+     * Folder path used to organize the function.
      */
     path?: string | null;
     /**
-     * The resourceId property
+     * Service-generated resource identifier. This value is distinct from the caller-provided id. Read-only.
      */
     resourceId?: string | null;
 }
@@ -23026,7 +23161,11 @@ export interface Incident extends Entity, Parsable {
 }
 export interface IncidentConfiguration extends AdditionalDataHolder, Parsable {
     /**
-     * Indicates whether alerts generated by the rule are excluded from automatic incident correlation. When true, each alert creates a standalone, single-alert incident. When false, alerts can be correlated with other related alerts. The default is false. On create, null or omission defaults to false. On update, null or omission leaves the existing value unchanged.
+     * Settings that control custom grouping of alerts generated by the rule. Custom alert grouping is independent of automatic incident correlation.
+     */
+    alertGroupingConfiguration?: AlertGroupingConfiguration | null;
+    /**
+     * Indicates whether alerts generated by the rule are excluded from automatic incident correlation. This setting is independent of custom alert grouping. The default is false. On create, null or omission defaults to false. On update, null or omission leaves the existing value unchanged.
      */
     isExcludedFromIncidentCorrelation?: boolean | null;
     /**
@@ -23034,6 +23173,7 @@ export interface IncidentConfiguration extends AdditionalDataHolder, Parsable {
      */
     odataType?: string | null;
 }
+export type IncidentGroupingEntityTypes = (typeof IncidentGroupingEntityTypesObject)[keyof typeof IncidentGroupingEntityTypesObject];
 export type IncidentStatus = (typeof IncidentStatusObject)[keyof typeof IncidentStatusObject];
 export interface IncidentTask extends Entity, Parsable {
     /**
@@ -26325,6 +26465,24 @@ export function serializeAlertEvidence(writer: SerializationWriter, alertEvidenc
 }
 /**
  * Serializes information the current object
+ * @param AlertGroupingConfiguration The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeAlertGroupingConfiguration(writer: SerializationWriter, alertGroupingConfiguration: Partial<AlertGroupingConfiguration> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!alertGroupingConfiguration || isSerializingDerivedType) { return; }
+    writer.writeEnumValue<AlertGroupingFields[]>("groupByAlertFields", alertGroupingConfiguration.groupByAlertFields);
+    writer.writeCollectionOfPrimitiveValues<string>("groupByCustomFields", alertGroupingConfiguration.groupByCustomFields);
+    writer.writeEnumValue<IncidentGroupingEntityTypes[]>("groupByEntities", alertGroupingConfiguration.groupByEntities);
+    writer.writeBooleanValue("isEnabled", alertGroupingConfiguration.isEnabled);
+    writer.writeDurationValue("lookbackDuration", alertGroupingConfiguration.lookbackDuration);
+    writer.writeEnumValue<AlertGroupingMatchingMethod>("matchingMethod", alertGroupingConfiguration.matchingMethod);
+    writer.writeStringValue("@odata.type", alertGroupingConfiguration.odataType);
+    writer.writeAdditionalData(alertGroupingConfiguration.additionalData);
+}
+/**
+ * Serializes information the current object
  * @param AlertSubmissionAuditRecord The instance to serialize from.
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param writer Serialization writer to use to serialize this model
@@ -28223,6 +28381,17 @@ export function serializeAutomatedActionSet(writer: SerializationWriter, automat
 }
 /**
  * Serializes information the current object
+ * @param AutomationRoot The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeAutomationRoot(writer: SerializationWriter, automationRoot: Partial<AutomationRoot> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!automationRoot || isSerializingDerivedType) { return; }
+    serializeEntity(writer, automationRoot, isSerializingDerivedType)
+}
+/**
+ * Serializes information the current object
  * @param AutonomousSystem The instance to serialize from.
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param writer Serialization writer to use to serialize this model
@@ -29158,6 +29327,22 @@ export function serializeContainerRegistryEvidence(writer: SerializationWriter, 
 }
 /**
  * Serializes information the current object
+ * @param ContentProvenance The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeContentProvenance(writer: SerializationWriter, contentProvenance: Partial<ContentProvenance> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!contentProvenance || isSerializingDerivedType) { return; }
+    writer.writeStringValue("contentId", contentProvenance.contentId);
+    writer.writeStringValue("contentVersion", contentProvenance.contentVersion);
+    writer.writeStringValue("@odata.type", contentProvenance.odataType);
+    writer.writeStringValue("packageId", contentProvenance.packageId);
+    writer.writeStringValue("packageVersion", contentProvenance.packageVersion);
+    writer.writeAdditionalData(contentProvenance.additionalData);
+}
+/**
+ * Serializes information the current object
  * @param ContentStoreMetadataRecord The instance to serialize from.
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param writer Serialization writer to use to serialize this model
@@ -29645,6 +29830,7 @@ export function serializeDetectionAction(writer: SerializationWriter, detectionA
 export function serializeDetectionRule(writer: SerializationWriter, detectionRule: Partial<DetectionRule> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
     if (!detectionRule || isSerializingDerivedType) { return; }
     serializeEntity(writer, detectionRule, isSerializingDerivedType)
+    writer.writeObjectValue<ContentProvenance>("contentProvenance", detectionRule.contentProvenance, serializeContentProvenance);
     writer.writeStringValue("createdBy", detectionRule.createdBy);
     writer.writeDateValue("createdDateTime", detectionRule.createdDateTime);
     writer.writeStringValue("description", detectionRule.description);
@@ -31915,6 +32101,7 @@ export function serializeIncident(writer: SerializationWriter, incident: Partial
 // @ts-ignore
 export function serializeIncidentConfiguration(writer: SerializationWriter, incidentConfiguration: Partial<IncidentConfiguration> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
     if (!incidentConfiguration || isSerializingDerivedType) { return; }
+    writer.writeObjectValue<AlertGroupingConfiguration>("alertGroupingConfiguration", incidentConfiguration.alertGroupingConfiguration, serializeAlertGroupingConfiguration);
     writer.writeBooleanValue("isExcludedFromIncidentCorrelation", incidentConfiguration.isExcludedFromIncidentCorrelation);
     writer.writeStringValue("@odata.type", incidentConfiguration.odataType);
     writer.writeAdditionalData(incidentConfiguration.additionalData);
@@ -39022,6 +39209,18 @@ export const AlertDeterminationObject = {
     LineOfBusinessApplication: "lineOfBusinessApplication",
     UnknownFutureValue: "unknownFutureValue",
 } as const;
+export const AlertGroupingFieldsObject = {
+    None: "none",
+    DisplayName: "displayName",
+    Severity: "severity",
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
+export const AlertGroupingMatchingMethodObject = {
+    AllEntities: "allEntities",
+    RuleOnly: "ruleOnly",
+    Selected: "selected",
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
 export const AlertSeverityObject = {
     Unknown: "unknown",
     Informational: "informational",
@@ -40231,6 +40430,31 @@ export const IdentityProviderObject = {
     EntraID: "entraID",
     ActiveDirectory: "activeDirectory",
     Okta: "okta",
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
+export const IncidentGroupingEntityTypesObject = {
+    None: "none",
+    Url: "url",
+    User: "user",
+    File: "file",
+    Machine: "machine",
+    Ip: "ip",
+    Process: "process",
+    Mailbox: "mailbox",
+    MailCluster: "mailCluster",
+    MailMessage: "mailMessage",
+    SecurityGroup: "securityGroup",
+    RegistryValue: "registryValue",
+    CloudApplication: "cloudApplication",
+    OAuthApplication: "oAuthApplication",
+    CloudLogonSession: "cloudLogonSession",
+    AzureResource: "azureResource",
+    AmazonResource: "amazonResource",
+    GoogleCloudResource: "googleCloudResource",
+    TeamsMessage: "teamsMessage",
+    IotDevice: "iotDevice",
+    Dns: "dns",
+    AiAgent: "aiAgent",
     UnknownFutureValue: "unknownFutureValue",
 } as const;
 export const IncidentStatusObject = {
