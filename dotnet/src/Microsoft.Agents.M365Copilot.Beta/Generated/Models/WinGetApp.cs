@@ -37,6 +37,16 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string PackageIdentifier { get; set; }
 #endif
+        /// <summary>Additional repository-specific information interpreted according to repositoryType. For microsoftStore, this is a two-character market code, such as US. For windowsPackageManagerCommunity, this property is not used and is null.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? RepositoryDetail { get; set; }
+#nullable restore
+#else
+        public string RepositoryDetail { get; set; }
+#endif
+        /// <summary>The source repository type for a WinGet app.</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.WinGetRepositoryType? RepositoryType { get; set; }
         /// <summary>
         /// Instantiates a new <see cref="global::Microsoft.Agents.M365Copilot.Beta.Models.WinGetApp"/> and sets the default values.
         /// </summary>
@@ -65,6 +75,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "installExperience", n => { InstallExperience = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.WinGetAppInstallExperience>(global::Microsoft.Agents.M365Copilot.Beta.Models.WinGetAppInstallExperience.CreateFromDiscriminatorValue); } },
                 { "manifestHash", n => { ManifestHash = n.GetStringValue(); } },
                 { "packageIdentifier", n => { PackageIdentifier = n.GetStringValue(); } },
+                { "repositoryDetail", n => { RepositoryDetail = n.GetStringValue(); } },
+                { "repositoryType", n => { RepositoryType = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.WinGetRepositoryType>(); } },
             };
         }
         /// <summary>
@@ -78,6 +90,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.WinGetAppInstallExperience>("installExperience", InstallExperience);
             writer.WriteStringValue("manifestHash", ManifestHash);
             writer.WriteStringValue("packageIdentifier", PackageIdentifier);
+            writer.WriteStringValue("repositoryDetail", RepositoryDetail);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.WinGetRepositoryType>("repositoryType", RepositoryType);
         }
     }
 }

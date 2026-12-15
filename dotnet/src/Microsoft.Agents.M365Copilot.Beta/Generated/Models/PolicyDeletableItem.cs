@@ -46,6 +46,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 "#microsoft.graph.authenticationStrengthPolicy" => new global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationStrengthPolicy(),
                 "#microsoft.graph.compliantNetworkNamedLocation" => new global::Microsoft.Agents.M365Copilot.Beta.Models.CompliantNetworkNamedLocation(),
                 "#microsoft.graph.conditionalAccessPolicy" => new global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessPolicy(),
+                "#microsoft.graph.conditionalAccessPolicyPlan" => new global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessPolicyPlan(),
                 "#microsoft.graph.countryNamedLocation" => new global::Microsoft.Agents.M365Copilot.Beta.Models.CountryNamedLocation(),
                 "#microsoft.graph.crossTenantAccessPolicyConfigurationPartner" => new global::Microsoft.Agents.M365Copilot.Beta.Models.CrossTenantAccessPolicyConfigurationPartner(),
                 "#microsoft.graph.crossTenantIdentitySyncPolicyPartner" => new global::Microsoft.Agents.M365Copilot.Beta.Models.CrossTenantIdentitySyncPolicyPartner(),

@@ -30,6 +30,26 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string ConfiguratorUrl { get; set; }
 #endif
+        /// <summary>The createdBy property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.SharePointIdentitySet? CreatedBy { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.SharePointIdentitySet CreatedBy { get; set; }
+#endif
+        /// <summary>The createdDateTime property</summary>
+        public DateTimeOffset? CreatedDateTime { get; set; }
+        /// <summary>The lastModifiedBy property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.SharePointIdentitySet? LastModifiedBy { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.SharePointIdentitySet LastModifiedBy { get; set; }
+#endif
+        /// <summary>The lastModifiedDateTime property</summary>
+        public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -99,6 +119,10 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             {
                 { "application", n => { Application = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.Identity>(global::Microsoft.Agents.M365Copilot.Beta.Models.Identity.CreateFromDiscriminatorValue); } },
                 { "configuratorUrl", n => { ConfiguratorUrl = n.GetStringValue(); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.SharePointIdentitySet>(global::Microsoft.Agents.M365Copilot.Beta.Models.SharePointIdentitySet.CreateFromDiscriminatorValue); } },
+                { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.SharePointIdentitySet>(global::Microsoft.Agents.M365Copilot.Beta.Models.SharePointIdentitySet.CreateFromDiscriminatorValue); } },
+                { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "preventsDownload", n => { PreventsDownload = n.GetBoolValue(); } },
                 { "scope", n => { Scope = n.GetStringValue(); } },
@@ -116,6 +140,10 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.Identity>("application", Application);
             writer.WriteStringValue("configuratorUrl", ConfiguratorUrl);
+            writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.SharePointIdentitySet>("createdBy", CreatedBy);
+            writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
+            writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.SharePointIdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteBoolValue("preventsDownload", PreventsDownload);
             writer.WriteStringValue("scope", Scope);

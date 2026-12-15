@@ -38,6 +38,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string OdataType { get; set; }
 #endif
+        /// <summary>The operationType property</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.PlaceOperationType? OperationType { get; private set; }
         /// <summary>The succeededPlace property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -45,6 +47,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #nullable restore
 #else
         public global::Microsoft.Agents.M365Copilot.Beta.Models.Place SucceededPlace { get; set; }
+#endif
+        /// <summary>The targetId property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? TargetId { get; private set; }
+#nullable restore
+#else
+        public string TargetId { get; private set; }
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Microsoft.Agents.M365Copilot.Beta.Models.PlaceExecutionResult"/> and sets the default values.
@@ -74,7 +84,9 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "children", n => { Children = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.PlaceExecutionResult>(global::Microsoft.Agents.M365Copilot.Beta.Models.PlaceExecutionResult.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "error", n => { Error = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PublicError>(global::Microsoft.Agents.M365Copilot.Beta.Models.PublicError.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
+                { "operationType", n => { OperationType = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PlaceOperationType>(); } },
                 { "succeededPlace", n => { SucceededPlace = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.Place>(global::Microsoft.Agents.M365Copilot.Beta.Models.Place.CreateFromDiscriminatorValue); } },
+                { "targetId", n => { TargetId = n.GetStringValue(); } },
             };
         }
         /// <summary>
