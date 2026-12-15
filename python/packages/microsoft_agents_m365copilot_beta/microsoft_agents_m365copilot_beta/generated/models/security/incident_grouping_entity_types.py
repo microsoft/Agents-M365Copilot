@@ -1,0 +1,27 @@
+from enum import Enum
+
+class IncidentGroupingEntityTypes(str, Enum):
+    None_ = "none",
+    Url = "url",
+    User = "user",
+    File = "file",
+    Machine = "machine",
+    Ip = "ip",
+    Process = "process",
+    Mailbox = "mailbox",
+    MailCluster = "mailCluster",
+    MailMessage = "mailMessage",
+    SecurityGroup = "securityGroup",
+    RegistryValue = "registryValue",
+    CloudApplication = "cloudApplication",
+    OAuthApplication = "oAuthApplication",
+    CloudLogonSession = "cloudLogonSession",
+    AzureResource = "azureResource",
+    AmazonResource = "amazonResource",
+    GoogleCloudResource = "googleCloudResource",
+    TeamsMessage = "teamsMessage",
+    IotDevice = "iotDevice",
+    Dns = "dns",
+    AiAgent = "aiAgent",
+    UnknownFutureValue = "unknownFutureValue",
+

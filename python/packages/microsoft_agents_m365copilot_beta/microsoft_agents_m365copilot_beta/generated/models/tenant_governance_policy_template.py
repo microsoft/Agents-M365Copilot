@@ -30,6 +30,8 @@ class TenantGovernancePolicyTemplate(Entity, Parsable):
     multi_tenant_applications_to_provision: Optional[list[MultiTenantApplicationsToProvision]] = None
     # The OdataType property
     odata_type: Optional[str] = None
+    # The relationship lifetime in whole days, from 1 through 730, inclusive. Nullable.
+    relationship_lifetime_in_days: Optional[int] = None
     # The version of the policy template. Version count increased by 1 when updated. Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
     version: Optional[str] = None
     
@@ -65,6 +67,7 @@ class TenantGovernancePolicyTemplate(Entity, Parsable):
             "governedTenantCanTerminate": lambda n : setattr(self, 'governed_tenant_can_terminate', n.get_bool_value()),
             "lastModifiedDateTime": lambda n : setattr(self, 'last_modified_date_time', n.get_datetime_value()),
             "multiTenantApplicationsToProvision": lambda n : setattr(self, 'multi_tenant_applications_to_provision', n.get_collection_of_object_values(MultiTenantApplicationsToProvision)),
+            "relationshipLifetimeInDays": lambda n : setattr(self, 'relationship_lifetime_in_days', n.get_int_value()),
             "version": lambda n : setattr(self, 'version', n.get_str_value()),
         }
         super_fields = super().get_field_deserializers()
@@ -87,6 +90,7 @@ class TenantGovernancePolicyTemplate(Entity, Parsable):
         writer.write_bool_value("governedTenantCanTerminate", self.governed_tenant_can_terminate)
         writer.write_datetime_value("lastModifiedDateTime", self.last_modified_date_time)
         writer.write_collection_of_object_values("multiTenantApplicationsToProvision", self.multi_tenant_applications_to_provision)
+        writer.write_int_value("relationshipLifetimeInDays", self.relationship_lifetime_in_days)
         writer.write_str_value("version", self.version)
     
 

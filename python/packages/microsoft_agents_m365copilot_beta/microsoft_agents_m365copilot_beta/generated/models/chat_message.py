@@ -63,7 +63,7 @@ class ChatMessage(Entity, Parsable):
     message_history: Optional[list[ChatMessageHistoryItem]] = None
     # The messageType property
     message_type: Optional[ChatMessageType] = None
-    # The migrationDetails property
+    # Details of a migration that this message took part in, such as when the message was copied to a channel because the chat that contained it was converted to a channel. null if the message wasn't migrated. Read-only.
     migration_details: Optional[MigrationDetails] = None
     # The OdataType property
     odata_type: Optional[str] = None

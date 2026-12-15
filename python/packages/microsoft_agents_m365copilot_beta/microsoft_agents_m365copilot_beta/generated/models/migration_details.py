@@ -14,11 +14,11 @@ class MigrationDetails(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # The migratedAtDateTime property
+    # Date and time of the migration, in UTC. The timestamp uses ISO 8601 format. Read-only.
     migrated_at_date_time: Optional[datetime.datetime] = None
     # The migrationReason property
     migration_reason: Optional[ChatMessageMigrationReason] = None
-    # The migrationSource property
+    # The source of the migration. Read-only.
     migration_source: Optional[MigrationSource] = None
     # The OdataType property
     odata_type: Optional[str] = None

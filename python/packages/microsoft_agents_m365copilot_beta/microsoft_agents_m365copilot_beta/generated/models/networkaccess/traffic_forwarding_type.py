@@ -5,4 +5,5 @@ class TrafficForwardingType(str, Enum):
     Internet = "internet",
     Private = "private",
     UnknownFutureValue = "unknownFutureValue",
+    Entra = "entra",
 
