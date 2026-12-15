@@ -117,7 +117,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string Description { get; set; }
 #endif
-        /// <summary>Indicates whether other groups can be added as members of this group. The default value is false. When set to true, other groups can&apos;t be added as members. You can set this property only for security groups that have isAssignableToRole set to false. The property is read-only for Microsoft 365 groups and groups that have isAssignableToRole set to true. Not nullable. Requires $select to retrieve. Supports $filter (eq). The least privileged permission to read or write this property is Group-NestingSupport.ReadWrite.All.</summary>
+        /// <summary>Indicates whether other groups can be added as members of this group. The default value is false. When set to true, other groups can&apos;t be added as members. You can set this property only when you create a security group that has isAssignableToRole set to false. After the group is created, this property is read-only. Not nullable. Requires $select to retrieve. Supports $filter (eq).</summary>
         public bool? DisableNesting { get; set; }
         /// <summary>The display name for the group. Required. Maximum length is 256 characters. Returned by default. Supports $filter (eq, ne, not, ge, le, in, startsWith, and eq on null values), $search, and $orderby.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
