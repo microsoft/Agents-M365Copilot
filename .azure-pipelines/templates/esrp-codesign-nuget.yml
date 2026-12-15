@@ -11,7 +11,7 @@ parameters:
     default: '$(Build.ArtifactStagingDirectory)'
 
 steps:
-  - task: EsrpCodeSigning@5
+  - task: EsrpCodeSigning@6
     displayName: 'ESRP Package Signing for ${{ parameters.projectName }} Nuget Package'
 
     inputs:
