@@ -101,7 +101,27 @@ github.com/microsoft/Agents-M365Copilot/typescript/.copilot.admin.settings.setti
 github.com/microsoft/Agents-M365Copilot/typescript/.copilot.admin.settings.settingsRequestBuilderRequestsMetadata
 github.com/microsoft/Agents-M365Copilot/typescript/.copilot.admin.settings.settingsRequestBuilderUriTemplate
 github.com/microsoft/Agents-M365Copilot/typescript/.copilot.admin.settings.settingsRequestBuilder~~>BaseRequestBuilder<SettingsRequestBuilder>
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.agentRegistrationsRequestBuilder::|public|byAgentRegistrationId(agentRegistrationId:string):AgentRegistrationItemRequestBuilder
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.agentRegistrationsRequestBuilder::|public|post(body:AgentRegistration; requestConfiguration?:RequestConfiguration<object>):AgentRegistration
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.agentRegistrationsRequestBuilder::|public|toPostRequestInformation(body:AgentRegistration; requestConfiguration?:RequestConfiguration<object>):RequestInformation
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.agentRegistrationsRequestBuilderNavigationMetadata
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.agentRegistrationsRequestBuilderRequestsMetadata
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.agentRegistrationsRequestBuilderUriTemplate
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.agentRegistrationsRequestBuilder~~>BaseRequestBuilder<AgentRegistrationsRequestBuilder>
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.item.AgentRegistrationItemRequestBuilder::|public|delete(requestConfiguration?:RequestConfiguration<object>):void
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.item.AgentRegistrationItemRequestBuilder::|public|get(requestConfiguration?:RequestConfiguration<AgentRegistrationItemRequestBuilderGetQueryParameters>):AgentRegistration
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.item.AgentRegistrationItemRequestBuilder::|public|patch(body:AgentRegistration; requestConfiguration?:RequestConfiguration<object>):AgentRegistration
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.item.AgentRegistrationItemRequestBuilder::|public|toDeleteRequestInformation(requestConfiguration?:RequestConfiguration<object>):RequestInformation
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.item.AgentRegistrationItemRequestBuilder::|public|toGetRequestInformation(requestConfiguration?:RequestConfiguration<AgentRegistrationItemRequestBuilderGetQueryParameters>):RequestInformation
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.item.AgentRegistrationItemRequestBuilder::|public|toPatchRequestInformation(body:AgentRegistration; requestConfiguration?:RequestConfiguration<object>):RequestInformation
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.item.AgentRegistrationItemRequestBuilderGetQueryParameters::|public|expand:string[]
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.item.AgentRegistrationItemRequestBuilderGetQueryParameters::|public|select:string[]
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.item.agentRegistrationItemRequestBuilderGetQueryParametersMapper
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.item.agentRegistrationItemRequestBuilderRequestsMetadata
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.item.agentRegistrationItemRequestBuilderUriTemplate
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.agentRegistrations.item.AgentRegistrationItemRequestBuilder~~>BaseRequestBuilder<AgentRegistrationItemRequestBuilder>
 github.com/microsoft/Agents-M365Copilot/typescript/.copilot.copilotRequestBuilder::|public|admin:AdminRequestBuilder
+github.com/microsoft/Agents-M365Copilot/typescript/.copilot.copilotRequestBuilder::|public|agentRegistrations:AgentRegistrationsRequestBuilder
 github.com/microsoft/Agents-M365Copilot/typescript/.copilot.copilotRequestBuilder::|public|interactionHistory:InteractionHistoryRequestBuilder
 github.com/microsoft/Agents-M365Copilot/typescript/.copilot.copilotRequestBuilder::|public|reports:ReportsRequestBuilder
 github.com/microsoft/Agents-M365Copilot/typescript/.copilot.copilotRequestBuilder::|public|retrieval:RetrievalRequestBuilder
@@ -347,6 +367,18 @@ github.com/microsoft/Agents-M365Copilot/typescript/.copilot.users.usersRequestBu
 github.com/microsoft/Agents-M365Copilot/typescript/.copilot.users.usersRequestBuilderRequestsMetadata
 github.com/microsoft/Agents-M365Copilot/typescript/.copilot.users.usersRequestBuilderUriTemplate
 github.com/microsoft/Agents-M365Copilot/typescript/.copilot.users.usersRequestBuilder~~>BaseRequestBuilder<UsersRequestBuilder>
+github.com/microsoft/Agents-M365Copilot/typescript/.models.A2aAuthorization::|public|AdditionalData:Record<string, unknown>
+github.com/microsoft/Agents-M365Copilot/typescript/.models.A2aAuthorization::|public|odataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.A2aAuthorization::|public|referenceId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.A2aAuthorization::|public|type:A2aAuthorizationType
+github.com/microsoft/Agents-M365Copilot/typescript/.models.a2aAuthorizationType::0000-none
+github.com/microsoft/Agents-M365Copilot/typescript/.models.a2aAuthorizationType::0001-oAuthPluginVault
+github.com/microsoft/Agents-M365Copilot/typescript/.models.a2aAuthorizationType::0002-apiKeyPluginVault
+github.com/microsoft/Agents-M365Copilot/typescript/.models.a2aAuthorizationType::0003-dynamicClientRegistration
+github.com/microsoft/Agents-M365Copilot/typescript/.models.a2aAuthorizationType::0004-connectionVault
+github.com/microsoft/Agents-M365Copilot/typescript/.models.a2aAuthorizationType::0005-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.a2aAuthorizationTypeObject
+github.com/microsoft/Agents-M365Copilot/typescript/.models.A2aAuthorization~~>AdditionalDataHolder; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.accessEntityType::0000-user
 github.com/microsoft/Agents-M365Copilot/typescript/.models.accessEntityType::0001-group
 github.com/microsoft/Agents-M365Copilot/typescript/.models.accessEntityType::0002-unknownFutureValue
@@ -357,6 +389,22 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.ActionItem::|public|o
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ActionItem::|public|text:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ActionItem::|public|title:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ActionItem~~>AdditionalDataHolder; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|a2aAuthorization:A2aAuthorization
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|agentCard:UntypedNode
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|agentIdentityBlueprintId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|agentIdentityId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|createdBy:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|description:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|displayName:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|lastPublishedBy:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|managedByAppId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|originatingStore:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|ownerIds:string[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|sourceAgentId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|sourceCreatedDateTime:Date
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration::|public|sourceLastModifiedDateTime:Date
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AgentRegistration~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AiInteraction::|public|appClass:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AiInteraction::|public|attachments:AiInteractionAttachment[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AiInteraction::|public|body:ItemBody
@@ -551,6 +599,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequest
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo::|public|assignees:CopilotPackageRequestPrincipal[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo::|public|identifier:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo::|public|odataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo::|public|packageVersion:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo::|public|requestedBy:EmailAddress
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo::|public|requestedDateTime:Date
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo~~>AdditionalDataHolder; Parsable
@@ -826,7 +875,9 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.UserIdentity::|public
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UserIdentity::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UserIdentity::|public|userPrincipalName:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UserIdentity~~>Identity; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createA2aAuthorizationFromDiscriminatorValue(parseNode:ParseNode):A2aAuthorization
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createActionItemFromDiscriminatorValue(parseNode:ParseNode):ActionItem
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createAgentRegistrationFromDiscriminatorValue(parseNode:ParseNode):AgentRegistration
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createAiInteractionAttachmentFromDiscriminatorValue(parseNode:ParseNode):AiInteractionAttachment
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createAiInteractionContextFromDiscriminatorValue(parseNode:ParseNode):AiInteractionContext
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createAiInteractionFromDiscriminatorValue(parseNode:ParseNode):AiInteraction
@@ -901,7 +952,9 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::createTeamworkConver
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createTeamworkTagIdentityFromDiscriminatorValue(parseNode:ParseNode):TeamworkTagIdentity
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createTeamworkUserIdentityFromDiscriminatorValue(parseNode:ParseNode):TeamworkUserIdentity
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createUserIdentityFromDiscriminatorValue(parseNode:ParseNode):UserIdentity
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoA2aAuthorization(A2aAuthorization:A2aAuthorization={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoActionItem(ActionItem:ActionItem={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoAgentRegistration(AgentRegistration:AgentRegistration={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoAiInteraction(AiInteraction:AiInteraction={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoAiInteractionAttachment(AiInteractionAttachment:AiInteractionAttachment={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoAiInteractionContext(AiInteractionContext:AiInteractionContext={}):Record<string, (node: ParseNode) => void>
@@ -976,7 +1029,9 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoTeamw
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoTeamworkTagIdentity(TeamworkTagIdentity:TeamworkTagIdentity={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoTeamworkUserIdentity(TeamworkUserIdentity:TeamworkUserIdentity={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoUserIdentity(UserIdentity:UserIdentity={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeA2aAuthorization(writer:SerializationWriter; A2aAuthorization:A2aAuthorization={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeActionItem(writer:SerializationWriter; ActionItem:ActionItem={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeAgentRegistration(writer:SerializationWriter; AgentRegistration:AgentRegistration={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeAiInteraction(writer:SerializationWriter; AiInteraction:AiInteraction={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeAiInteractionAttachment(writer:SerializationWriter; AiInteractionAttachment:AiInteractionAttachment={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeAiInteractionContext(writer:SerializationWriter; AiInteractionContext:AiInteractionContext={}; isSerializingDerivedType?:boolean=false):void
