@@ -1283,6 +1283,11 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.accessEntityType::000
 github.com/microsoft/Agents-M365Copilot/typescript/.models.accessEntityType::0001-group
 github.com/microsoft/Agents-M365Copilot/typescript/.models.accessEntityType::0002-unknownFutureValue
 github.com/microsoft/Agents-M365Copilot/typescript/.models.accessEntityTypeObject
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AccessibleTenant::|public|AdditionalData:Record<string, unknown>
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AccessibleTenant::|public|odataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AccessibleTenant::|public|tenantId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AccessibleTenant::|public|tenantName:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AccessibleTenant~~>AdditionalDataHolder; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AccessPackage::|public|accessPackageAssignmentPolicies:AccessPackageAssignmentPolicy[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AccessPackage::|public|accessPackageCatalog:AccessPackageCatalog
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AccessPackage::|public|accessPackageResourceRoleScopes:AccessPackageResourceRoleScope[]
@@ -4124,6 +4129,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.AndroidWorkProfileEnt
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AndroidWorkProfileEnterpriseWiFiConfiguration~~>AndroidWorkProfileWiFiConfiguration; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|allowedGoogleAccountDomains:string[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|blockUnifiedPasswordForWorkProfile:boolean
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|isAppInventoryCollectionEnabled:boolean
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|passwordBlockFaceUnlock:boolean
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AndroidWorkProfileGeneralDeviceConfiguration::|public|passwordBlockFingerprintUnlock:boolean
@@ -5342,6 +5348,9 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.associatedAssignmentP
 github.com/microsoft/Agents-M365Copilot/typescript/.models.associatedAssignmentPayloadType::0009-resourceAccessPolicy
 github.com/microsoft/Agents-M365Copilot/typescript/.models.associatedAssignmentPayloadType::0010-win32app
 github.com/microsoft/Agents-M365Copilot/typescript/.models.associatedAssignmentPayloadType::0011-deviceManagmentConfigurationAndCompliancePolicy
+github.com/microsoft/Agents-M365Copilot/typescript/.models.associatedAssignmentPayloadType::0012-deploymentPlan
+github.com/microsoft/Agents-M365Copilot/typescript/.models.associatedAssignmentPayloadType::0013-deployment
+github.com/microsoft/Agents-M365Copilot/typescript/.models.associatedAssignmentPayloadType::0014-unknownFutureValue
 github.com/microsoft/Agents-M365Copilot/typescript/.models.associatedAssignmentPayloadTypeObject
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AssociatedTeamInfo::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AssociatedTeamInfo~~>Parsable; TeamInfo
@@ -5727,6 +5736,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.AuthenticationAttribu
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AuthenticationBehaviors::|public|AdditionalData:Record<string, unknown>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AuthenticationBehaviors::|public|blockAzureADGraphAccess:boolean
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AuthenticationBehaviors::|public|coopEnforcement:boolean
+github.com/microsoft/Agents-M365Copilot/typescript/.models.AuthenticationBehaviors::|public|extendRefreshTokenLifetime:boolean
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AuthenticationBehaviors::|public|odataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AuthenticationBehaviors::|public|removeUnverifiedEmailClaim:boolean
 github.com/microsoft/Agents-M365Copilot/typescript/.models.AuthenticationBehaviors::|public|requireClientServicePrincipal:boolean
@@ -8097,6 +8107,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.Channel::|public|file
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Channel::|public|isArchived:boolean
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Channel::|public|isFavoriteByDefault:boolean
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Channel::|public|joinedUsers:ConversationMember[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.Channel::|public|joinRequests:ChannelJoinRequest[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Channel::|public|layoutType:ChannelLayoutType
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Channel::|public|members:ConversationMember[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Channel::|public|membershipType:ChannelMembershipType
@@ -8132,6 +8143,9 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.ChannelIdentity::|pub
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ChannelIdentity::|public|odataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ChannelIdentity::|public|teamId:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ChannelIdentity~~>AdditionalDataHolder; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ChannelJoinRequest::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ChannelJoinRequest::|public|requester:IdentitySet
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ChannelJoinRequest~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.channelLayoutType::0000-post
 github.com/microsoft/Agents-M365Copilot/typescript/.models.channelLayoutType::0001-chat
 github.com/microsoft/Agents-M365Copilot/typescript/.models.channelLayoutType::0002-unknownFutureValue
@@ -8647,6 +8661,11 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAut
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthority::|public|validityStartDateTime:Date
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthority::|public|versionNumber:number
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthority::|public|versions:CloudCertificationAuthorityVersion[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.cloudCertificationAuthorityCertificateAlgorithm::0000-unknown
+github.com/microsoft/Agents-M365Copilot/typescript/.models.cloudCertificationAuthorityCertificateAlgorithm::0001-rsa
+github.com/microsoft/Agents-M365Copilot/typescript/.models.cloudCertificationAuthorityCertificateAlgorithm::0002-ecc
+github.com/microsoft/Agents-M365Copilot/typescript/.models.cloudCertificationAuthorityCertificateAlgorithm::0003-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.cloudCertificationAuthorityCertificateAlgorithmObject
 github.com/microsoft/Agents-M365Copilot/typescript/.models.cloudCertificationAuthorityCertificateKeySize::0000-unknown
 github.com/microsoft/Agents-M365Copilot/typescript/.models.cloudCertificationAuthorityCertificateKeySize::0001-rsa2048
 github.com/microsoft/Agents-M365Copilot/typescript/.models.cloudCertificationAuthorityCertificateKeySize::0002-rsa3072
@@ -8668,6 +8687,8 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.cloudCertificationAut
 github.com/microsoft/Agents-M365Copilot/typescript/.models.cloudCertificationAuthorityKeyPlatformType::0002-hardwareSecurityModule
 github.com/microsoft/Agents-M365Copilot/typescript/.models.cloudCertificationAuthorityKeyPlatformType::0003-unknownFutureValue
 github.com/microsoft/Agents-M365Copilot/typescript/.models.cloudCertificationAuthorityKeyPlatformTypeObject
+github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthorityLeafCertificate::|public|certificateAlgorithm:CloudCertificationAuthorityCertificateAlgorithm
+github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthorityLeafCertificate::|public|certificateKeySize:CloudCertificationAuthorityCertificateKeySize
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthorityLeafCertificate::|public|certificateStatus:CloudCertificationAuthorityLeafCertificateStatus
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthorityLeafCertificate::|public|certificationAuthorityIssuerUri:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthorityLeafCertificate::|public|certificationAuthorityVersionNumber:number
@@ -8677,6 +8698,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAut
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthorityLeafCertificate::|public|deviceName:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthorityLeafCertificate::|public|devicePlatform:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthorityLeafCertificate::|public|extendedKeyUsages:string[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthorityLeafCertificate::|public|hashingAlgorithm:CloudCertificationAuthorityHashingAlgorithm
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthorityLeafCertificate::|public|issuerId:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthorityLeafCertificate::|public|issuerName:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CloudCertificationAuthorityLeafCertificate::|public|keyUsages:string[]
@@ -10556,6 +10578,30 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPoli
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyDetail::|public|odataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyDetail::|public|sessionControls:ConditionalAccessSessionControls
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyDetail~~>AdditionalDataHolder; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyPlan::|public|createdDateTime:Date
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyPlan::|public|description:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyPlan::|public|displayName:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyPlan::|public|id:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyPlan::|public|modifiedDateTime:Date
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyPlan::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyPlan::|public|owners:string[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyPlan::|public|rules:ConditionalAccessPolicyRule[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyPlan::|public|sharedConditions:ConditionalAccessConditionSet
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyPlan::|public|tags:string[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyPlan::|public|templateId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyPlan~~>Parsable; PolicyDeletableItem
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyRule::|public|conditions:ConditionalAccessConditionSet
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyRule::|public|controls:ConditionalAccessPolicyRuleControls
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyRule::|public|description:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyRule::|public|displayName:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyRule::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyRule::|public|state:ConditionalAccessPolicyState
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyRuleControls::|public|AdditionalData:Record<string, unknown>
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyRuleControls::|public|grantControls:ConditionalAccessGrantControls
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyRuleControls::|public|odataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyRuleControls::|public|sessionControls:ConditionalAccessSessionControls
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyRuleControls~~>AdditionalDataHolder; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessPolicyRule~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.conditionalAccessPolicyState::0000-enabled
 github.com/microsoft/Agents-M365Copilot/typescript/.models.conditionalAccessPolicyState::0001-disabled
 github.com/microsoft/Agents-M365Copilot/typescript/.models.conditionalAccessPolicyState::0002-enabledForReportingButNotEnforced
@@ -10567,6 +10613,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessRoot
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessRoot::|public|deletedItems:CaPoliciesDeletableRoot
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessRoot::|public|namedLocations:NamedLocation[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessRoot::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessRoot::|public|plans:ConditionalAccessPolicyPlan[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessRoot::|public|policies:ConditionalAccessPolicy[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessRoot::|public|settings:ConditionalAccessSettings
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConditionalAccessRoot::|public|templates:ConditionalAccessTemplate[]
@@ -10695,6 +10742,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.ConfigurationManageme
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConfigurationManagement::|public|configurationSnapshotJobs:ConfigurationSnapshotJob[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConfigurationManagement::|public|configurationSnapshots:ConfigurationBaseline[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConfigurationManagement::|public|configurationTemplates:ConfigurationTemplate[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ConfigurationManagement::|public|externalTenants:ExternalTenants
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConfigurationManagement::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ConfigurationManagement~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.configurationManagerActionDeliveryStatus::0000-unknown
@@ -11338,6 +11386,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequest
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo::|public|assignees:CopilotPackageRequestPrincipal[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo::|public|identifier:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo::|public|odataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo::|public|packageVersion:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo::|public|requestedBy:EmailAddress
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo::|public|requestedDateTime:Date
 github.com/microsoft/Agents-M365Copilot/typescript/.models.CopilotPackageRequestInfo~~>AdditionalDataHolder; Parsable
@@ -12627,6 +12676,11 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.DelegatedAdminCustome
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DelegatedAdminCustomer::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DelegatedAdminCustomer::|public|serviceManagementDetails:DelegatedAdminServiceManagementDetail[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DelegatedAdminCustomer::|public|tenantId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.DelegatedAdminCustomer::|public|viewpoint:DelegatedAdminCustomerViewpoint
+github.com/microsoft/Agents-M365Copilot/typescript/.models.DelegatedAdminCustomerViewpoint::|public|AdditionalData:Record<string, unknown>
+github.com/microsoft/Agents-M365Copilot/typescript/.models.DelegatedAdminCustomerViewpoint::|public|odataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.DelegatedAdminCustomerViewpoint::|public|unifiedRoles:UnifiedRole[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.DelegatedAdminCustomerViewpoint~~>AdditionalDataHolder; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DelegatedAdminCustomer~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DelegatedAdministrationRoleAssignment::|public|AdditionalData:Record<string, unknown>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DelegatedAdministrationRoleAssignment::|public|group:Group
@@ -13647,6 +13701,10 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceEnrollmentWindo
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceEnrollmentWindowsHelloForBusinessConfiguration::|public|state:Enablement
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceEnrollmentWindowsHelloForBusinessConfiguration::|public|unlockWithBiometricsEnabled:boolean
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceEnrollmentWindowsHelloForBusinessConfiguration~~>DeviceEnrollmentConfiguration; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceESimStatus::|public|eSimProfiles:ESimProfile[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceESimStatus::|public|lastSyncDateTime:Date
+github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceESimStatus::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceESimStatus~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.deviceEventLevel::0000-none
 github.com/microsoft/Agents-M365Copilot/typescript/.models.deviceEventLevel::0001-verbose
 github.com/microsoft/Agents-M365Copilot/typescript/.models.deviceEventLevel::0002-information
@@ -14109,6 +14167,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceManagement::|pu
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceManagement::|public|deviceConfigurationUserStateSummaries:DeviceConfigurationUserStateSummary
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceManagement::|public|deviceCustomAttributeShellScripts:DeviceCustomAttributeShellScript[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceManagement::|public|deviceEnrollmentConfigurations:DeviceEnrollmentConfiguration[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceManagement::|public|deviceESimStatuses:DeviceESimStatus[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceManagement::|public|deviceHealthScripts:DeviceHealthScript[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceManagement::|public|deviceManagementPartners:DeviceManagementPartner[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.DeviceManagement::|public|deviceManagementScripts:DeviceManagementScript[]
@@ -17749,6 +17808,84 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.ErrorEscaped::|public
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ErrorEscaped::|public|message:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ErrorEscaped::|public|odataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ErrorEscaped~~>AdditionalDataHolder; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimDiscoveryState::0000-unknown
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimDiscoveryState::0001-requested
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimDiscoveryState::0002-executing
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimDiscoveryState::0003-completed
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimDiscoveryState::0004-failed
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimDiscoveryState::0005-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimDiscoveryStateObject
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|AdditionalData:Record<string, unknown>
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|autoEnable:boolean
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|carrierSettingsVersion:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|configuredBy:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|discoveryState:ESimDiscoveryState
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|downloadErrorDetail:ESimProfileErrorDetail
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|downloadServerName:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|eid:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|entityId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|errorDetail:ESimProfileErrorDetail
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|iccid:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|imei:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|isActive:boolean
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|isDiscoveryServer:boolean
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|isEnabled:boolean
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|label:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|labelId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|matchingId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|maximumAttempts:number
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|meid:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|odataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|phoneNumber:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|serverName:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|slot:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|state:ESimProfileState
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|subscriberCarrierNetwork:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile::|public|windowsESimId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0000-none
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0001-cardGeneralFailure
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0002-confirmationCodeIncorrect
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0003-confirmationCodeMissing
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0004-confirmationCodeMaxRetriesExceeded
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0005-forbiddenByPolicy
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0006-invalidMatchingId
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0007-noEligibleProfileForThisDevice
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0008-notEnoughSpaceOnCard
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0009-operationAborted
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0010-profileEidMismatch
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0011-profileNotAvailableForNewBinding
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0012-profileNotReleasedByOperator
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0013-remoteServerGeneralFailure
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0014-remoteServerUnreachable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0015-timeoutWaitingForUserConsent
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0016-operationProhibitedByProfileClass
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0017-provisioningProfileNotPresent
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0018-noCorrespondingRequest
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0019-timeoutWaitingForResponse
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0020-iccidAlreadyExists
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0021-profileProcessingError
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0022-remoteServerNotTrusted
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0023-profileDownloadMaxRetriesExceeded
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0024-winhttpNameNotResolved
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0025-winhttpOperationCancelled
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0026-statusUnspecified
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0027-inProgress
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0028-pendingUserAction
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0029-errorSetupInProgress
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0030-errorUserDenied
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0031-internalError
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0032-errorIccIdNotFound
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0033-errorMultipleActiveEsimsNoAvailableSlot
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetail::0034-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileErrorDetailObject
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileState::0000-unknown
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileState::0001-installing
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileState::0002-installed
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileState::0003-deleting
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileState::0004-errorEscaped
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileState::0005-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.eSimProfileStateObject
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ESimProfile~~>AdditionalDataHolder; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.EvaluateLabelJobResponse::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.EvaluateLabelJobResponse::|public|result:EvaluateLabelJobResultGroup
 github.com/microsoft/Agents-M365Copilot/typescript/.models.EvaluateLabelJobResponse~~>JobResponseBase; Parsable
@@ -18113,6 +18250,21 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalAuthenticatio
 github.com/microsoft/Agents-M365Copilot/typescript/.models.externalAuthenticationType::0000-passthru
 github.com/microsoft/Agents-M365Copilot/typescript/.models.externalAuthenticationType::0001-aadPreAuthentication
 github.com/microsoft/Agents-M365Copilot/typescript/.models.externalAuthenticationTypeObject
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationDrift::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationDrift::|public|statusDetail:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationDrift::|public|tenantDisplayName:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationDrift~~>ConfigurationDrift; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationMonitor::|public|configurationTemplateId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationMonitor::|public|configurationTemplateVersion:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationMonitor::|public|monitorId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationMonitor::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationMonitor::|public|statusDetail:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationMonitor::|public|tenantDisplayName:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationMonitoringResult::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationMonitoringResult::|public|statusDetail:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationMonitoringResult::|public|tenantDisplayName:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationMonitoringResult~~>ConfigurationMonitoringResult; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConfigurationMonitor~~>ConfigurationMonitor; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConnection::|public|configuration:Configuration
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConnection::|public|description:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalConnection::|public|groups:ExternalGroup[]
@@ -18584,6 +18736,11 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalTenantMonitor
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalTenantMonitors::|public|odataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalTenantMonitors::|public|tenantId:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalTenantMonitors~~>AdditionalDataHolder; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalTenants::|public|configurationDrifts:ExternalConfigurationDrift[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalTenants::|public|configurationMonitoringResults:ExternalConfigurationMonitoringResult[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalTenants::|public|configurationMonitors:ExternalConfigurationMonitor[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalTenants::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalTenants~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalTokenBasedSapIagConnectionInfo::|public|accessTokenUrl:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalTokenBasedSapIagConnectionInfo::|public|clientId:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.ExternalTokenBasedSapIagConnectionInfo::|public|keyVaultName:string
@@ -19230,6 +19387,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernancePolicyTempl
 github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernancePolicy~~>AdditionalDataHolder; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceRelationship::|public|createdType:RelationshipCreationType
 github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceRelationship::|public|creationDateTime:Date
+github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceRelationship::|public|expirationDateTime:Date
 github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceRelationship::|public|governedTenantId:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceRelationship::|public|governedTenantName:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceRelationship::|public|governingTenantId:string
@@ -19247,7 +19405,12 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceRequest::|p
 github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceRequest::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceRequest::|public|policySnapshot:RelationshipPolicy
 github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceRequest::|public|requestDateTime:Date
+github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceRequest::|public|requestType:GovernanceRequestType
 github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceRequest::|public|status:RequestStatus
+github.com/microsoft/Agents-M365Copilot/typescript/.models.governanceRequestType::0000-initial
+github.com/microsoft/Agents-M365Copilot/typescript/.models.governanceRequestType::0001-renewal
+github.com/microsoft/Agents-M365Copilot/typescript/.models.governanceRequestType::0002-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.governanceRequestTypeObject
 github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceRequest~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceResource::|public|displayName:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.GovernanceResource::|public|externalId:string
@@ -19437,6 +19600,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.Group::|public|securi
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Group::|public|serviceProvisioningErrors:ServiceProvisioningError[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Group::|public|settings:DirectorySetting[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Group::|public|sites:Site[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.Group::|public|sponsorOf:DirectoryObject[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Group::|public|team:Team
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Group::|public|theme:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Group::|public|threads:ConversationThread[]
@@ -20428,6 +20592,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.identityGovernance.li
 github.com/microsoft/Agents-M365Copilot/typescript/.models.identityGovernance.lifecyclePolicyComplianceStatus::0001-compliant
 github.com/microsoft/Agents-M365Copilot/typescript/.models.identityGovernance.lifecyclePolicyComplianceStatus::0002-nonCompliant
 github.com/microsoft/Agents-M365Copilot/typescript/.models.identityGovernance.lifecyclePolicyComplianceStatus::0003-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.identityGovernance.lifecyclePolicyComplianceStatus::0004-warning
 github.com/microsoft/Agents-M365Copilot/typescript/.models.identityGovernance.lifecyclePolicyComplianceStatusObject
 github.com/microsoft/Agents-M365Copilot/typescript/.models.identityGovernance.LifecyclePolicyEnforcementAction::|public|AdditionalData:Record<string, unknown>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.identityGovernance.LifecyclePolicyEnforcementAction::|public|odataType:string
@@ -27955,6 +28120,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.Connect
 github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.Connection::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.Connection::|public|popProcessingRegion:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.Connection::|public|privateAccessDetails:PrivateAccessDetails
+github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.Connection::|public|privateSourceIp:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.Connection::|public|receivedBytes:number
 github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.Connection::|public|sentBytes:number
 github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.Connection::|public|sourceIp:string
@@ -28718,6 +28884,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.traffic
 github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.trafficForwardingType::0001-internet
 github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.trafficForwardingType::0002-private
 github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.trafficForwardingType::0003-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.trafficForwardingType::0004-entra
 github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.trafficForwardingTypeObject
 github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.trafficType::0000-internet
 github.com/microsoft/Agents-M365Copilot/typescript/.models.networkaccess.trafficType::0001-private
@@ -31174,6 +31341,9 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.passkeyTypes::0002-un
 github.com/microsoft/Agents-M365Copilot/typescript/.models.passkeyTypesObject
 github.com/microsoft/Agents-M365Copilot/typescript/.models.PasswordAuthenticationMethod::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.PasswordAuthenticationMethod::|public|password:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.PasswordAuthenticationMethodConfiguration::|public|allowPasswordChangeAfterSecureSignIn:boolean
+github.com/microsoft/Agents-M365Copilot/typescript/.models.PasswordAuthenticationMethodConfiguration::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.PasswordAuthenticationMethodConfiguration~~>AuthenticationMethodConfiguration; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.PasswordAuthenticationMethod~~>AuthenticationMethod; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.PasswordCredential::|public|AdditionalData:Record<string, unknown>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.PasswordCredential::|public|customKeyIdentifier:ArrayBuffer
@@ -31813,7 +31983,9 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.PlaceExecutionResult:
 github.com/microsoft/Agents-M365Copilot/typescript/.models.PlaceExecutionResult::|public|children:PlaceExecutionResult[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.PlaceExecutionResult::|public|errorEscaped:PublicError
 github.com/microsoft/Agents-M365Copilot/typescript/.models.PlaceExecutionResult::|public|odataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.PlaceExecutionResult::|public|operationType:PlaceOperationType
 github.com/microsoft/Agents-M365Copilot/typescript/.models.PlaceExecutionResult::|public|succeededPlace:Place
+github.com/microsoft/Agents-M365Copilot/typescript/.models.PlaceExecutionResult::|public|targetId:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.PlaceExecutionResult~~>AdditionalDataHolder; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.placeFeatureEnablement::0000-unknown
 github.com/microsoft/Agents-M365Copilot/typescript/.models.placeFeatureEnablement::0001-enabled
@@ -31841,6 +32013,10 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.placeOperationStatus:
 github.com/microsoft/Agents-M365Copilot/typescript/.models.placeOperationStatus::0005-expired
 github.com/microsoft/Agents-M365Copilot/typescript/.models.placeOperationStatus::0006-unknownFutureValue
 github.com/microsoft/Agents-M365Copilot/typescript/.models.placeOperationStatusObject
+github.com/microsoft/Agents-M365Copilot/typescript/.models.placeOperationType::0000-upsert
+github.com/microsoft/Agents-M365Copilot/typescript/.models.placeOperationType::0001-delete
+github.com/microsoft/Agents-M365Copilot/typescript/.models.placeOperationType::0002-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.placeOperationTypeObject
 github.com/microsoft/Agents-M365Copilot/typescript/.models.PlaceOperation~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.PlaceServicePlanInfo::|public|AdditionalData:Record<string, unknown>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.PlaceServicePlanInfo::|public|odataType:string
@@ -35754,6 +35930,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.RelationshipPolicy::|
 github.com/microsoft/Agents-M365Copilot/typescript/.models.RelationshipPolicy::|public|multiTenantApplicationsToProvision:MultiTenantApplicationsToProvisionSnapshot[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.RelationshipPolicy::|public|odataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.RelationshipPolicy::|public|policyId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.RelationshipPolicy::|public|relationshipLifetimeInDays:number
 github.com/microsoft/Agents-M365Copilot/typescript/.models.RelationshipPolicy::|public|version:number
 github.com/microsoft/Agents-M365Copilot/typescript/.models.RelationshipPolicy~~>AdditionalDataHolder; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.relationshipStatus::0000-active
@@ -36880,6 +37057,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.Room::|public|emailAd
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Room::|public|floorLabel:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Room::|public|floorNumber:number
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Room::|public|isTeamsEnabled:boolean
+github.com/microsoft/Agents-M365Copilot/typescript/.models.Room::|public|mode:PlaceMode
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Room::|public|nickname:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Room::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Room::|public|teamsEnabledState:PlaceFeatureEnablement
@@ -37729,6 +37907,25 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AlertEvidenc
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AlertEvidence::|public|tags:string[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AlertEvidence::|public|verdict:EvidenceVerdict
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AlertEvidence~~>AdditionalDataHolder; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AlertGroupingConfiguration::|public|AdditionalData:Record<string, unknown>
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AlertGroupingConfiguration::|public|groupByAlertFields:AlertGroupingFields
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AlertGroupingConfiguration::|public|groupByCustomFields:string[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AlertGroupingConfiguration::|public|groupByEntities:IncidentGroupingEntityTypes
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AlertGroupingConfiguration::|public|isEnabled:boolean
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AlertGroupingConfiguration::|public|lookbackDuration:Duration
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AlertGroupingConfiguration::|public|matchingMethod:AlertGroupingMatchingMethod
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AlertGroupingConfiguration::|public|odataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AlertGroupingConfiguration~~>AdditionalDataHolder; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.alertGroupingFields::0000-none
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.alertGroupingFields::0001-displayName
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.alertGroupingFields::0002-severity
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.alertGroupingFields::0003-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.alertGroupingFieldsObject
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.alertGroupingMatchingMethod::0000-allEntities
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.alertGroupingMatchingMethod::0001-ruleOnly
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.alertGroupingMatchingMethod::0002-selected
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.alertGroupingMatchingMethod::0003-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.alertGroupingMatchingMethodObject
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.alertSeverity::0000-unknown
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.alertSeverity::0001-informational
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.alertSeverity::0002-low
@@ -38657,6 +38854,8 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AutomatedAct
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AutomatedActionSet::|public|stopAndQuarantineFiles:StopAndQuarantineFileAction[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AutomatedActionSet~~>AdditionalDataHolder; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AutomatedAction~~>AdditionalDataHolder; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AutomationRoot::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AutomationRoot~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AutonomousSystem::|public|AdditionalData:Record<string, unknown>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AutonomousSystem::|public|name:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.AutonomousSystem::|public|number:number
@@ -39655,6 +39854,13 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security.contentManag
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.contentManagement::serializeRepositoryWorkloadIdentityFederation(writer:SerializationWriter; RepositoryWorkloadIdentityFederation:RepositoryWorkloadIdentityFederation={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.contentManagement::serializeServicePrincipalDeploymentIdentity(writer:SerializationWriter; ServicePrincipalDeploymentIdentity:ServicePrincipalDeploymentIdentity={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.contentManagement::serializeSystemData(writer:SerializationWriter; SystemData:SystemData={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.ContentProvenance::|public|AdditionalData:Record<string, unknown>
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.ContentProvenance::|public|contentId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.ContentProvenance::|public|contentVersion:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.ContentProvenance::|public|odataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.ContentProvenance::|public|packageId:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.ContentProvenance::|public|packageVersion:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.ContentProvenance~~>AdditionalDataHolder; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.ContentStoreMetadataRecord::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.ContentStoreMetadataRecord~~>AuditData; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.CopilotAgentManagementAuditRecord::|public|OdataType:string
@@ -39818,6 +40024,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security.DetectionAct
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.DetectionAction::|public|organizationalScope:OrganizationalScope
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.DetectionAction::|public|responseActions:ResponseAction[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.DetectionAction~~>AdditionalDataHolder; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.DetectionRule::|public|contentProvenance:ContentProvenance
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.DetectionRule::|public|createdBy:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.DetectionRule::|public|createdDateTime:Date
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.DetectionRule::|public|description:string
@@ -41297,9 +41504,34 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security.Incident::|p
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.Incident::|public|systemTags:string[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.Incident::|public|tenantId:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.IncidentConfiguration::|public|AdditionalData:Record<string, unknown>
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.IncidentConfiguration::|public|alertGroupingConfiguration:AlertGroupingConfiguration
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.IncidentConfiguration::|public|isExcludedFromIncidentCorrelation:boolean
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.IncidentConfiguration::|public|odataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.IncidentConfiguration~~>AdditionalDataHolder; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0000-none
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0001-url
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0002-user
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0003-file
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0004-machine
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0005-ip
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0006-process
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0007-mailbox
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0008-mailCluster
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0009-mailMessage
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0010-securityGroup
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0011-registryValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0012-cloudApplication
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0013-oAuthApplication
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0014-cloudLogonSession
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0015-azureResource
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0016-amazonResource
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0017-googleCloudResource
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0018-teamsMessage
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0019-iotDevice
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0020-dns
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0021-aiAgent
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypes::0022-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentGroupingEntityTypesObject
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentStatus::0000-active
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentStatus::0001-resolved
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security.incidentStatus::0002-inProgress
@@ -43538,6 +43770,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAlert
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAlertCustomDetailsFromDiscriminatorValue(parseNode:ParseNode):AlertCustomDetails
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAlertEvidenceFromDiscriminatorValue(parseNode:ParseNode):AlertEvidence
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAlertFromDiscriminatorValue(parseNode:ParseNode):Alert
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAlertGroupingConfigurationFromDiscriminatorValue(parseNode:ParseNode):AlertGroupingConfiguration
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAlertSubmissionAuditRecordFromDiscriminatorValue(parseNode:ParseNode):AlertSubmissionAuditRecord
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAlertSubmissionResultDetailAuditRecordFromDiscriminatorValue(parseNode:ParseNode):AlertSubmissionResultDetailAuditRecord
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAlertTemplateFromDiscriminatorValue(parseNode:ParseNode):AlertTemplate
@@ -43572,6 +43805,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAutho
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAutoAuditingConfigurationFromDiscriminatorValue(parseNode:ParseNode):AutoAuditingConfiguration
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAutomatedActionFromDiscriminatorValue(parseNode:ParseNode):AutomatedAction
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAutomatedActionSetFromDiscriminatorValue(parseNode:ParseNode):AutomatedActionSet
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAutomationRootFromDiscriminatorValue(parseNode:ParseNode):AutomationRoot
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAutonomousSystemFromDiscriminatorValue(parseNode:ParseNode):AutonomousSystem
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAzfwApplicationRuleAggregationEventRecordFromDiscriminatorValue(parseNode:ParseNode):AzfwApplicationRuleAggregationEventRecord
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createAzfwDnsQueryEventRecordFromDiscriminatorValue(parseNode:ParseNode):AzfwDnsQueryEventRecord
@@ -43646,6 +43880,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createConsu
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createContainerEvidenceFromDiscriminatorValue(parseNode:ParseNode):ContainerEvidence
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createContainerImageEvidenceFromDiscriminatorValue(parseNode:ParseNode):ContainerImageEvidence
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createContainerRegistryEvidenceFromDiscriminatorValue(parseNode:ParseNode):ContainerRegistryEvidence
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createContentProvenanceFromDiscriminatorValue(parseNode:ParseNode):ContentProvenance
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createContentStoreMetadataRecordFromDiscriminatorValue(parseNode:ParseNode):ContentStoreMetadataRecord
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createCopilotAgentManagementAuditRecordFromDiscriminatorValue(parseNode:ParseNode):CopilotAgentManagementAuditRecord
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::createCopilotForSecurityLoggingAuditRecordFromDiscriminatorValue(parseNode:ParseNode):CopilotForSecurityLoggingAuditRecord
@@ -44288,6 +44523,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserialize
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAlertComment(AlertComment:AlertComment={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAlertCustomDetails(AlertCustomDetails:AlertCustomDetails={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAlertEvidence(AlertEvidence:AlertEvidence={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAlertGroupingConfiguration(AlertGroupingConfiguration:AlertGroupingConfiguration={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAlertSubmissionAuditRecord(AlertSubmissionAuditRecord:AlertSubmissionAuditRecord={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAlertSubmissionResultDetailAuditRecord(AlertSubmissionResultDetailAuditRecord:AlertSubmissionResultDetailAuditRecord={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAlertTemplate(AlertTemplate:AlertTemplate={}):Record<string, (node: ParseNode) => void>
@@ -44322,6 +44558,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserialize
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAutoAuditingConfiguration(AutoAuditingConfiguration:AutoAuditingConfiguration={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAutomatedAction(AutomatedAction:AutomatedAction={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAutomatedActionSet(AutomatedActionSet:AutomatedActionSet={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAutomationRoot(AutomationRoot:AutomationRoot={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAutonomousSystem(AutonomousSystem:AutonomousSystem={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAzfwApplicationRuleAggregationEventRecord(AzfwApplicationRuleAggregationEventRecord:AzfwApplicationRuleAggregationEventRecord={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoAzfwDnsQueryEventRecord(AzfwDnsQueryEventRecord:AzfwDnsQueryEventRecord={}):Record<string, (node: ParseNode) => void>
@@ -44396,6 +44633,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserialize
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoContainerEvidence(ContainerEvidence:ContainerEvidence={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoContainerImageEvidence(ContainerImageEvidence:ContainerImageEvidence={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoContainerRegistryEvidence(ContainerRegistryEvidence:ContainerRegistryEvidence={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoContentProvenance(ContentProvenance:ContentProvenance={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoContentStoreMetadataRecord(ContentStoreMetadataRecord:ContentStoreMetadataRecord={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoCopilotAgentManagementAuditRecord(CopilotAgentManagementAuditRecord:CopilotAgentManagementAuditRecord={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::deserializeIntoCopilotForSecurityLoggingAuditRecord(CopilotForSecurityLoggingAuditRecord:CopilotForSecurityLoggingAuditRecord={}):Record<string, (node: ParseNode) => void>
@@ -45038,6 +45276,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAl
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAlertComment(writer:SerializationWriter; AlertComment:AlertComment={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAlertCustomDetails(writer:SerializationWriter; AlertCustomDetails:AlertCustomDetails={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAlertEvidence(writer:SerializationWriter; AlertEvidence:AlertEvidence={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAlertGroupingConfiguration(writer:SerializationWriter; AlertGroupingConfiguration:AlertGroupingConfiguration={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAlertSubmissionAuditRecord(writer:SerializationWriter; AlertSubmissionAuditRecord:AlertSubmissionAuditRecord={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAlertSubmissionResultDetailAuditRecord(writer:SerializationWriter; AlertSubmissionResultDetailAuditRecord:AlertSubmissionResultDetailAuditRecord={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAlertTemplate(writer:SerializationWriter; AlertTemplate:AlertTemplate={}; isSerializingDerivedType?:boolean=false):void
@@ -45072,6 +45311,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAu
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAutoAuditingConfiguration(writer:SerializationWriter; AutoAuditingConfiguration:AutoAuditingConfiguration={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAutomatedAction(writer:SerializationWriter; AutomatedAction:AutomatedAction={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAutomatedActionSet(writer:SerializationWriter; AutomatedActionSet:AutomatedActionSet={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAutomationRoot(writer:SerializationWriter; AutomationRoot:AutomationRoot={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAutonomousSystem(writer:SerializationWriter; AutonomousSystem:AutonomousSystem={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAzfwApplicationRuleAggregationEventRecord(writer:SerializationWriter; AzfwApplicationRuleAggregationEventRecord:AzfwApplicationRuleAggregationEventRecord={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeAzfwDnsQueryEventRecord(writer:SerializationWriter; AzfwDnsQueryEventRecord:AzfwDnsQueryEventRecord={}; isSerializingDerivedType?:boolean=false):void
@@ -45146,6 +45386,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeCo
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeContainerEvidence(writer:SerializationWriter; ContainerEvidence:ContainerEvidence={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeContainerImageEvidence(writer:SerializationWriter; ContainerImageEvidence:ContainerImageEvidence={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeContainerRegistryEvidence(writer:SerializationWriter; ContainerRegistryEvidence:ContainerRegistryEvidence={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeContentProvenance(writer:SerializationWriter; ContentProvenance:ContentProvenance={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeContentStoreMetadataRecord(writer:SerializationWriter; ContentStoreMetadataRecord:ContentStoreMetadataRecord={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeCopilotAgentManagementAuditRecord(writer:SerializationWriter; CopilotAgentManagementAuditRecord:CopilotAgentManagementAuditRecord={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models.security::serializeCopilotForSecurityLoggingAuditRecord(writer:SerializationWriter; CopilotForSecurityLoggingAuditRecord:CopilotForSecurityLoggingAuditRecord={}; isSerializingDerivedType?:boolean=false):void
@@ -46826,6 +47067,10 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.sharingLevelOfDetails
 github.com/microsoft/Agents-M365Copilot/typescript/.models.SharingLink::|public|AdditionalData:Record<string, unknown>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.SharingLink::|public|application:Identity
 github.com/microsoft/Agents-M365Copilot/typescript/.models.SharingLink::|public|configuratorUrl:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.SharingLink::|public|createdBy:SharePointIdentitySet
+github.com/microsoft/Agents-M365Copilot/typescript/.models.SharingLink::|public|createdDateTime:Date
+github.com/microsoft/Agents-M365Copilot/typescript/.models.SharingLink::|public|lastModifiedBy:SharePointIdentitySet
+github.com/microsoft/Agents-M365Copilot/typescript/.models.SharingLink::|public|lastModifiedDateTime:Date
 github.com/microsoft/Agents-M365Copilot/typescript/.models.SharingLink::|public|odataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.SharingLink::|public|preventsDownload:boolean
 github.com/microsoft/Agents-M365Copilot/typescript/.models.SharingLink::|public|scope:string
@@ -48262,6 +48507,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.Team::|public|install
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Team::|public|internalId:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Team::|public|isArchived:boolean
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Team::|public|isMembershipLimitedToOwners:boolean
+github.com/microsoft/Agents-M365Copilot/typescript/.models.Team::|public|joinRequests:TeamJoinRequest[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Team::|public|members:ConversationMember[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Team::|public|memberSettings:TeamMemberSettings
 github.com/microsoft/Agents-M365Copilot/typescript/.models.Team::|public|messagingSettings:TeamMessagingSettings
@@ -48324,6 +48570,10 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.TeamJoiningEnabledEve
 github.com/microsoft/Agents-M365Copilot/typescript/.models.TeamJoiningEnabledEventMessageDetail::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.TeamJoiningEnabledEventMessageDetail::|public|teamId:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.TeamJoiningEnabledEventMessageDetail~~>EventMessageDetail; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.TeamJoinRequest::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.TeamJoinRequest::|public|requester:IdentitySet
+github.com/microsoft/Agents-M365Copilot/typescript/.models.TeamJoinRequest::|public|sponsors:IdentitySet[]
+github.com/microsoft/Agents-M365Copilot/typescript/.models.TeamJoinRequest~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.TeamMemberSettings::|public|AdditionalData:Record<string, unknown>
 github.com/microsoft/Agents-M365Copilot/typescript/.models.TeamMemberSettings::|public|allowAddRemoveApps:boolean
 github.com/microsoft/Agents-M365Copilot/typescript/.models.TeamMemberSettings::|public|allowCreatePrivateChannels:boolean
@@ -49213,6 +49463,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.TenantGovernancePolic
 github.com/microsoft/Agents-M365Copilot/typescript/.models.TenantGovernancePolicyTemplate::|public|lastModifiedDateTime:Date
 github.com/microsoft/Agents-M365Copilot/typescript/.models.TenantGovernancePolicyTemplate::|public|multiTenantApplicationsToProvision:MultiTenantApplicationsToProvision[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.TenantGovernancePolicyTemplate::|public|OdataType:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.TenantGovernancePolicyTemplate::|public|relationshipLifetimeInDays:number
 github.com/microsoft/Agents-M365Copilot/typescript/.models.TenantGovernancePolicyTemplate::|public|version:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.TenantGovernancePolicyTemplate~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.TenantGovernanceSetting::|public|canReceiveInvitations:boolean
@@ -50462,6 +50713,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.UsedInsight::|public|
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UsedInsight::|public|resourceVisualization:ResourceVisualization
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UsedInsight~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.User::|public|aboutMe:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.User::|public|accessibleTenants:AccessibleTenant[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.User::|public|accountEnabled:boolean
 github.com/microsoft/Agents-M365Copilot/typescript/.models.User::|public|activities:UserActivity[]
 github.com/microsoft/Agents-M365Copilot/typescript/.models.User::|public|adhocCalls:AdhocCall[]
@@ -51430,6 +51682,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.UserPFXCertificate::|
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UserPFXCertificate::|public|encryptedPfxPassword:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UserPFXCertificate::|public|expirationDateTime:Date
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UserPFXCertificate::|public|intendedPurpose:UserPfxIntendedPurpose
+github.com/microsoft/Agents-M365Copilot/typescript/.models.UserPFXCertificate::|public|keyAlgorithm:UserPfxCertificateKeyAlgorithm
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UserPFXCertificate::|public|keyName:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UserPFXCertificate::|public|lastModifiedDateTime:Date
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UserPFXCertificate::|public|OdataType:string
@@ -51438,6 +51691,11 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.UserPFXCertificate::|
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UserPFXCertificate::|public|startDateTime:Date
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UserPFXCertificate::|public|thumbprint:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UserPFXCertificate::|public|userPrincipalName:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.userPfxCertificateKeyAlgorithm::0000-unknown
+github.com/microsoft/Agents-M365Copilot/typescript/.models.userPfxCertificateKeyAlgorithm::0001-rsa
+github.com/microsoft/Agents-M365Copilot/typescript/.models.userPfxCertificateKeyAlgorithm::0002-ecc
+github.com/microsoft/Agents-M365Copilot/typescript/.models.userPfxCertificateKeyAlgorithm::0003-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.userPfxCertificateKeyAlgorithmObject
 github.com/microsoft/Agents-M365Copilot/typescript/.models.UserPFXCertificate~~>Entity; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.userPfxIntendedPurpose::0000-unassigned
 github.com/microsoft/Agents-M365Copilot/typescript/.models.userPfxIntendedPurpose::0001-smimeEncryption
@@ -56044,6 +56302,8 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.WinGetApp::|public|in
 github.com/microsoft/Agents-M365Copilot/typescript/.models.WinGetApp::|public|manifestHash:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.WinGetApp::|public|OdataType:string
 github.com/microsoft/Agents-M365Copilot/typescript/.models.WinGetApp::|public|packageIdentifier:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.WinGetApp::|public|repositoryDetail:string
+github.com/microsoft/Agents-M365Copilot/typescript/.models.WinGetApp::|public|repositoryType:WinGetRepositoryType
 github.com/microsoft/Agents-M365Copilot/typescript/.models.WinGetAppAssignmentSettings::|public|installTimeSettings:WinGetAppInstallTimeSettings
 github.com/microsoft/Agents-M365Copilot/typescript/.models.WinGetAppAssignmentSettings::|public|notifications:WinGetAppNotification
 github.com/microsoft/Agents-M365Copilot/typescript/.models.WinGetAppAssignmentSettings::|public|OdataType:string
@@ -56070,6 +56330,10 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models.WinGetAppRestartSetti
 github.com/microsoft/Agents-M365Copilot/typescript/.models.WinGetAppRestartSettings::|public|restartNotificationSnoozeDurationInMinutes:number
 github.com/microsoft/Agents-M365Copilot/typescript/.models.WinGetAppRestartSettings~~>AdditionalDataHolder; Parsable
 github.com/microsoft/Agents-M365Copilot/typescript/.models.WinGetApp~~>MobileApp; Parsable
+github.com/microsoft/Agents-M365Copilot/typescript/.models.winGetRepositoryType::0000-microsoftStore
+github.com/microsoft/Agents-M365Copilot/typescript/.models.winGetRepositoryType::0001-windowsPackageManagerCommunity
+github.com/microsoft/Agents-M365Copilot/typescript/.models.winGetRepositoryType::0002-unknownFutureValue
+github.com/microsoft/Agents-M365Copilot/typescript/.models.winGetRepositoryTypeObject
 github.com/microsoft/Agents-M365Copilot/typescript/.models.wiredNetworkAuthenticationMethod::0000-certificate
 github.com/microsoft/Agents-M365Copilot/typescript/.models.wiredNetworkAuthenticationMethod::0001-usernameAndPassword
 github.com/microsoft/Agents-M365Copilot/typescript/.models.wiredNetworkAuthenticationMethod::0002-derivedCredential
@@ -56771,6 +57035,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::createAccessActionFr
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createAccessDriftDetailFromDiscriminatorValue(parseNode:ParseNode):AccessDriftDetail
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createAccessDriftReportFromDiscriminatorValue(parseNode:ParseNode):AccessDriftReport
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createAccessDriftSummaryFromDiscriminatorValue(parseNode:ParseNode):AccessDriftSummary
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createAccessibleTenantFromDiscriminatorValue(parseNode:ParseNode):AccessibleTenant
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createAccessPackageAnswerChoiceFromDiscriminatorValue(parseNode:ParseNode):AccessPackageAnswerChoice
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createAccessPackageAnswerFromDiscriminatorValue(parseNode:ParseNode):AccessPackageAnswer
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createAccessPackageAnswerStringFromDiscriminatorValue(parseNode:ParseNode):AccessPackageAnswerString
@@ -57440,6 +57705,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::createChannelDeleted
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createChannelDescriptionUpdatedEventMessageDetailFromDiscriminatorValue(parseNode:ParseNode):ChannelDescriptionUpdatedEventMessageDetail
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createChannelFromDiscriminatorValue(parseNode:ParseNode):Channel
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createChannelIdentityFromDiscriminatorValue(parseNode:ParseNode):ChannelIdentity
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createChannelJoinRequestFromDiscriminatorValue(parseNode:ParseNode):ChannelJoinRequest
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createChannelModerationSettingsFromDiscriminatorValue(parseNode:ParseNode):ChannelModerationSettings
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createChannelRenamedEventMessageDetailFromDiscriminatorValue(parseNode:ParseNode):ChannelRenamedEventMessageDetail
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createChannelSetAsFavoriteByDefaultEventMessageDetailFromDiscriminatorValue(parseNode:ParseNode):ChannelSetAsFavoriteByDefaultEventMessageDetail
@@ -57664,6 +57930,9 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::createConditionalAcc
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createConditionalAccessPlatformsFromDiscriminatorValue(parseNode:ParseNode):ConditionalAccessPlatforms
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createConditionalAccessPolicyDetailFromDiscriminatorValue(parseNode:ParseNode):ConditionalAccessPolicyDetail
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createConditionalAccessPolicyFromDiscriminatorValue(parseNode:ParseNode):ConditionalAccessPolicy
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createConditionalAccessPolicyPlanFromDiscriminatorValue(parseNode:ParseNode):ConditionalAccessPolicyPlan
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createConditionalAccessPolicyRuleControlsFromDiscriminatorValue(parseNode:ParseNode):ConditionalAccessPolicyRuleControls
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createConditionalAccessPolicyRuleFromDiscriminatorValue(parseNode:ParseNode):ConditionalAccessPolicyRule
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createConditionalAccessRootFromDiscriminatorValue(parseNode:ParseNode):ConditionalAccessRoot
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createConditionalAccessRuleSatisfiedFromDiscriminatorValue(parseNode:ParseNode):ConditionalAccessRuleSatisfied
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createConditionalAccessSessionControlFromDiscriminatorValue(parseNode:ParseNode):ConditionalAccessSessionControl
@@ -57919,6 +58188,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::createDelegatedAdmin
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createDelegatedAdminAccessContainerFromDiscriminatorValue(parseNode:ParseNode):DelegatedAdminAccessContainer
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createDelegatedAdminAccessDetailsFromDiscriminatorValue(parseNode:ParseNode):DelegatedAdminAccessDetails
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createDelegatedAdminCustomerFromDiscriminatorValue(parseNode:ParseNode):DelegatedAdminCustomer
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createDelegatedAdminCustomerViewpointFromDiscriminatorValue(parseNode:ParseNode):DelegatedAdminCustomerViewpoint
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createDelegatedAdministrationRoleAssignmentFromDiscriminatorValue(parseNode:ParseNode):DelegatedAdministrationRoleAssignment
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createDelegatedAdministrationRoleAssignmentSnapshotFromDiscriminatorValue(parseNode:ParseNode):DelegatedAdministrationRoleAssignmentSnapshot
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createDelegatedAdminRelationshipCustomerParticipantFromDiscriminatorValue(parseNode:ParseNode):DelegatedAdminRelationshipCustomerParticipant
@@ -58013,6 +58283,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::createDeviceEnrollme
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createDeviceEnrollmentPlatformRestrictionFromDiscriminatorValue(parseNode:ParseNode):DeviceEnrollmentPlatformRestriction
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createDeviceEnrollmentPlatformRestrictionsConfigurationFromDiscriminatorValue(parseNode:ParseNode):DeviceEnrollmentPlatformRestrictionsConfiguration
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createDeviceEnrollmentWindowsHelloForBusinessConfigurationFromDiscriminatorValue(parseNode:ParseNode):DeviceEnrollmentWindowsHelloForBusinessConfiguration
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createDeviceESimStatusFromDiscriminatorValue(parseNode:ParseNode):DeviceESimStatus
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createDeviceExchangeAccessStateSummaryFromDiscriminatorValue(parseNode:ParseNode):DeviceExchangeAccessStateSummary
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createDeviceFromDiscriminatorValue(parseNode:ParseNode):Device
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createDeviceGeoLocationFromDiscriminatorValue(parseNode:ParseNode):DeviceGeoLocation
@@ -58409,6 +58680,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::createEnumeratedScop
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createEnumeratedScopesFromDiscriminatorValue(parseNode:ParseNode):EnumeratedScopes
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createErrorDetailFromDiscriminatorValue(parseNode:ParseNode):ErrorDetail
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createErrorEscapedFromDiscriminatorValue(parseNode:ParseNode):ErrorEscaped
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createESimProfileFromDiscriminatorValue(parseNode:ParseNode):ESimProfile
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createEvaluateLabelJobResponseFromDiscriminatorValue(parseNode:ParseNode):EvaluateLabelJobResponse
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createEvaluateLabelJobResultFromDiscriminatorValue(parseNode:ParseNode):EvaluateLabelJobResult
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createEvaluateLabelJobResultGroupFromDiscriminatorValue(parseNode:ParseNode):EvaluateLabelJobResultGroup
@@ -58450,6 +58722,9 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::createExtensionPrope
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createExtensionSchemaPropertyFromDiscriminatorValue(parseNode:ParseNode):ExtensionSchemaProperty
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalAuthenticationMethodConfigurationFromDiscriminatorValue(parseNode:ParseNode):ExternalAuthenticationMethodConfiguration
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalAuthenticationMethodFromDiscriminatorValue(parseNode:ParseNode):ExternalAuthenticationMethod
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalConfigurationDriftFromDiscriminatorValue(parseNode:ParseNode):ExternalConfigurationDrift
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalConfigurationMonitorFromDiscriminatorValue(parseNode:ParseNode):ExternalConfigurationMonitor
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalConfigurationMonitoringResultFromDiscriminatorValue(parseNode:ParseNode):ExternalConfigurationMonitoringResult
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalConnectionFromDiscriminatorValue(parseNode:ParseNode):ExternalConnection
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalDomainFederationFromDiscriminatorValue(parseNode:ParseNode):ExternalDomainFederation
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalDomainNameFromDiscriminatorValue(parseNode:ParseNode):ExternalDomainName
@@ -58471,6 +58746,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalProfil
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalSapAcConnectionInfoFromDiscriminatorValue(parseNode:ParseNode):ExternalSapAcConnectionInfo
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalSponsorsFromDiscriminatorValue(parseNode:ParseNode):ExternalSponsors
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalTenantMonitorsFromDiscriminatorValue(parseNode:ParseNode):ExternalTenantMonitors
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalTenantsFromDiscriminatorValue(parseNode:ParseNode):ExternalTenants
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalTokenBasedSapIagConnectionInfoFromDiscriminatorValue(parseNode:ParseNode):ExternalTokenBasedSapIagConnectionInfo
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalUserProfileFromDiscriminatorValue(parseNode:ParseNode):ExternalUserProfile
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createExternalUsersSelfServiceSignUpEventsFlowFromDiscriminatorValue(parseNode:ParseNode):ExternalUsersSelfServiceSignUpEventsFlow
@@ -59388,6 +59664,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::createPartnerInforma
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createPartnersFromDiscriminatorValue(parseNode:ParseNode):Partners
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createPasskeyAuthenticationMethodTargetFromDiscriminatorValue(parseNode:ParseNode):PasskeyAuthenticationMethodTarget
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createPasskeyProfileFromDiscriminatorValue(parseNode:ParseNode):PasskeyProfile
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createPasswordAuthenticationMethodConfigurationFromDiscriminatorValue(parseNode:ParseNode):PasswordAuthenticationMethodConfiguration
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createPasswordAuthenticationMethodFromDiscriminatorValue(parseNode:ParseNode):PasswordAuthenticationMethod
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createPasswordCredentialConfigurationFromDiscriminatorValue(parseNode:ParseNode):PasswordCredentialConfiguration
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createPasswordCredentialFromDiscriminatorValue(parseNode:ParseNode):PasswordCredential
@@ -60188,6 +60465,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::createTeamGuestSetti
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createTeamInfoFromDiscriminatorValue(parseNode:ParseNode):TeamInfo
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createTeamJoiningDisabledEventMessageDetailFromDiscriminatorValue(parseNode:ParseNode):TeamJoiningDisabledEventMessageDetail
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createTeamJoiningEnabledEventMessageDetailFromDiscriminatorValue(parseNode:ParseNode):TeamJoiningEnabledEventMessageDetail
+github.com/microsoft/Agents-M365Copilot/typescript/.models::createTeamJoinRequestFromDiscriminatorValue(parseNode:ParseNode):TeamJoinRequest
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createTeamMemberSettingsFromDiscriminatorValue(parseNode:ParseNode):TeamMemberSettings
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createTeamMessagingSettingsFromDiscriminatorValue(parseNode:ParseNode):TeamMessagingSettings
 github.com/microsoft/Agents-M365Copilot/typescript/.models::createTeamRenamedEventMessageDetailFromDiscriminatorValue(parseNode:ParseNode):TeamRenamedEventMessageDetail
@@ -60896,6 +61174,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoAcces
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoAccessDriftDetail(AccessDriftDetail:AccessDriftDetail={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoAccessDriftReport(AccessDriftReport:AccessDriftReport={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoAccessDriftSummary(AccessDriftSummary:AccessDriftSummary={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoAccessibleTenant(AccessibleTenant:AccessibleTenant={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoAccessPackage(AccessPackage:AccessPackage={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoAccessPackageAnswer(AccessPackageAnswer:AccessPackageAnswer={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoAccessPackageAnswerChoice(AccessPackageAnswerChoice:AccessPackageAnswerChoice={}):Record<string, (node: ParseNode) => void>
@@ -61565,6 +61844,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoChann
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoChannelDeletedEventMessageDetail(ChannelDeletedEventMessageDetail:ChannelDeletedEventMessageDetail={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoChannelDescriptionUpdatedEventMessageDetail(ChannelDescriptionUpdatedEventMessageDetail:ChannelDescriptionUpdatedEventMessageDetail={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoChannelIdentity(ChannelIdentity:ChannelIdentity={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoChannelJoinRequest(ChannelJoinRequest:ChannelJoinRequest={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoChannelModerationSettings(ChannelModerationSettings:ChannelModerationSettings={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoChannelRenamedEventMessageDetail(ChannelRenamedEventMessageDetail:ChannelRenamedEventMessageDetail={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoChannelSetAsFavoriteByDefaultEventMessageDetail(ChannelSetAsFavoriteByDefaultEventMessageDetail:ChannelSetAsFavoriteByDefaultEventMessageDetail={}):Record<string, (node: ParseNode) => void>
@@ -61789,6 +62069,9 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoCondi
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoConditionalAccessPlatforms(ConditionalAccessPlatforms:ConditionalAccessPlatforms={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoConditionalAccessPolicy(ConditionalAccessPolicy:ConditionalAccessPolicy={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoConditionalAccessPolicyDetail(ConditionalAccessPolicyDetail:ConditionalAccessPolicyDetail={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoConditionalAccessPolicyPlan(ConditionalAccessPolicyPlan:ConditionalAccessPolicyPlan={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoConditionalAccessPolicyRule(ConditionalAccessPolicyRule:ConditionalAccessPolicyRule={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoConditionalAccessPolicyRuleControls(ConditionalAccessPolicyRuleControls:ConditionalAccessPolicyRuleControls={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoConditionalAccessRoot(ConditionalAccessRoot:ConditionalAccessRoot={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoConditionalAccessRuleSatisfied(ConditionalAccessRuleSatisfied:ConditionalAccessRuleSatisfied={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoConditionalAccessSessionControl(ConditionalAccessSessionControl:ConditionalAccessSessionControl={}):Record<string, (node: ParseNode) => void>
@@ -62044,6 +62327,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDeleg
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDelegatedAdminAccessContainer(DelegatedAdminAccessContainer:DelegatedAdminAccessContainer={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDelegatedAdminAccessDetails(DelegatedAdminAccessDetails:DelegatedAdminAccessDetails={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDelegatedAdminCustomer(DelegatedAdminCustomer:DelegatedAdminCustomer={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDelegatedAdminCustomerViewpoint(DelegatedAdminCustomerViewpoint:DelegatedAdminCustomerViewpoint={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDelegatedAdministrationRoleAssignment(DelegatedAdministrationRoleAssignment:DelegatedAdministrationRoleAssignment={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDelegatedAdministrationRoleAssignmentSnapshot(DelegatedAdministrationRoleAssignmentSnapshot:DelegatedAdministrationRoleAssignmentSnapshot={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDelegatedAdminRelationship(DelegatedAdminRelationship:DelegatedAdminRelationship={}):Record<string, (node: ParseNode) => void>
@@ -62139,6 +62423,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDevic
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDeviceEnrollmentPlatformRestrictionConfiguration(DeviceEnrollmentPlatformRestrictionConfiguration:DeviceEnrollmentPlatformRestrictionConfiguration={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDeviceEnrollmentPlatformRestrictionsConfiguration(DeviceEnrollmentPlatformRestrictionsConfiguration:DeviceEnrollmentPlatformRestrictionsConfiguration={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDeviceEnrollmentWindowsHelloForBusinessConfiguration(DeviceEnrollmentWindowsHelloForBusinessConfiguration:DeviceEnrollmentWindowsHelloForBusinessConfiguration={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDeviceESimStatus(DeviceESimStatus:DeviceESimStatus={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDeviceExchangeAccessStateSummary(DeviceExchangeAccessStateSummary:DeviceExchangeAccessStateSummary={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDeviceGeoLocation(DeviceGeoLocation:DeviceGeoLocation={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoDeviceHealth(DeviceHealth:DeviceHealth={}):Record<string, (node: ParseNode) => void>
@@ -62534,6 +62819,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoEnume
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoEnumeratedScopeSensitivityLabels(EnumeratedScopeSensitivityLabels:EnumeratedScopeSensitivityLabels={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoErrorDetail(ErrorDetail:ErrorDetail={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoErrorEscaped(ErrorEscaped:ErrorEscaped={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoESimProfile(ESimProfile:ESimProfile={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoEvaluateLabelJobResponse(EvaluateLabelJobResponse:EvaluateLabelJobResponse={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoEvaluateLabelJobResult(EvaluateLabelJobResult:EvaluateLabelJobResult={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoEvaluateLabelJobResultGroup(EvaluateLabelJobResultGroup:EvaluateLabelJobResultGroup={}):Record<string, (node: ParseNode) => void>
@@ -62576,6 +62862,9 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExten
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternal(External:External={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalAuthenticationMethod(ExternalAuthenticationMethod:ExternalAuthenticationMethod={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalAuthenticationMethodConfiguration(ExternalAuthenticationMethodConfiguration:ExternalAuthenticationMethodConfiguration={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalConfigurationDrift(ExternalConfigurationDrift:ExternalConfigurationDrift={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalConfigurationMonitor(ExternalConfigurationMonitor:ExternalConfigurationMonitor={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalConfigurationMonitoringResult(ExternalConfigurationMonitoringResult:ExternalConfigurationMonitoringResult={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalConnection(ExternalConnection:ExternalConnection={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalDomainFederation(ExternalDomainFederation:ExternalDomainFederation={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalDomainName(ExternalDomainName:ExternalDomainName={}):Record<string, (node: ParseNode) => void>
@@ -62596,6 +62885,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExter
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalSapAcConnectionInfo(ExternalSapAcConnectionInfo:ExternalSapAcConnectionInfo={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalSponsors(ExternalSponsors:ExternalSponsors={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalTenantMonitors(ExternalTenantMonitors:ExternalTenantMonitors={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalTenants(ExternalTenants:ExternalTenants={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalTokenBasedSapIagConnectionInfo(ExternalTokenBasedSapIagConnectionInfo:ExternalTokenBasedSapIagConnectionInfo={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalUserProfile(ExternalUserProfile:ExternalUserProfile={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoExternalUsersSelfServiceSignUpEventsFlow(ExternalUsersSelfServiceSignUpEventsFlow:ExternalUsersSelfServiceSignUpEventsFlow={}):Record<string, (node: ParseNode) => void>
@@ -63514,6 +63804,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoPartn
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoPasskeyAuthenticationMethodTarget(PasskeyAuthenticationMethodTarget:PasskeyAuthenticationMethodTarget={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoPasskeyProfile(PasskeyProfile:PasskeyProfile={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoPasswordAuthenticationMethod(PasswordAuthenticationMethod:PasswordAuthenticationMethod={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoPasswordAuthenticationMethodConfiguration(PasswordAuthenticationMethodConfiguration:PasswordAuthenticationMethodConfiguration={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoPasswordCredential(PasswordCredential:PasswordCredential={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoPasswordCredentialConfiguration(PasswordCredentialConfiguration:PasswordCredentialConfiguration={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoPasswordlessMicrosoftAuthenticatorAuthenticationMethod(PasswordlessMicrosoftAuthenticatorAuthenticationMethod:PasswordlessMicrosoftAuthenticatorAuthenticationMethod={}):Record<string, (node: ParseNode) => void>
@@ -64313,6 +64604,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoTeamG
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoTeamInfo(TeamInfo:TeamInfo={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoTeamJoiningDisabledEventMessageDetail(TeamJoiningDisabledEventMessageDetail:TeamJoiningDisabledEventMessageDetail={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoTeamJoiningEnabledEventMessageDetail(TeamJoiningEnabledEventMessageDetail:TeamJoiningEnabledEventMessageDetail={}):Record<string, (node: ParseNode) => void>
+github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoTeamJoinRequest(TeamJoinRequest:TeamJoinRequest={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoTeamMemberSettings(TeamMemberSettings:TeamMemberSettings={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoTeamMessagingSettings(TeamMessagingSettings:TeamMessagingSettings={}):Record<string, (node: ParseNode) => void>
 github.com/microsoft/Agents-M365Copilot/typescript/.models::deserializeIntoTeamRenamedEventMessageDetail(TeamRenamedEventMessageDetail:TeamRenamedEventMessageDetail={}):Record<string, (node: ParseNode) => void>
@@ -65021,6 +65313,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeAccessActio
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeAccessDriftDetail(writer:SerializationWriter; AccessDriftDetail:AccessDriftDetail={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeAccessDriftReport(writer:SerializationWriter; AccessDriftReport:AccessDriftReport={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeAccessDriftSummary(writer:SerializationWriter; AccessDriftSummary:AccessDriftSummary={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeAccessibleTenant(writer:SerializationWriter; AccessibleTenant:AccessibleTenant={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeAccessPackage(writer:SerializationWriter; AccessPackage:AccessPackage={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeAccessPackageAnswer(writer:SerializationWriter; AccessPackageAnswer:AccessPackageAnswer={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeAccessPackageAnswerChoice(writer:SerializationWriter; AccessPackageAnswerChoice:AccessPackageAnswerChoice={}; isSerializingDerivedType?:boolean=false):void
@@ -65690,6 +65983,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeChannelAdde
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeChannelDeletedEventMessageDetail(writer:SerializationWriter; ChannelDeletedEventMessageDetail:ChannelDeletedEventMessageDetail={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeChannelDescriptionUpdatedEventMessageDetail(writer:SerializationWriter; ChannelDescriptionUpdatedEventMessageDetail:ChannelDescriptionUpdatedEventMessageDetail={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeChannelIdentity(writer:SerializationWriter; ChannelIdentity:ChannelIdentity={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeChannelJoinRequest(writer:SerializationWriter; ChannelJoinRequest:ChannelJoinRequest={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeChannelModerationSettings(writer:SerializationWriter; ChannelModerationSettings:ChannelModerationSettings={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeChannelRenamedEventMessageDetail(writer:SerializationWriter; ChannelRenamedEventMessageDetail:ChannelRenamedEventMessageDetail={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeChannelSetAsFavoriteByDefaultEventMessageDetail(writer:SerializationWriter; ChannelSetAsFavoriteByDefaultEventMessageDetail:ChannelSetAsFavoriteByDefaultEventMessageDetail={}; isSerializingDerivedType?:boolean=false):void
@@ -65914,6 +66208,9 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeConditional
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeConditionalAccessPlatforms(writer:SerializationWriter; ConditionalAccessPlatforms:ConditionalAccessPlatforms={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeConditionalAccessPolicy(writer:SerializationWriter; ConditionalAccessPolicy:ConditionalAccessPolicy={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeConditionalAccessPolicyDetail(writer:SerializationWriter; ConditionalAccessPolicyDetail:ConditionalAccessPolicyDetail={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeConditionalAccessPolicyPlan(writer:SerializationWriter; ConditionalAccessPolicyPlan:ConditionalAccessPolicyPlan={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeConditionalAccessPolicyRule(writer:SerializationWriter; ConditionalAccessPolicyRule:ConditionalAccessPolicyRule={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeConditionalAccessPolicyRuleControls(writer:SerializationWriter; ConditionalAccessPolicyRuleControls:ConditionalAccessPolicyRuleControls={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeConditionalAccessRoot(writer:SerializationWriter; ConditionalAccessRoot:ConditionalAccessRoot={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeConditionalAccessRuleSatisfied(writer:SerializationWriter; ConditionalAccessRuleSatisfied:ConditionalAccessRuleSatisfied={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeConditionalAccessSessionControl(writer:SerializationWriter; ConditionalAccessSessionControl:ConditionalAccessSessionControl={}; isSerializingDerivedType?:boolean=false):void
@@ -66169,6 +66466,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDelegatedAd
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDelegatedAdminAccessContainer(writer:SerializationWriter; DelegatedAdminAccessContainer:DelegatedAdminAccessContainer={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDelegatedAdminAccessDetails(writer:SerializationWriter; DelegatedAdminAccessDetails:DelegatedAdminAccessDetails={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDelegatedAdminCustomer(writer:SerializationWriter; DelegatedAdminCustomer:DelegatedAdminCustomer={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDelegatedAdminCustomerViewpoint(writer:SerializationWriter; DelegatedAdminCustomerViewpoint:DelegatedAdminCustomerViewpoint={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDelegatedAdministrationRoleAssignment(writer:SerializationWriter; DelegatedAdministrationRoleAssignment:DelegatedAdministrationRoleAssignment={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDelegatedAdministrationRoleAssignmentSnapshot(writer:SerializationWriter; DelegatedAdministrationRoleAssignmentSnapshot:DelegatedAdministrationRoleAssignmentSnapshot={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDelegatedAdminRelationship(writer:SerializationWriter; DelegatedAdminRelationship:DelegatedAdminRelationship={}; isSerializingDerivedType?:boolean=false):void
@@ -66264,6 +66562,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDeviceEnrol
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDeviceEnrollmentPlatformRestrictionConfiguration(writer:SerializationWriter; DeviceEnrollmentPlatformRestrictionConfiguration:DeviceEnrollmentPlatformRestrictionConfiguration={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDeviceEnrollmentPlatformRestrictionsConfiguration(writer:SerializationWriter; DeviceEnrollmentPlatformRestrictionsConfiguration:DeviceEnrollmentPlatformRestrictionsConfiguration={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDeviceEnrollmentWindowsHelloForBusinessConfiguration(writer:SerializationWriter; DeviceEnrollmentWindowsHelloForBusinessConfiguration:DeviceEnrollmentWindowsHelloForBusinessConfiguration={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDeviceESimStatus(writer:SerializationWriter; DeviceESimStatus:DeviceESimStatus={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDeviceExchangeAccessStateSummary(writer:SerializationWriter; DeviceExchangeAccessStateSummary:DeviceExchangeAccessStateSummary={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDeviceGeoLocation(writer:SerializationWriter; DeviceGeoLocation:DeviceGeoLocation={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeDeviceHealth(writer:SerializationWriter; DeviceHealth:DeviceHealth={}; isSerializingDerivedType?:boolean=false):void
@@ -66659,6 +66958,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeEnumeratedS
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeEnumeratedScopeSensitivityLabels(writer:SerializationWriter; EnumeratedScopeSensitivityLabels:EnumeratedScopeSensitivityLabels={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeErrorDetail(writer:SerializationWriter; ErrorDetail:ErrorDetail={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeErrorEscaped(writer:SerializationWriter; ErrorEscaped:ErrorEscaped={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeESimProfile(writer:SerializationWriter; ESimProfile:ESimProfile={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeEvaluateLabelJobResponse(writer:SerializationWriter; EvaluateLabelJobResponse:EvaluateLabelJobResponse={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeEvaluateLabelJobResult(writer:SerializationWriter; EvaluateLabelJobResult:EvaluateLabelJobResult={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeEvaluateLabelJobResultGroup(writer:SerializationWriter; EvaluateLabelJobResultGroup:EvaluateLabelJobResultGroup={}; isSerializingDerivedType?:boolean=false):void
@@ -66701,6 +67001,9 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExtensionSc
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternal(writer:SerializationWriter; External:External={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalAuthenticationMethod(writer:SerializationWriter; ExternalAuthenticationMethod:ExternalAuthenticationMethod={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalAuthenticationMethodConfiguration(writer:SerializationWriter; ExternalAuthenticationMethodConfiguration:ExternalAuthenticationMethodConfiguration={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalConfigurationDrift(writer:SerializationWriter; ExternalConfigurationDrift:ExternalConfigurationDrift={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalConfigurationMonitor(writer:SerializationWriter; ExternalConfigurationMonitor:ExternalConfigurationMonitor={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalConfigurationMonitoringResult(writer:SerializationWriter; ExternalConfigurationMonitoringResult:ExternalConfigurationMonitoringResult={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalConnection(writer:SerializationWriter; ExternalConnection:ExternalConnection={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalDomainFederation(writer:SerializationWriter; ExternalDomainFederation:ExternalDomainFederation={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalDomainName(writer:SerializationWriter; ExternalDomainName:ExternalDomainName={}; isSerializingDerivedType?:boolean=false):void
@@ -66721,6 +67024,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalPro
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalSapAcConnectionInfo(writer:SerializationWriter; ExternalSapAcConnectionInfo:ExternalSapAcConnectionInfo={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalSponsors(writer:SerializationWriter; ExternalSponsors:ExternalSponsors={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalTenantMonitors(writer:SerializationWriter; ExternalTenantMonitors:ExternalTenantMonitors={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalTenants(writer:SerializationWriter; ExternalTenants:ExternalTenants={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalTokenBasedSapIagConnectionInfo(writer:SerializationWriter; ExternalTokenBasedSapIagConnectionInfo:ExternalTokenBasedSapIagConnectionInfo={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalUserProfile(writer:SerializationWriter; ExternalUserProfile:ExternalUserProfile={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeExternalUsersSelfServiceSignUpEventsFlow(writer:SerializationWriter; ExternalUsersSelfServiceSignUpEventsFlow:ExternalUsersSelfServiceSignUpEventsFlow={}; isSerializingDerivedType?:boolean=false):void
@@ -67639,6 +67943,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::serializePartners(wr
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializePasskeyAuthenticationMethodTarget(writer:SerializationWriter; PasskeyAuthenticationMethodTarget:PasskeyAuthenticationMethodTarget={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializePasskeyProfile(writer:SerializationWriter; PasskeyProfile:PasskeyProfile={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializePasswordAuthenticationMethod(writer:SerializationWriter; PasswordAuthenticationMethod:PasswordAuthenticationMethod={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializePasswordAuthenticationMethodConfiguration(writer:SerializationWriter; PasswordAuthenticationMethodConfiguration:PasswordAuthenticationMethodConfiguration={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializePasswordCredential(writer:SerializationWriter; PasswordCredential:PasswordCredential={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializePasswordCredentialConfiguration(writer:SerializationWriter; PasswordCredentialConfiguration:PasswordCredentialConfiguration={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializePasswordlessMicrosoftAuthenticatorAuthenticationMethod(writer:SerializationWriter; PasswordlessMicrosoftAuthenticatorAuthenticationMethod:PasswordlessMicrosoftAuthenticatorAuthenticationMethod={}; isSerializingDerivedType?:boolean=false):void
@@ -68438,6 +68743,7 @@ github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeTeamGuestSe
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeTeamInfo(writer:SerializationWriter; TeamInfo:TeamInfo={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeTeamJoiningDisabledEventMessageDetail(writer:SerializationWriter; TeamJoiningDisabledEventMessageDetail:TeamJoiningDisabledEventMessageDetail={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeTeamJoiningEnabledEventMessageDetail(writer:SerializationWriter; TeamJoiningEnabledEventMessageDetail:TeamJoiningEnabledEventMessageDetail={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeTeamJoinRequest(writer:SerializationWriter; TeamJoinRequest:TeamJoinRequest={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeTeamMemberSettings(writer:SerializationWriter; TeamMemberSettings:TeamMemberSettings={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeTeamMessagingSettings(writer:SerializationWriter; TeamMessagingSettings:TeamMessagingSettings={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoft/Agents-M365Copilot/typescript/.models::serializeTeamRenamedEventMessageDetail(writer:SerializationWriter; TeamRenamedEventMessageDetail:TeamRenamedEventMessageDetail={}; isSerializingDerivedType?:boolean=false):void
