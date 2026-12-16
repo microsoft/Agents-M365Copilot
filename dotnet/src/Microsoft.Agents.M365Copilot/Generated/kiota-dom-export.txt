@@ -114,8 +114,32 @@ Microsoft.Agents.M365Copilot.Copilot.Admin.Settings.settingsRequestBuilder::|pub
 Microsoft.Agents.M365Copilot.Copilot.Admin.Settings.settingsRequestBuilder::|public|ToGetRequestInformation(requestConfiguration?:Action<RequestConfiguration<global.Microsoft.Agents.M365Copilot.Copilot.Admin.Settings.SettingsRequestBuilder.SettingsRequestBuilderGetQueryParameters>>):RequestInformation
 Microsoft.Agents.M365Copilot.Copilot.Admin.Settings.settingsRequestBuilder::|public|ToPatchRequestInformation(body:global.Microsoft.Agents.M365Copilot.Models.CopilotAdminSetting; requestConfiguration?:Action<RequestConfiguration<DefaultQueryParameters>>):RequestInformation
 Microsoft.Agents.M365Copilot.Copilot.Admin.Settings.settingsRequestBuilder::|public|WithUrl(rawUrl:string):global.Microsoft.Agents.M365Copilot.Copilot.Admin.Settings.SettingsRequestBuilder
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.agentRegistrationsRequestBuilder-->BaseRequestBuilder
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.agentRegistrationsRequestBuilder.agentRegistrationsRequestBuilderPostRequestConfiguration-->RequestConfiguration<DefaultQueryParameters>
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.agentRegistrationsRequestBuilder::[AgentRegistrationId:string]:global.Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.agentRegistrationsRequestBuilder::|public|constructor(pathParameters:Dictionary<string, object>; requestAdapter:IRequestAdapter):void
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.agentRegistrationsRequestBuilder::|public|constructor(rawUrl:string; requestAdapter:IRequestAdapter):void
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.agentRegistrationsRequestBuilder::|public|PostAsync(body:global.Microsoft.Agents.M365Copilot.Models.AgentRegistration; requestConfiguration?:Action<RequestConfiguration<DefaultQueryParameters>>; cancellationToken?:CancellationToken):global.Microsoft.Agents.M365Copilot.Models.AgentRegistration
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.agentRegistrationsRequestBuilder::|public|ToPostRequestInformation(body:global.Microsoft.Agents.M365Copilot.Models.AgentRegistration; requestConfiguration?:Action<RequestConfiguration<DefaultQueryParameters>>):RequestInformation
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.agentRegistrationsRequestBuilder::|public|WithUrl(rawUrl:string):global.Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.AgentRegistrationsRequestBuilder
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder-->BaseRequestBuilder
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder.AgentRegistrationItemRequestBuilderDeleteRequestConfiguration-->RequestConfiguration<DefaultQueryParameters>
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder.AgentRegistrationItemRequestBuilderGetQueryParameters::|public|Expand:string[]
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder.AgentRegistrationItemRequestBuilderGetQueryParameters::|public|Select:string[]
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder.AgentRegistrationItemRequestBuilderGetRequestConfiguration-->RequestConfiguration<global.Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder.AgentRegistrationItemRequestBuilderGetQueryParameters>
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder.AgentRegistrationItemRequestBuilderPatchRequestConfiguration-->RequestConfiguration<DefaultQueryParameters>
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder::|public|constructor(pathParameters:Dictionary<string, object>; requestAdapter:IRequestAdapter):void
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder::|public|constructor(rawUrl:string; requestAdapter:IRequestAdapter):void
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder::|public|DeleteAsync(requestConfiguration?:Action<RequestConfiguration<DefaultQueryParameters>>; cancellationToken?:CancellationToken):void
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder::|public|GetAsync(requestConfiguration?:Action<RequestConfiguration<global.Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder.AgentRegistrationItemRequestBuilderGetQueryParameters>>; cancellationToken?:CancellationToken):global.Microsoft.Agents.M365Copilot.Models.AgentRegistration
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder::|public|PatchAsync(body:global.Microsoft.Agents.M365Copilot.Models.AgentRegistration; requestConfiguration?:Action<RequestConfiguration<DefaultQueryParameters>>; cancellationToken?:CancellationToken):global.Microsoft.Agents.M365Copilot.Models.AgentRegistration
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder::|public|ToDeleteRequestInformation(requestConfiguration?:Action<RequestConfiguration<DefaultQueryParameters>>):RequestInformation
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder::|public|ToGetRequestInformation(requestConfiguration?:Action<RequestConfiguration<global.Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder.AgentRegistrationItemRequestBuilderGetQueryParameters>>):RequestInformation
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder::|public|ToPatchRequestInformation(body:global.Microsoft.Agents.M365Copilot.Models.AgentRegistration; requestConfiguration?:Action<RequestConfiguration<DefaultQueryParameters>>):RequestInformation
+Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder::|public|WithUrl(rawUrl:string):global.Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.Item.AgentRegistrationItemRequestBuilder
 Microsoft.Agents.M365Copilot.Copilot.copilotRequestBuilder-->BaseRequestBuilder
 Microsoft.Agents.M365Copilot.Copilot.copilotRequestBuilder::|public|admin:global.Microsoft.Agents.M365Copilot.Copilot.Admin.AdminRequestBuilder
+Microsoft.Agents.M365Copilot.Copilot.copilotRequestBuilder::|public|agentRegistrations:global.Microsoft.Agents.M365Copilot.Copilot.AgentRegistrations.AgentRegistrationsRequestBuilder
 Microsoft.Agents.M365Copilot.Copilot.copilotRequestBuilder::|public|constructor(pathParameters:Dictionary<string, object>; requestAdapter:IRequestAdapter):void
 Microsoft.Agents.M365Copilot.Copilot.copilotRequestBuilder::|public|constructor(rawUrl:string; requestAdapter:IRequestAdapter):void
 Microsoft.Agents.M365Copilot.Copilot.copilotRequestBuilder::|public|interactionHistory:global.Microsoft.Agents.M365Copilot.Copilot.InteractionHistory.InteractionHistoryRequestBuilder
@@ -396,6 +420,21 @@ Microsoft.Agents.M365Copilot.Copilot.Users.usersRequestBuilder::|public|PostAsyn
 Microsoft.Agents.M365Copilot.Copilot.Users.usersRequestBuilder::|public|ToGetRequestInformation(requestConfiguration?:Action<RequestConfiguration<global.Microsoft.Agents.M365Copilot.Copilot.Users.UsersRequestBuilder.UsersRequestBuilderGetQueryParameters>>):RequestInformation
 Microsoft.Agents.M365Copilot.Copilot.Users.usersRequestBuilder::|public|ToPostRequestInformation(body:global.Microsoft.Agents.M365Copilot.Models.AiUser; requestConfiguration?:Action<RequestConfiguration<DefaultQueryParameters>>):RequestInformation
 Microsoft.Agents.M365Copilot.Copilot.Users.usersRequestBuilder::|public|WithUrl(rawUrl:string):global.Microsoft.Agents.M365Copilot.Copilot.Users.UsersRequestBuilder
+Microsoft.Agents.M365Copilot.Models.a2aAuthorization::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Agents.M365Copilot.Models.a2aAuthorization::|public|constructor():void
+Microsoft.Agents.M365Copilot.Models.a2aAuthorization::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Models.a2aAuthorization::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Models.a2aAuthorization::|public|ReferenceId:string
+Microsoft.Agents.M365Copilot.Models.a2aAuthorization::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Models.a2aAuthorization::|public|Type:global.Microsoft.Agents.M365Copilot.Models.A2aAuthorizationType?
+Microsoft.Agents.M365Copilot.Models.a2aAuthorization::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Models.A2aAuthorization
+Microsoft.Agents.M365Copilot.Models.a2aAuthorizationType::0000-none
+Microsoft.Agents.M365Copilot.Models.a2aAuthorizationType::0001-oAuthPluginVault
+Microsoft.Agents.M365Copilot.Models.a2aAuthorizationType::0002-apiKeyPluginVault
+Microsoft.Agents.M365Copilot.Models.a2aAuthorizationType::0003-dynamicClientRegistration
+Microsoft.Agents.M365Copilot.Models.a2aAuthorizationType::0004-connectionVault
+Microsoft.Agents.M365Copilot.Models.a2aAuthorizationType::0005-unknownFutureValue
+Microsoft.Agents.M365Copilot.Models.a2aAuthorization~~>IAdditionalDataHolder; IParsable
 Microsoft.Agents.M365Copilot.Models.accessEntityType::0000-user
 Microsoft.Agents.M365Copilot.Models.accessEntityType::0001-group
 Microsoft.Agents.M365Copilot.Models.accessEntityType::0002-unknownFutureValue
@@ -409,6 +448,25 @@ Microsoft.Agents.M365Copilot.Models.actionItem::|public|Text:string
 Microsoft.Agents.M365Copilot.Models.actionItem::|public|Title:string
 Microsoft.Agents.M365Copilot.Models.actionItem::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Models.ActionItem
 Microsoft.Agents.M365Copilot.Models.actionItem~~>IAdditionalDataHolder; IParsable
+Microsoft.Agents.M365Copilot.Models.agentRegistration-->global.Microsoft.Agents.M365Copilot.Models.Entity
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|A2aAuthorization:global.Microsoft.Agents.M365Copilot.Models.A2aAuthorization
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|AgentCard:UntypedNode
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|AgentIdentityBlueprintId:string
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|AgentIdentityId:string
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|CreatedBy:string
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|Description:string
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|DisplayName:string
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|LastPublishedBy:string
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|ManagedByAppId:string
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|OriginatingStore:string
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|OwnerIds:List<string>
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|SourceAgentId:string
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|SourceCreatedDateTime:DateTimeOffset?
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|public|SourceLastModifiedDateTime:DateTimeOffset?
+Microsoft.Agents.M365Copilot.Models.agentRegistration::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Agents.M365Copilot.Models.AgentRegistration
 Microsoft.Agents.M365Copilot.Models.aiInteraction-->global.Microsoft.Agents.M365Copilot.Models.Entity
 Microsoft.Agents.M365Copilot.Models.aiInteraction::|public|AppClass:string
 Microsoft.Agents.M365Copilot.Models.aiInteraction::|public|Attachments:List<global.Microsoft.Agents.M365Copilot.Models.AiInteractionAttachment>
@@ -701,6 +759,7 @@ Microsoft.Agents.M365Copilot.Models.copilotPackageDetail::|public|AcquireUsersAn
 Microsoft.Agents.M365Copilot.Models.copilotPackageDetail::|public|ActiveUsers:int?
 Microsoft.Agents.M365Copilot.Models.copilotPackageDetail::|public|AllowedUsersAndGroups:List<global.Microsoft.Agents.M365Copilot.Models.PackageAccessEntity>
 Microsoft.Agents.M365Copilot.Models.copilotPackageDetail::|public|Categories:List<string>
+Microsoft.Agents.M365Copilot.Models.copilotPackageDetail::|public|constructor():void
 Microsoft.Agents.M365Copilot.Models.copilotPackageDetail::|public|ElementDetails:List<global.Microsoft.Agents.M365Copilot.Models.PackageElementDetail>
 Microsoft.Agents.M365Copilot.Models.copilotPackageDetail::|public|ExceptionRate:double?
 Microsoft.Agents.M365Copilot.Models.copilotPackageDetail::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -726,6 +785,7 @@ Microsoft.Agents.M365Copilot.Models.copilotPackageRequestInfo::|public|construct
 Microsoft.Agents.M365Copilot.Models.copilotPackageRequestInfo::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Agents.M365Copilot.Models.copilotPackageRequestInfo::|public|Identifier:string
 Microsoft.Agents.M365Copilot.Models.copilotPackageRequestInfo::|public|OdataType:string
+Microsoft.Agents.M365Copilot.Models.copilotPackageRequestInfo::|public|PackageVersion:string
 Microsoft.Agents.M365Copilot.Models.copilotPackageRequestInfo::|public|RequestedBy:global.Microsoft.Agents.M365Copilot.Models.EmailAddress
 Microsoft.Agents.M365Copilot.Models.copilotPackageRequestInfo::|public|RequestedDateTime:DateTimeOffset?
 Microsoft.Agents.M365Copilot.Models.copilotPackageRequestInfo::|public|Serialize(writer:ISerializationWriter):void

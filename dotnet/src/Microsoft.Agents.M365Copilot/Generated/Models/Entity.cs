@@ -48,6 +48,7 @@ namespace Microsoft.Agents.M365Copilot.Models
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
+                "#microsoft.graph.agentRegistration" => new global::Microsoft.Agents.M365Copilot.Models.AgentRegistration(),
                 "#microsoft.graph.aiInteraction" => new global::Microsoft.Agents.M365Copilot.Models.AiInteraction(),
                 "#microsoft.graph.aiInteractionHistory" => new global::Microsoft.Agents.M365Copilot.Models.AiInteractionHistory(),
                 "#microsoft.graph.aiOnlineMeeting" => new global::Microsoft.Agents.M365Copilot.Models.AiOnlineMeeting(),

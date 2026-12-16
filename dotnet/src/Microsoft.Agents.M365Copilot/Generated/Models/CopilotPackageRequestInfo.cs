@@ -31,7 +31,7 @@ namespace Microsoft.Agents.M365Copilot.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Models.CopilotPackageRequestPrincipal> Assignees { get; private set; }
 #endif
-        /// <summary>The business request identifier returned by Governance, or null when unavailable. Not a requester identity, title identifier, correlation identifier, or Graph resource key or address. Uniqueness and lifetime stability are not guaranteed. No existing Graph operation in this proposal consumes this value.</summary>
+        /// <summary>The business request identifier returned by Governance, or null when unavailable. Not a requester identity, title identifier, correlation identifier, or Graph resource key or address. Uniqueness and lifetime stability are not guaranteed. For supported access and hiring requests, the approve action accepts this value as the requestId of the current logical request under the bound title and the required packageVersion; it does not identify an immutable submission.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Identifier { get; private set; }
@@ -46,6 +46,14 @@ namespace Microsoft.Agents.M365Copilot.Models
 #nullable restore
 #else
         public string OdataType { get; set; }
+#endif
+        /// <summary>The stored package version of this individual request. A nonblank source version is copied verbatim, without trimming or selecting a default. Null when the source version is missing, empty, whitespace-only, or otherwise unavailable. Not the package&apos;s current or latest version. A null value cannot be used as the required packageVersion for approve.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PackageVersion { get; private set; }
+#nullable restore
+#else
+        public string PackageVersion { get; private set; }
 #endif
         /// <summary>The display name and contact address of the first explicitly assigned principal. The address may be a mail address or user principal name. Null only when there are no explicit assignees; a present first assignee may have null name and address. The first principal may be a user, group, or agent; requestedBy does not identify the request creator.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -86,6 +94,7 @@ namespace Microsoft.Agents.M365Copilot.Models
                 { "assignees", n => { Assignees = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Models.CopilotPackageRequestPrincipal>(global::Microsoft.Agents.M365Copilot.Models.CopilotPackageRequestPrincipal.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "identifier", n => { Identifier = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
+                { "packageVersion", n => { PackageVersion = n.GetStringValue(); } },
                 { "requestedBy", n => { RequestedBy = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Models.EmailAddress>(global::Microsoft.Agents.M365Copilot.Models.EmailAddress.CreateFromDiscriminatorValue); } },
                 { "requestedDateTime", n => { RequestedDateTime = n.GetDateTimeOffsetValue(); } },
             };
