@@ -50,6 +50,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.MultiTenantApplicationsToProvision> MultiTenantApplicationsToProvision { get; set; }
 #endif
+        /// <summary>The relationship lifetime in whole days, from 1 through 730, inclusive. Nullable.</summary>
+        public int? RelationshipLifetimeInDays { get; set; }
         /// <summary>The version of the policy template. Version count increased by 1 when updated. Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -83,6 +85,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "governedTenantCanTerminate", n => { GovernedTenantCanTerminate = n.GetBoolValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "multiTenantApplicationsToProvision", n => { MultiTenantApplicationsToProvision = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.MultiTenantApplicationsToProvision>(global::Microsoft.Agents.M365Copilot.Beta.Models.MultiTenantApplicationsToProvision.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "relationshipLifetimeInDays", n => { RelationshipLifetimeInDays = n.GetIntValue(); } },
                 { "version", n => { Version = n.GetStringValue(); } },
             };
         }
@@ -101,6 +104,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteBoolValue("governedTenantCanTerminate", GovernedTenantCanTerminate);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.MultiTenantApplicationsToProvision>("multiTenantApplicationsToProvision", MultiTenantApplicationsToProvision);
+            writer.WriteIntValue("relationshipLifetimeInDays", RelationshipLifetimeInDays);
             writer.WriteStringValue("version", Version);
         }
     }

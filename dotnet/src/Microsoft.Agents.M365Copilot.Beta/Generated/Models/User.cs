@@ -23,6 +23,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string AboutMe { get; set; }
 #endif
+        /// <summary>The accessibleTenants property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.AccessibleTenant>? AccessibleTenants { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.AccessibleTenant> AccessibleTenants { get; set; }
+#endif
         /// <summary>true if the account is enabled; otherwise, false. This property is required when creating the object. Supports $filter (eq, ne, not, and in). This property is subject to sensitive action restrictions; only specific privileged administrator roles can update it.</summary>
         public bool? AccountEnabled { get; set; }
         /// <summary>The user&apos;s activities across devices. Read-only. Nullable.</summary>
@@ -227,7 +235,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public global::Microsoft.Agents.M365Copilot.Beta.Models.CloudRealtimeCommunicationInfo CloudRealtimeCommunicationInfo { get; set; }
 #endif
-        /// <summary>The user&apos;s communications settings on Teams.</summary>
+        /// <summary>The user&apos;s communications settings on Teams. The userCloudCommunication resource is deprecated and will stop returning data on December 31, 2026. For administrative scenarios, use Get-CsUserCallingSettings to view delegates and delegators instead.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Agents.M365Copilot.Beta.Models.UserCloudCommunication? Communications { get; set; }
@@ -1145,7 +1153,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public global::Microsoft.Agents.M365Copilot.Beta.Models.UserSolutionRoot Solutions { get; set; }
 #endif
-        /// <summary>Directory objects that this user sponsors, such as guest users, agent users, agent blueprints, agent blueprint principals, and agent identities. If the user is a member of a group that&apos;s a sponsor, the objects sponsored by that group are also included. Read-only. Nullable. Supports $filter, $count, $select, $expand, $top, and $skip.</summary>
+        /// <summary>Directory objects that this user sponsors, such as guest users, agent users, agent blueprints, agent blueprint principals, and agent identities. If the user is a member of a group that&apos;s a sponsor, the objects sponsored by that group are also included. Read-only. Nullable. Supports $filter, $count, $select, $expand, and $top.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.DirectoryObject>? SponsorOf { get; set; }
@@ -1296,6 +1304,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "aboutMe", n => { AboutMe = n.GetStringValue(); } },
+                { "accessibleTenants", n => { AccessibleTenants = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.AccessibleTenant>(global::Microsoft.Agents.M365Copilot.Beta.Models.AccessibleTenant.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "accountEnabled", n => { AccountEnabled = n.GetBoolValue(); } },
                 { "activities", n => { Activities = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.UserActivity>(global::Microsoft.Agents.M365Copilot.Beta.Models.UserActivity.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "adhocCalls", n => { AdhocCalls = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.AdhocCall>(global::Microsoft.Agents.M365Copilot.Beta.Models.AdhocCall.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -1475,6 +1484,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("aboutMe", AboutMe);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.AccessibleTenant>("accessibleTenants", AccessibleTenants);
             writer.WriteBoolValue("accountEnabled", AccountEnabled);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.UserActivity>("activities", Activities);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.AdhocCall>("adhocCalls", AdhocCalls);

@@ -432,6 +432,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagement
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceEnrollmentConfiguration> DeviceEnrollmentConfigurations { get; set; }
 #endif
+        /// <summary>The collection of eSIM statuses for managed devices.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceESimStatus>? DeviceESimStatuses { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceESimStatus> DeviceESimStatuses { get; set; }
+#endif
         /// <summary>The list of device health scripts associated with the tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -1573,6 +1581,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagement
                 { "deviceConfigurations", n => { DeviceConfigurations = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceConfiguration>(global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceConfiguration.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "deviceConfigurationsAllManagedDeviceCertificateStates", n => { DeviceConfigurationsAllManagedDeviceCertificateStates = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ManagedAllDeviceCertificateState>(global::Microsoft.Agents.M365Copilot.Beta.Models.ManagedAllDeviceCertificateState.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "deviceCustomAttributeShellScripts", n => { DeviceCustomAttributeShellScripts = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceCustomAttributeShellScript>(global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceCustomAttributeShellScript.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceESimStatuses", n => { DeviceESimStatuses = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceESimStatus>(global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceESimStatus.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "deviceEnrollmentConfigurations", n => { DeviceEnrollmentConfigurations = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceEnrollmentConfiguration>(global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceEnrollmentConfiguration.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "deviceHealthScripts", n => { DeviceHealthScripts = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceHealthScript>(global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceHealthScript.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "deviceManagementPartners", n => { DeviceManagementPartners = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementPartner>(global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementPartner.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -1776,6 +1785,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagement
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceConfigurationUserStateSummary>("deviceConfigurationUserStateSummaries", DeviceConfigurationUserStateSummaries);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceCustomAttributeShellScript>("deviceCustomAttributeShellScripts", DeviceCustomAttributeShellScripts);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceEnrollmentConfiguration>("deviceEnrollmentConfigurations", DeviceEnrollmentConfigurations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceESimStatus>("deviceESimStatuses", DeviceESimStatuses);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceHealthScript>("deviceHealthScripts", DeviceHealthScripts);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementPartner>("deviceManagementPartners", DeviceManagementPartners);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DeviceManagementScript>("deviceManagementScripts", DeviceManagementScripts);

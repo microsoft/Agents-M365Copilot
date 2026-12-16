@@ -54,7 +54,12 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         public static new global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationMonitoringResult CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationMonitoringResult();
+            var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
+            return mappingValue switch
+            {
+                "#microsoft.graph.externalConfigurationMonitoringResult" => new global::Microsoft.Agents.M365Copilot.Beta.Models.ExternalConfigurationMonitoringResult(),
+                _ => new global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationMonitoringResult(),
+            };
         }
         /// <summary>
         /// The deserialization information for the current model

@@ -12,7 +12,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Security
     public partial class HuntingSavedFunction : global::Microsoft.Agents.M365Copilot.Beta.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The body property</summary>
+        /// <summary>KQL definition of the function. Omitted from collection responses; use Get to retrieve it.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Body { get; set; }
@@ -20,7 +20,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Security
 #else
         public string Body { get; set; }
 #endif
-        /// <summary>The createdBy property</summary>
+        /// <summary>Identity of the function&apos;s creator. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CreatedBy { get; private set; }
@@ -28,7 +28,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Security
 #else
         public string CreatedBy { get; private set; }
 #endif
-        /// <summary>The description property</summary>
+        /// <summary>Description of the function.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Description { get; set; }
@@ -38,7 +38,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Security
 #endif
         /// <summary>The functionType property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.Security.HuntingFunctionType? FunctionType { get; set; }
-        /// <summary>The inputParameters property</summary>
+        /// <summary>Input parameter definitions owned by the function. Updated as a collection with the parent function; parameters aren&apos;t independently addressable resources.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.Security.HuntingSchemaFunctionParameter>? InputParameters { get; set; }
@@ -46,11 +46,11 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Security
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.Security.HuntingSchemaFunctionParameter> InputParameters { get; set; }
 #endif
-        /// <summary>The isReadOnly property</summary>
+        /// <summary>Indicates whether the function is read-only for the caller. Read-only.</summary>
         public bool? IsReadOnly { get; private set; }
-        /// <summary>The isShared property</summary>
+        /// <summary>Indicates whether the function is shared with the organization. Set on creation and can&apos;t be changed. Application-only callers must set this property to true when creating a function.</summary>
         public bool? IsShared { get; set; }
-        /// <summary>The lastModifiedBy property</summary>
+        /// <summary>Identity of the last caller to modify the function. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LastModifiedBy { get; private set; }
@@ -58,9 +58,9 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Security
 #else
         public string LastModifiedBy { get; private set; }
 #endif
-        /// <summary>The lastModifiedDateTime property</summary>
+        /// <summary>Date and time the function was last modified, in ISO 8601 format and UTC. Informational only; not a concurrency token. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
-        /// <summary>The name property</summary>
+        /// <summary>Name of the function.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name { get; set; }
@@ -68,7 +68,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Security
 #else
         public string Name { get; set; }
 #endif
-        /// <summary>The outputColumns property</summary>
+        /// <summary>Output column definitions computed from the KQL body. Columns aren&apos;t independently addressable resources. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.Security.HuntingSchemaTableColumn>? OutputColumns { get; private set; }
@@ -76,7 +76,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Security
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.Security.HuntingSchemaTableColumn> OutputColumns { get; private set; }
 #endif
-        /// <summary>The path property</summary>
+        /// <summary>Folder path used to organize the function.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Path { get; set; }
@@ -84,7 +84,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Security
 #else
         public string Path { get; set; }
 #endif
-        /// <summary>The resourceId property</summary>
+        /// <summary>Service-generated resource identifier. This value is distinct from the caller-provided id. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ResourceId { get; private set; }

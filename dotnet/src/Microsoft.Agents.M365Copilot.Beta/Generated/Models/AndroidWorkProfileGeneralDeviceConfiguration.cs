@@ -23,6 +23,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>Prevent using unified password for unlocking device and work profile.</summary>
         public bool? BlockUnifiedPasswordForWorkProfile { get; set; }
+        /// <summary>Indicates whether Intune collects and reports inventory for apps installed in the work profile. When true, Intune collects work profile app inventory and system or OEM-preinstalled apps exposed by Android. Apps installed in the personal profile are never collected. The default is false.</summary>
+        public bool? IsAppInventoryCollectionEnabled { get; set; }
         /// <summary>Indicates whether or not to block face unlock.</summary>
         public bool? PasswordBlockFaceUnlock { get; set; }
         /// <summary>Indicates whether or not to block fingerprint unlock.</summary>
@@ -150,6 +152,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             {
                 { "allowedGoogleAccountDomains", n => { AllowedGoogleAccountDomains = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "blockUnifiedPasswordForWorkProfile", n => { BlockUnifiedPasswordForWorkProfile = n.GetBoolValue(); } },
+                { "isAppInventoryCollectionEnabled", n => { IsAppInventoryCollectionEnabled = n.GetBoolValue(); } },
                 { "passwordBlockFaceUnlock", n => { PasswordBlockFaceUnlock = n.GetBoolValue(); } },
                 { "passwordBlockFingerprintUnlock", n => { PasswordBlockFingerprintUnlock = n.GetBoolValue(); } },
                 { "passwordBlockIrisUnlock", n => { PasswordBlockIrisUnlock = n.GetBoolValue(); } },
@@ -209,6 +212,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             base.Serialize(writer);
             writer.WriteCollectionOfPrimitiveValues<string>("allowedGoogleAccountDomains", AllowedGoogleAccountDomains);
             writer.WriteBoolValue("blockUnifiedPasswordForWorkProfile", BlockUnifiedPasswordForWorkProfile);
+            writer.WriteBoolValue("isAppInventoryCollectionEnabled", IsAppInventoryCollectionEnabled);
             writer.WriteBoolValue("passwordBlockFaceUnlock", PasswordBlockFaceUnlock);
             writer.WriteBoolValue("passwordBlockFingerprintUnlock", PasswordBlockFingerprintUnlock);
             writer.WriteBoolValue("passwordBlockIrisUnlock", PasswordBlockIrisUnlock);

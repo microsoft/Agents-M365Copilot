@@ -122,6 +122,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         public bool? IsArchived { get; set; }
         /// <summary>If set to true, the team is currently in the owner-only team membership state and inaccessible by other team members, such as students.</summary>
         public bool? IsMembershipLimitedToOwners { get; set; }
+        /// <summary>The joinRequests property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.TeamJoinRequest>? JoinRequests { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.TeamJoinRequest> JoinRequests { get; set; }
+#endif
         /// <summary>Members and owners of the team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -280,6 +288,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "internalId", n => { InternalId = n.GetStringValue(); } },
                 { "isArchived", n => { IsArchived = n.GetBoolValue(); } },
                 { "isMembershipLimitedToOwners", n => { IsMembershipLimitedToOwners = n.GetBoolValue(); } },
+                { "joinRequests", n => { JoinRequests = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.TeamJoinRequest>(global::Microsoft.Agents.M365Copilot.Beta.Models.TeamJoinRequest.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "memberSettings", n => { MemberSettings = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.TeamMemberSettings>(global::Microsoft.Agents.M365Copilot.Beta.Models.TeamMemberSettings.CreateFromDiscriminatorValue); } },
                 { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConversationMember>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConversationMember.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "messagingSettings", n => { MessagingSettings = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.TeamMessagingSettings>(global::Microsoft.Agents.M365Copilot.Beta.Models.TeamMessagingSettings.CreateFromDiscriminatorValue); } },
@@ -323,6 +332,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteStringValue("internalId", InternalId);
             writer.WriteBoolValue("isArchived", IsArchived);
             writer.WriteBoolValue("isMembershipLimitedToOwners", IsMembershipLimitedToOwners);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.TeamJoinRequest>("joinRequests", JoinRequests);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConversationMember>("members", Members);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.TeamMemberSettings>("memberSettings", MemberSettings);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.TeamMessagingSettings>("messagingSettings", MessagingSettings);

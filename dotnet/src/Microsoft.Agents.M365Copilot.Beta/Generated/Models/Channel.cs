@@ -76,6 +76,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ConversationMember> JoinedUsers { get; set; }
 #endif
+        /// <summary>The joinRequests property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ChannelJoinRequest>? JoinRequests { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ChannelJoinRequest> JoinRequests { get; set; }
+#endif
         /// <summary>The layout type of the channel. It can be set during creation and updated later. The possible values are: post, chat, unknownFutureValue. The default value is post. Channels with the post layout use a traditional post‑reply conversation format, and channels with the chat layout provide a chat‑like threading experience similar to group chats.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.ChannelLayoutType? LayoutType { get; set; }
         /// <summary>A collection of membership records associated with the channel.</summary>
@@ -192,6 +200,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "filesFolder", n => { FilesFolder = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.DriveItem>(global::Microsoft.Agents.M365Copilot.Beta.Models.DriveItem.CreateFromDiscriminatorValue); } },
                 { "isArchived", n => { IsArchived = n.GetBoolValue(); } },
                 { "isFavoriteByDefault", n => { IsFavoriteByDefault = n.GetBoolValue(); } },
+                { "joinRequests", n => { JoinRequests = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ChannelJoinRequest>(global::Microsoft.Agents.M365Copilot.Beta.Models.ChannelJoinRequest.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "joinedUsers", n => { JoinedUsers = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConversationMember>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConversationMember.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "layoutType", n => { LayoutType = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ChannelLayoutType>(); } },
                 { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConversationMember>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConversationMember.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -228,6 +237,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteBoolValue("isArchived", IsArchived);
             writer.WriteBoolValue("isFavoriteByDefault", IsFavoriteByDefault);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConversationMember>("joinedUsers", JoinedUsers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ChannelJoinRequest>("joinRequests", JoinRequests);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ChannelLayoutType>("layoutType", LayoutType);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConversationMember>("members", Members);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ChannelMembershipType>("membershipType", MembershipType);
