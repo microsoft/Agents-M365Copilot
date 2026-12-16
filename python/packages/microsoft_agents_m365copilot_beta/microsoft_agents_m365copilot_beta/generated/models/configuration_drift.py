@@ -9,6 +9,7 @@ if TYPE_CHECKING:
     from .drifted_property import DriftedProperty
     from .drift_status import DriftStatus
     from .entity import Entity
+    from .external_configuration_drift import ExternalConfigurationDrift
     from .open_complex_dictionary_type import OpenComplexDictionaryType
 
 from .entity import Entity
@@ -45,6 +46,17 @@ class ConfigurationDrift(Entity, Parsable):
         """
         if parse_node is None:
             raise TypeError("parse_node cannot be null.")
+        try:
+            child_node = parse_node.get_child_node("@odata.type")
+            mapping_value = child_node.get_str_value() if child_node else None
+        except AttributeError:
+            mapping_value = None
+        if not mapping_value:
+            return ConfigurationDrift()
+        if mapping_value.casefold() == "#microsoft.graph.externalConfigurationDrift".casefold():
+            from .external_configuration_drift import ExternalConfigurationDrift
+
+            return ExternalConfigurationDrift()
         return ConfigurationDrift()
     
     def get_field_deserializers(self,) -> dict[str, Callable[[ParseNode], None]]:
@@ -55,11 +67,13 @@ class ConfigurationDrift(Entity, Parsable):
         from .drifted_property import DriftedProperty
         from .drift_status import DriftStatus
         from .entity import Entity
+        from .external_configuration_drift import ExternalConfigurationDrift
         from .open_complex_dictionary_type import OpenComplexDictionaryType
 
         from .drifted_property import DriftedProperty
         from .drift_status import DriftStatus
         from .entity import Entity
+        from .external_configuration_drift import ExternalConfigurationDrift
         from .open_complex_dictionary_type import OpenComplexDictionaryType
 
         fields: dict[str, Callable[[Any], None]] = {

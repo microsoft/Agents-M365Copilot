@@ -19,6 +19,8 @@ class GovernanceRelationship(Entity, Parsable):
     created_type: Optional[RelationshipCreationType] = None
     # The date and time when the relationship was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2026 is 2026-01-01T00:00:00Z. Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
     creation_date_time: Optional[datetime.datetime] = None
+    # The date and time when the relationship expires, in ISO 8601 format and UTC. When the governed tenant accepts an initial or renewal request with a policy lifetime, the expiration is the acceptance time plus that lifetime. An early renewal replaces the prior expiration; it doesn't add time to it. This value is separate from the governance request's expiration. Nullable; older relationships might not have an expiration date. Read-only.
+    expiration_date_time: Optional[datetime.datetime] = None
     # The Microsoft Entra tenant ID of the governed tenant. Supports $filter (eq, ne) and $orderBy.
     governed_tenant_id: Optional[str] = None
     # The display name of the governed tenant. Supports $filter (eq, ne) and $orderBy.
@@ -63,6 +65,7 @@ class GovernanceRelationship(Entity, Parsable):
         fields: dict[str, Callable[[Any], None]] = {
             "createdType": lambda n : setattr(self, 'created_type', n.get_enum_value(RelationshipCreationType)),
             "creationDateTime": lambda n : setattr(self, 'creation_date_time', n.get_datetime_value()),
+            "expirationDateTime": lambda n : setattr(self, 'expiration_date_time', n.get_datetime_value()),
             "governedTenantId": lambda n : setattr(self, 'governed_tenant_id', n.get_str_value()),
             "governedTenantName": lambda n : setattr(self, 'governed_tenant_name', n.get_str_value()),
             "governingTenantId": lambda n : setattr(self, 'governing_tenant_id', n.get_str_value()),

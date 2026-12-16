@@ -46,6 +46,7 @@ if TYPE_CHECKING:
     from ..device_configuration_user_state_summary import DeviceConfigurationUserStateSummary
     from ..device_custom_attribute_shell_script import DeviceCustomAttributeShellScript
     from ..device_enrollment_configuration import DeviceEnrollmentConfiguration
+    from ..device_e_sim_status import DeviceESimStatus
     from ..device_health_script import DeviceHealthScript
     from ..device_management_autopilot_event import DeviceManagementAutopilotEvent
     from ..device_management_compliance_policy import DeviceManagementCompliancePolicy
@@ -297,6 +298,8 @@ class DeviceManagement(Entity, Parsable):
     device_configurations_all_managed_device_certificate_states: Optional[list[ManagedAllDeviceCertificateState]] = None
     # The list of device custom attribute shell scripts associated with the tenant.
     device_custom_attribute_shell_scripts: Optional[list[DeviceCustomAttributeShellScript]] = None
+    # The collection of eSIM statuses for managed devices.
+    device_e_sim_statuses: Optional[list[DeviceESimStatus]] = None
     # The list of device enrollment configurations
     device_enrollment_configurations: Optional[list[DeviceEnrollmentConfiguration]] = None
     # The list of device health scripts associated with the tenant.
@@ -635,6 +638,7 @@ class DeviceManagement(Entity, Parsable):
         from ..device_configuration_user_state_summary import DeviceConfigurationUserStateSummary
         from ..device_custom_attribute_shell_script import DeviceCustomAttributeShellScript
         from ..device_enrollment_configuration import DeviceEnrollmentConfiguration
+        from ..device_e_sim_status import DeviceESimStatus
         from ..device_health_script import DeviceHealthScript
         from ..device_management_autopilot_event import DeviceManagementAutopilotEvent
         from ..device_management_compliance_policy import DeviceManagementCompliancePolicy
@@ -815,6 +819,7 @@ class DeviceManagement(Entity, Parsable):
         from ..device_configuration_user_state_summary import DeviceConfigurationUserStateSummary
         from ..device_custom_attribute_shell_script import DeviceCustomAttributeShellScript
         from ..device_enrollment_configuration import DeviceEnrollmentConfiguration
+        from ..device_e_sim_status import DeviceESimStatus
         from ..device_health_script import DeviceHealthScript
         from ..device_management_autopilot_event import DeviceManagementAutopilotEvent
         from ..device_management_compliance_policy import DeviceManagementCompliancePolicy
@@ -1010,6 +1015,7 @@ class DeviceManagement(Entity, Parsable):
             "deviceConfigurations": lambda n : setattr(self, 'device_configurations', n.get_collection_of_object_values(DeviceConfiguration)),
             "deviceConfigurationsAllManagedDeviceCertificateStates": lambda n : setattr(self, 'device_configurations_all_managed_device_certificate_states', n.get_collection_of_object_values(ManagedAllDeviceCertificateState)),
             "deviceCustomAttributeShellScripts": lambda n : setattr(self, 'device_custom_attribute_shell_scripts', n.get_collection_of_object_values(DeviceCustomAttributeShellScript)),
+            "deviceESimStatuses": lambda n : setattr(self, 'device_e_sim_statuses', n.get_collection_of_object_values(DeviceESimStatus)),
             "deviceEnrollmentConfigurations": lambda n : setattr(self, 'device_enrollment_configurations', n.get_collection_of_object_values(DeviceEnrollmentConfiguration)),
             "deviceHealthScripts": lambda n : setattr(self, 'device_health_scripts', n.get_collection_of_object_values(DeviceHealthScript)),
             "deviceManagementPartners": lambda n : setattr(self, 'device_management_partners', n.get_collection_of_object_values(DeviceManagementPartner)),
@@ -1216,6 +1222,7 @@ class DeviceManagement(Entity, Parsable):
         writer.write_collection_of_object_values("deviceConfigurations", self.device_configurations)
         writer.write_collection_of_object_values("deviceConfigurationsAllManagedDeviceCertificateStates", self.device_configurations_all_managed_device_certificate_states)
         writer.write_collection_of_object_values("deviceCustomAttributeShellScripts", self.device_custom_attribute_shell_scripts)
+        writer.write_collection_of_object_values("deviceESimStatuses", self.device_e_sim_statuses)
         writer.write_collection_of_object_values("deviceEnrollmentConfigurations", self.device_enrollment_configurations)
         writer.write_collection_of_object_values("deviceHealthScripts", self.device_health_scripts)
         writer.write_collection_of_object_values("deviceManagementPartners", self.device_management_partners)

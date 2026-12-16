@@ -73,7 +73,7 @@ class Group(DirectoryObject, Parsable):
     created_on_behalf_of: Optional[DirectoryObject] = None
     # An optional description for the group. Returned by default. Supports $filter (eq, ne, not, ge, le, startsWith) and $search.
     description: Optional[str] = None
-    # Indicates whether other groups can be added as members of this group. The default value is false. When set to true, other groups can't be added as members. You can set this property only for security groups that have isAssignableToRole set to false. The property is read-only for Microsoft 365 groups and groups that have isAssignableToRole set to true. Not nullable. Requires $select to retrieve. Supports $filter (eq). The least privileged permission to read or write this property is Group-NestingSupport.ReadWrite.All.
+    # Indicates whether other groups can be added as members of this group. The default value is false. When set to true, other groups can't be added as members. You can set this property only when you create a security group that has isAssignableToRole set to false. After the group is created, this property is read-only. Not nullable. Requires $select to retrieve. Supports $filter (eq).
     disable_nesting: Optional[bool] = None
     # The display name for the group. Required. Maximum length is 256 characters. Returned by default. Supports $filter (eq, ne, not, ge, le, in, startsWith, and eq on null values), $search, and $orderby.
     display_name: Optional[str] = None
@@ -191,6 +191,8 @@ class Group(DirectoryObject, Parsable):
     settings: Optional[list[DirectorySetting]] = None
     # The list of SharePoint sites in this group. Access the default site with /sites/root.
     sites: Optional[list[Site]] = None
+    # The directory objects that the group directly sponsors. Can include applications, service principals, users, and their derived types. Doesn't include objects sponsored separately by group members. Read-only.
+    sponsor_of: Optional[list[DirectoryObject]] = None
     # The team associated with this group.
     team: Optional[Team] = None
     # Specifies a Microsoft 365 group's color theme. Possible values are Teal, Purple, Green, Blue, Pink, Orange or Red. Returned by default.
@@ -366,6 +368,7 @@ class Group(DirectoryObject, Parsable):
             "serviceProvisioningErrors": lambda n : setattr(self, 'service_provisioning_errors', n.get_collection_of_object_values(ServiceProvisioningError)),
             "settings": lambda n : setattr(self, 'settings', n.get_collection_of_object_values(DirectorySetting)),
             "sites": lambda n : setattr(self, 'sites', n.get_collection_of_object_values(Site)),
+            "sponsorOf": lambda n : setattr(self, 'sponsor_of', n.get_collection_of_object_values(DirectoryObject)),
             "team": lambda n : setattr(self, 'team', n.get_object_value(Team)),
             "theme": lambda n : setattr(self, 'theme', n.get_str_value()),
             "threads": lambda n : setattr(self, 'threads', n.get_collection_of_object_values(ConversationThread)),
@@ -467,6 +470,7 @@ class Group(DirectoryObject, Parsable):
         writer.write_collection_of_object_values("serviceProvisioningErrors", self.service_provisioning_errors)
         writer.write_collection_of_object_values("settings", self.settings)
         writer.write_collection_of_object_values("sites", self.sites)
+        writer.write_collection_of_object_values("sponsorOf", self.sponsor_of)
         writer.write_object_value("team", self.team)
         writer.write_str_value("theme", self.theme)
         writer.write_collection_of_object_values("threads", self.threads)

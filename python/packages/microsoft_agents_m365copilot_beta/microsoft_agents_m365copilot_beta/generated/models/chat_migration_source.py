@@ -13,7 +13,7 @@ from .migration_source import MigrationSource
 class ChatMigrationSource(MigrationSource, Parsable):
     # The OdataType property
     odata_type: Optional[str] = "#microsoft.graph.chatMigrationSource"
-    # The chatId property
+    # ID of the source chat. Read-only.
     chat_id: Optional[str] = None
     
     @staticmethod
