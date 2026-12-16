@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.0](https://github.com/microsoft/Agents-M365Copilot/compare/@microsoft/agents-m365copilot-v1.12.0...@microsoft/agents-m365copilot-v1.13.0) (2026-12-16)
+
+
+### Features
+
+* update generated v1 models and request builders ([#634](https://github.com/microsoft/Agents-M365Copilot/issues/634)) ([94faaaa](https://github.com/microsoft/Agents-M365Copilot/commit/94faaaa47af50fa932bf2216e0034e789b1dcc92))
+
 ## [1.12.0](https://github.com/microsoft/Agents-M365Copilot/compare/@microsoft/agents-m365copilot-v1.11.0...@microsoft/agents-m365copilot-v1.12.0) (2026-12-03)
 
 
