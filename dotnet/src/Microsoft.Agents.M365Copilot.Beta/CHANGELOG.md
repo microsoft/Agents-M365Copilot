@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.0-preview.25](https://github.com/microsoft/Agents-M365Copilot/compare/Microsoft.Agents.M365Copilot.Beta-v1.0.0-preview.24...Microsoft.Agents.M365Copilot.Beta-v1.0.0-preview.25) (2026-12-16)
+
+
+### Features
+
+* update generated beta models and request builders ([#636](https://github.com/microsoft/Agents-M365Copilot/issues/636)) ([730f786](https://github.com/microsoft/Agents-M365Copilot/commit/730f786261b405ab902b0119d6d7bf870ac13948))
+
 ## [1.0.0-preview.24](https://github.com/microsoft/Agents-M365Copilot/compare/Microsoft.Agents.M365Copilot.Beta-v1.0.0-preview.23...Microsoft.Agents.M365Copilot.Beta-v1.0.0-preview.24) (2026-12-03)
 
 
