@@ -8,6 +8,7 @@ from warnings import warn
 
 if TYPE_CHECKING:
     from .admin.admin_request_builder import AdminRequestBuilder
+    from .agent_registrations.agent_registrations_request_builder import AgentRegistrationsRequestBuilder
     from .interaction_history.interaction_history_request_builder import InteractionHistoryRequestBuilder
     from .reports.reports_request_builder import ReportsRequestBuilder
     from .retrieval.retrieval_request_builder import RetrievalRequestBuilder
@@ -34,6 +35,15 @@ class CopilotRequestBuilder(BaseRequestBuilder):
         from .admin.admin_request_builder import AdminRequestBuilder
 
         return AdminRequestBuilder(self.request_adapter, self.path_parameters)
+    
+    @property
+    def agent_registrations(self) -> AgentRegistrationsRequestBuilder:
+        """
+        Provides operations to manage the agentRegistrations property of the microsoft.graph.copilotRoot entity.
+        """
+        from .agent_registrations.agent_registrations_request_builder import AgentRegistrationsRequestBuilder
+
+        return AgentRegistrationsRequestBuilder(self.request_adapter, self.path_parameters)
     
     @property
     def interaction_history(self) -> InteractionHistoryRequestBuilder:
