@@ -20,6 +20,7 @@ if TYPE_CHECKING:
     from .team_discovery_settings import TeamDiscoverySettings
     from .team_fun_settings import TeamFunSettings
     from .team_guest_settings import TeamGuestSettings
+    from .team_join_request import TeamJoinRequest
     from .team_member_settings import TeamMemberSettings
     from .team_messaging_settings import TeamMessagingSettings
     from .team_specialization import TeamSpecialization
@@ -64,6 +65,8 @@ class Team(Entity, Parsable):
     is_archived: Optional[bool] = None
     # If set to true, the team is currently in the owner-only team membership state and inaccessible by other team members, such as students.
     is_membership_limited_to_owners: Optional[bool] = None
+    # The joinRequests property
+    join_requests: Optional[list[TeamJoinRequest]] = None
     # Settings to configure whether members can perform certain actions, for example, create channels and add bots, in the team.
     member_settings: Optional[TeamMemberSettings] = None
     # Members and owners of the team.
@@ -131,6 +134,7 @@ class Team(Entity, Parsable):
         from .team_discovery_settings import TeamDiscoverySettings
         from .team_fun_settings import TeamFunSettings
         from .team_guest_settings import TeamGuestSettings
+        from .team_join_request import TeamJoinRequest
         from .team_member_settings import TeamMemberSettings
         from .team_messaging_settings import TeamMessagingSettings
         from .team_specialization import TeamSpecialization
@@ -153,6 +157,7 @@ class Team(Entity, Parsable):
         from .team_discovery_settings import TeamDiscoverySettings
         from .team_fun_settings import TeamFunSettings
         from .team_guest_settings import TeamGuestSettings
+        from .team_join_request import TeamJoinRequest
         from .team_member_settings import TeamMemberSettings
         from .team_messaging_settings import TeamMessagingSettings
         from .team_specialization import TeamSpecialization
@@ -178,6 +183,7 @@ class Team(Entity, Parsable):
             "internalId": lambda n : setattr(self, 'internal_id', n.get_str_value()),
             "isArchived": lambda n : setattr(self, 'is_archived', n.get_bool_value()),
             "isMembershipLimitedToOwners": lambda n : setattr(self, 'is_membership_limited_to_owners', n.get_bool_value()),
+            "joinRequests": lambda n : setattr(self, 'join_requests', n.get_collection_of_object_values(TeamJoinRequest)),
             "memberSettings": lambda n : setattr(self, 'member_settings', n.get_object_value(TeamMemberSettings)),
             "members": lambda n : setattr(self, 'members', n.get_collection_of_object_values(ConversationMember)),
             "messagingSettings": lambda n : setattr(self, 'messaging_settings', n.get_object_value(TeamMessagingSettings)),
@@ -225,6 +231,7 @@ class Team(Entity, Parsable):
         writer.write_str_value("internalId", self.internal_id)
         writer.write_bool_value("isArchived", self.is_archived)
         writer.write_bool_value("isMembershipLimitedToOwners", self.is_membership_limited_to_owners)
+        writer.write_collection_of_object_values("joinRequests", self.join_requests)
         writer.write_object_value("memberSettings", self.member_settings)
         writer.write_collection_of_object_values("members", self.members)
         writer.write_object_value("messagingSettings", self.messaging_settings)

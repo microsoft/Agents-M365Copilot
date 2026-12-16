@@ -5,6 +5,7 @@ from kiota_abstractions.serialization import AdditionalDataHolder, Parsable, Par
 from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
+    from .agent_registration import AgentRegistration
     from .ai_interaction import AiInteraction
     from .ai_interaction_history import AiInteractionHistory
     from .ai_online_meeting import AiOnlineMeeting
@@ -44,6 +45,10 @@ class Entity(AdditionalDataHolder, Parsable):
             mapping_value = None
         if not mapping_value:
             return Entity()
+        if mapping_value.casefold() == "#microsoft.graph.agentRegistration".casefold():
+            from .agent_registration import AgentRegistration
+
+            return AgentRegistration()
         if mapping_value.casefold() == "#microsoft.graph.aiInteraction".casefold():
             from .ai_interaction import AiInteraction
 
@@ -99,6 +104,7 @@ class Entity(AdditionalDataHolder, Parsable):
         The deserialization information for the current model
         Returns: dict[str, Callable[[ParseNode], None]]
         """
+        from .agent_registration import AgentRegistration
         from .ai_interaction import AiInteraction
         from .ai_interaction_history import AiInteractionHistory
         from .ai_online_meeting import AiOnlineMeeting
@@ -112,6 +118,7 @@ class Entity(AdditionalDataHolder, Parsable):
         from .copilot_package_detail import CopilotPackageDetail
         from .copilot_report_root import CopilotReportRoot
 
+        from .agent_registration import AgentRegistration
         from .ai_interaction import AiInteraction
         from .ai_interaction_history import AiInteractionHistory
         from .ai_online_meeting import AiOnlineMeeting

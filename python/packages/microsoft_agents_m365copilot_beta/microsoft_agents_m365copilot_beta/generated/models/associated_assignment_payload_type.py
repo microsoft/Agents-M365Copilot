@@ -25,4 +25,10 @@ class AssociatedAssignmentPayloadType(str, Enum):
     Win32app = "win32app",
     # Indicates that this filter is associated with a configuration or compliance policy on Device Configuration v2 Infrastructure payload type
     DeviceManagmentConfigurationAndCompliancePolicy = "deviceManagmentConfigurationAndCompliancePolicy",
+    # Indicates that this filter is associated with a deployment plan payload type
+    DeploymentPlan = "deploymentPlan",
+    # Indicates that this filter is associated with a deployment payload type
+    Deployment = "deployment",
+    # Evolvable enumeration sentinel value. Do not use.
+    UnknownFutureValue = "unknownFutureValue",
 

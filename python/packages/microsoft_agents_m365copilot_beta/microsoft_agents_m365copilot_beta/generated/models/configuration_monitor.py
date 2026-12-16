@@ -9,6 +9,7 @@ if TYPE_CHECKING:
     from .configuration_baseline import ConfigurationBaseline
     from .configuration_template_version import ConfigurationTemplateVersion
     from .entity import Entity
+    from .external_configuration_monitor import ExternalConfigurationMonitor
     from .identity_set import IdentitySet
     from .monitor_mode import MonitorMode
     from .monitor_status import MonitorStatus
@@ -62,6 +63,17 @@ class ConfigurationMonitor(Entity, Parsable):
         """
         if parse_node is None:
             raise TypeError("parse_node cannot be null.")
+        try:
+            child_node = parse_node.get_child_node("@odata.type")
+            mapping_value = child_node.get_str_value() if child_node else None
+        except AttributeError:
+            mapping_value = None
+        if not mapping_value:
+            return ConfigurationMonitor()
+        if mapping_value.casefold() == "#microsoft.graph.externalConfigurationMonitor".casefold():
+            from .external_configuration_monitor import ExternalConfigurationMonitor
+
+            return ExternalConfigurationMonitor()
         return ConfigurationMonitor()
     
     def get_field_deserializers(self,) -> dict[str, Callable[[ParseNode], None]]:
@@ -72,6 +84,7 @@ class ConfigurationMonitor(Entity, Parsable):
         from .configuration_baseline import ConfigurationBaseline
         from .configuration_template_version import ConfigurationTemplateVersion
         from .entity import Entity
+        from .external_configuration_monitor import ExternalConfigurationMonitor
         from .identity_set import IdentitySet
         from .monitor_mode import MonitorMode
         from .monitor_status import MonitorStatus
@@ -80,6 +93,7 @@ class ConfigurationMonitor(Entity, Parsable):
         from .configuration_baseline import ConfigurationBaseline
         from .configuration_template_version import ConfigurationTemplateVersion
         from .entity import Entity
+        from .external_configuration_monitor import ExternalConfigurationMonitor
         from .identity_set import IdentitySet
         from .monitor_mode import MonitorMode
         from .monitor_status import MonitorStatus

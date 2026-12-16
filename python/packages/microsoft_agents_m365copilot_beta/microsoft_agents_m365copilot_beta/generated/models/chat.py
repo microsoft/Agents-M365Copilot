@@ -27,7 +27,7 @@ from .entity import Entity
 
 @dataclass
 class Chat(Entity, Parsable):
-    # The channelMigrationDetails property
+    # Details about the migration of the chat to a channel, including the destination channel and team, when the migration occurred, and who initiated it. null if the chat wasn't migrated. Read-only. Returned by the Get chat and List chats operations. Supports $select. Doesn't support $filter.
     channel_migration_details: Optional[ChatToChannelMigrationDetails] = None
     # The chatType property
     chat_type: Optional[ChatType] = None

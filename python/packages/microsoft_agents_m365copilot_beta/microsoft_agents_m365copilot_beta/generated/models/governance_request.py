@@ -7,6 +7,7 @@ from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
     from .entity import Entity
+    from .governance_request_type import GovernanceRequestType
     from .relationship_policy import RelationshipPolicy
     from .request_status import RequestStatus
     from .tenant_governance_policy_template import TenantGovernancePolicyTemplate
@@ -33,6 +34,8 @@ class GovernanceRequest(Entity, Parsable):
     policy_snapshot: Optional[RelationshipPolicy] = None
     # The date and time when the request was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
     request_date_time: Optional[datetime.datetime] = None
+    # The requestType property
+    request_type: Optional[GovernanceRequestType] = None
     # The status property
     status: Optional[RequestStatus] = None
     
@@ -53,11 +56,13 @@ class GovernanceRequest(Entity, Parsable):
         Returns: dict[str, Callable[[ParseNode], None]]
         """
         from .entity import Entity
+        from .governance_request_type import GovernanceRequestType
         from .relationship_policy import RelationshipPolicy
         from .request_status import RequestStatus
         from .tenant_governance_policy_template import TenantGovernancePolicyTemplate
 
         from .entity import Entity
+        from .governance_request_type import GovernanceRequestType
         from .relationship_policy import RelationshipPolicy
         from .request_status import RequestStatus
         from .tenant_governance_policy_template import TenantGovernancePolicyTemplate
@@ -71,6 +76,7 @@ class GovernanceRequest(Entity, Parsable):
             "governingTenantName": lambda n : setattr(self, 'governing_tenant_name', n.get_str_value()),
             "policySnapshot": lambda n : setattr(self, 'policy_snapshot', n.get_object_value(RelationshipPolicy)),
             "requestDateTime": lambda n : setattr(self, 'request_date_time', n.get_datetime_value()),
+            "requestType": lambda n : setattr(self, 'request_type', n.get_enum_value(GovernanceRequestType)),
             "status": lambda n : setattr(self, 'status', n.get_enum_value(RequestStatus)),
         }
         super_fields = super().get_field_deserializers()
@@ -94,6 +100,7 @@ class GovernanceRequest(Entity, Parsable):
         writer.write_str_value("governingTenantName", self.governing_tenant_name)
         writer.write_object_value("policySnapshot", self.policy_snapshot)
         writer.write_datetime_value("requestDateTime", self.request_date_time)
+        writer.write_enum_value("requestType", self.request_type)
         writer.write_enum_value("status", self.status)
     
 

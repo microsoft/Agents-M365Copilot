@@ -13,6 +13,7 @@ if TYPE_CHECKING:
     from .fido2_authentication_method_configuration import Fido2AuthenticationMethodConfiguration
     from .hardware_oath_authentication_method_configuration import HardwareOathAuthenticationMethodConfiguration
     from .microsoft_authenticator_authentication_method_configuration import MicrosoftAuthenticatorAuthenticationMethodConfiguration
+    from .password_authentication_method_configuration import PasswordAuthenticationMethodConfiguration
     from .qr_code_pin_authentication_method_configuration import QrCodePinAuthenticationMethodConfiguration
     from .sms_authentication_method_configuration import SmsAuthenticationMethodConfiguration
     from .software_oath_authentication_method_configuration import SoftwareOathAuthenticationMethodConfiguration
@@ -68,6 +69,10 @@ class AuthenticationMethodConfiguration(Entity, Parsable):
             from .microsoft_authenticator_authentication_method_configuration import MicrosoftAuthenticatorAuthenticationMethodConfiguration
 
             return MicrosoftAuthenticatorAuthenticationMethodConfiguration()
+        if mapping_value.casefold() == "#microsoft.graph.passwordAuthenticationMethodConfiguration".casefold():
+            from .password_authentication_method_configuration import PasswordAuthenticationMethodConfiguration
+
+            return PasswordAuthenticationMethodConfiguration()
         if mapping_value.casefold() == "#microsoft.graph.qrCodePinAuthenticationMethodConfiguration".casefold():
             from .qr_code_pin_authentication_method_configuration import QrCodePinAuthenticationMethodConfiguration
 
@@ -111,6 +116,7 @@ class AuthenticationMethodConfiguration(Entity, Parsable):
         from .fido2_authentication_method_configuration import Fido2AuthenticationMethodConfiguration
         from .hardware_oath_authentication_method_configuration import HardwareOathAuthenticationMethodConfiguration
         from .microsoft_authenticator_authentication_method_configuration import MicrosoftAuthenticatorAuthenticationMethodConfiguration
+        from .password_authentication_method_configuration import PasswordAuthenticationMethodConfiguration
         from .qr_code_pin_authentication_method_configuration import QrCodePinAuthenticationMethodConfiguration
         from .sms_authentication_method_configuration import SmsAuthenticationMethodConfiguration
         from .software_oath_authentication_method_configuration import SoftwareOathAuthenticationMethodConfiguration
@@ -127,6 +133,7 @@ class AuthenticationMethodConfiguration(Entity, Parsable):
         from .fido2_authentication_method_configuration import Fido2AuthenticationMethodConfiguration
         from .hardware_oath_authentication_method_configuration import HardwareOathAuthenticationMethodConfiguration
         from .microsoft_authenticator_authentication_method_configuration import MicrosoftAuthenticatorAuthenticationMethodConfiguration
+        from .password_authentication_method_configuration import PasswordAuthenticationMethodConfiguration
         from .qr_code_pin_authentication_method_configuration import QrCodePinAuthenticationMethodConfiguration
         from .sms_authentication_method_configuration import SmsAuthenticationMethodConfiguration
         from .software_oath_authentication_method_configuration import SoftwareOathAuthenticationMethodConfiguration

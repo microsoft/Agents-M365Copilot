@@ -5,6 +5,7 @@ from kiota_abstractions.serialization import Parsable, ParseNode, SerializationW
 from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
+    from .delegated_admin_customer_viewpoint import DelegatedAdminCustomerViewpoint
     from .delegated_admin_service_management_detail import DelegatedAdminServiceManagementDetail
     from .entity import Entity
 
@@ -20,6 +21,8 @@ class DelegatedAdminCustomer(Entity, Parsable):
     service_management_details: Optional[list[DelegatedAdminServiceManagementDetail]] = None
     # The Microsoft Entra ID-assigned tenant ID of the customer. Read-only.
     tenant_id: Optional[str] = None
+    # The signed-in user's assigned GDAP roles for this customer. Read-only. Nullable. Returned only when explicitly selected with $select. Populated by filterByCurrentUser; null when selected on ordinary customer list or get requests. Supports $filter (any with eq on unifiedRoles/roleDefinitionId) only through filterByCurrentUser.
+    viewpoint: Optional[DelegatedAdminCustomerViewpoint] = None
     
     @staticmethod
     def create_from_discriminator_value(parse_node: ParseNode) -> DelegatedAdminCustomer:
@@ -37,9 +40,11 @@ class DelegatedAdminCustomer(Entity, Parsable):
         The deserialization information for the current model
         Returns: dict[str, Callable[[ParseNode], None]]
         """
+        from .delegated_admin_customer_viewpoint import DelegatedAdminCustomerViewpoint
         from .delegated_admin_service_management_detail import DelegatedAdminServiceManagementDetail
         from .entity import Entity
 
+        from .delegated_admin_customer_viewpoint import DelegatedAdminCustomerViewpoint
         from .delegated_admin_service_management_detail import DelegatedAdminServiceManagementDetail
         from .entity import Entity
 
@@ -47,6 +52,7 @@ class DelegatedAdminCustomer(Entity, Parsable):
             "displayName": lambda n : setattr(self, 'display_name', n.get_str_value()),
             "serviceManagementDetails": lambda n : setattr(self, 'service_management_details', n.get_collection_of_object_values(DelegatedAdminServiceManagementDetail)),
             "tenantId": lambda n : setattr(self, 'tenant_id', n.get_str_value()),
+            "viewpoint": lambda n : setattr(self, 'viewpoint', n.get_object_value(DelegatedAdminCustomerViewpoint)),
         }
         super_fields = super().get_field_deserializers()
         fields.update(super_fields)
