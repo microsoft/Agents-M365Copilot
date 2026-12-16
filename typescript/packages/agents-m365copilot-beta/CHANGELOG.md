@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.0-preview.25](https://github.com/microsoft/Agents-M365Copilot/compare/@microsoft/agents-m365copilot-beta-v1.0.0-preview.24...@microsoft/agents-m365copilot-beta-v1.0.0-preview.25) (2026-12-16)
+
+
+### ⚠ BREAKING CHANGES
+
+* test Node.js 22, 24, and 26
+
+### Build System
+
+* test Node.js 22, 24, and 26 ([0ca789a](https://github.com/microsoft/Agents-M365Copilot/commit/0ca789a89119eaf5edef5bed724a8faba3df783f))
+
 ## [1.0.0-preview.24](https://github.com/microsoft/Agents-M365Copilot/compare/@microsoft/agents-m365copilot-beta-v1.0.0-preview.23...@microsoft/agents-m365copilot-beta-v1.0.0-preview.24) (2026-12-16)
 
 
