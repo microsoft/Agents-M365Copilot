@@ -6,6 +6,10 @@ The Microsoft 365 Copilot TypeScript Core Client Library contains core classes u
 >
 > Because the Copilot APIs in the beta endpoint are subject to breaking changes, don't use a preview release of the client libraries in production apps.
 
+## Requirements
+
+Supported runtimes: Node.js v22 and later.
+
 ## Create a Copilot APIs client and make an API call
 
 The following code example shows how to create an instance of a Microsoft 365 Copilot APIs client with an authentication provider in the supported languages. The authentication provider handles acquiring access tokens for the application. Many different authentication providers are available for each language and platform. The different authentication providers support different client scenarios. For details about which provider and options are appropriate for your scenario, see [Choose an Authentication Provider](https://learn.microsoft.com/graph/sdks/choose-authentication-providers). 

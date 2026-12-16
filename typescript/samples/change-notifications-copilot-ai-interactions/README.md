@@ -23,7 +23,7 @@ A TypeScript sample that subscribes to [Get change notifications for Copilot AI 
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) v18 or later
+- [Node.js](https://nodejs.org/) v22 and later
 - [VS Code Dev Tunnels CLI](https://learn.microsoft.com/en-us/azure/developer/dev-tunnels/get-started) (or the VS Code Dev Tunnels extension)
 - A [Microsoft Entra app registration](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app) with:
   - **Application permission**: `AiEnterpriseInteraction.Read.User` _or_ `AiEnterpriseInteraction.Read.All`
