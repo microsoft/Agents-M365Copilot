@@ -35,6 +35,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         public DateTimeOffset? ExpirationDateTime { get; set; }
         /// <summary>Supported values for the intended purpose of a user PFX certificate.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.UserPfxIntendedPurpose? IntendedPurpose { get; set; }
+        /// <summary>Public key algorithm inferred from the imported PFX certificate. Existing records default to unknown until evaluated by the service.</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.UserPfxCertificateKeyAlgorithm? KeyAlgorithm { get; private set; }
         /// <summary>Name of the key (within the provider) used to encrypt the blob.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -96,6 +98,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "encryptedPfxPassword", n => { EncryptedPfxPassword = n.GetStringValue(); } },
                 { "expirationDateTime", n => { ExpirationDateTime = n.GetDateTimeOffsetValue(); } },
                 { "intendedPurpose", n => { IntendedPurpose = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.UserPfxIntendedPurpose>(); } },
+                { "keyAlgorithm", n => { KeyAlgorithm = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.UserPfxCertificateKeyAlgorithm>(); } },
                 { "keyName", n => { KeyName = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "paddingScheme", n => { PaddingScheme = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.UserPfxPaddingScheme>(); } },

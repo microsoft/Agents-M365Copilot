@@ -12,7 +12,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     public partial class ChatMigrationSource : global::Microsoft.Agents.M365Copilot.Beta.Models.MigrationSource, IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The chatId property</summary>
+        /// <summary>ID of the source chat. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ChatId { get; set; }

@@ -7,6 +7,7 @@ from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
     from ..entity import Entity
+    from .content_provenance import ContentProvenance
     from .detection_action import DetectionAction
     from .detection_rule_status import DetectionRuleStatus
     from .query_condition import QueryCondition
@@ -17,6 +18,8 @@ from ..entity import Entity
 
 @dataclass
 class DetectionRule(Entity, Parsable):
+    # The contentProvenance property
+    content_provenance: Optional[ContentProvenance] = None
     # Name of the user or application that created the rule. Read-only. Supports $filter (eq, ne, not, in, startsWith, endsWith, contains).
     created_by: Optional[str] = None
     # Timestamp of rule creation. Read-only. Supports $filter (eq, ne, not, le, ge, lt, gt) and $orderby.
@@ -63,6 +66,7 @@ class DetectionRule(Entity, Parsable):
         Returns: dict[str, Callable[[ParseNode], None]]
         """
         from ..entity import Entity
+        from .content_provenance import ContentProvenance
         from .detection_action import DetectionAction
         from .detection_rule_status import DetectionRuleStatus
         from .query_condition import QueryCondition
@@ -70,6 +74,7 @@ class DetectionRule(Entity, Parsable):
         from .run_details import RunDetails
 
         from ..entity import Entity
+        from .content_provenance import ContentProvenance
         from .detection_action import DetectionAction
         from .detection_rule_status import DetectionRuleStatus
         from .query_condition import QueryCondition
@@ -77,6 +82,7 @@ class DetectionRule(Entity, Parsable):
         from .run_details import RunDetails
 
         fields: dict[str, Callable[[Any], None]] = {
+            "contentProvenance": lambda n : setattr(self, 'content_provenance', n.get_object_value(ContentProvenance)),
             "createdBy": lambda n : setattr(self, 'created_by', n.get_str_value()),
             "createdDateTime": lambda n : setattr(self, 'created_date_time', n.get_datetime_value()),
             "description": lambda n : setattr(self, 'description', n.get_str_value()),
@@ -104,6 +110,7 @@ class DetectionRule(Entity, Parsable):
         if writer is None:
             raise TypeError("writer cannot be null.")
         super().serialize(writer)
+        writer.write_object_value("contentProvenance", self.content_provenance)
         writer.write_str_value("createdBy", self.created_by)
         writer.write_datetime_value("createdDateTime", self.created_date_time)
         writer.write_str_value("description", self.description)

@@ -48,6 +48,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string PolicyId { get; set; }
 #endif
+        /// <summary>The relationship lifetime in whole days captured from the policy template when the snapshot was taken. Nullable. Read-only.</summary>
+        public int? RelationshipLifetimeInDays { get; private set; }
         /// <summary>The version property</summary>
         public int? Version { get; private set; }
         /// <summary>
@@ -80,6 +82,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "multiTenantApplicationsToProvision", n => { MultiTenantApplicationsToProvision = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.MultiTenantApplicationsToProvisionSnapshot>(global::Microsoft.Agents.M365Copilot.Beta.Models.MultiTenantApplicationsToProvisionSnapshot.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "policyId", n => { PolicyId = n.GetStringValue(); } },
+                { "relationshipLifetimeInDays", n => { RelationshipLifetimeInDays = n.GetIntValue(); } },
                 { "version", n => { Version = n.GetIntValue(); } },
             };
         }

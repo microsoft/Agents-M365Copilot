@@ -52,6 +52,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.NamedLocation> NamedLocations { get; set; }
 #endif
+        /// <summary>Read-only. Nullable. Returns a collection of Conditional Access policy plans.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessPolicyPlan>? Plans { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessPolicyPlan> Plans { get; set; }
+#endif
         /// <summary>Read-only. Nullable. Returns a collection of the specified Conditional Access policies.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -99,6 +107,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "authenticationStrengths", n => { AuthenticationStrengths = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationStrengthRoot>(global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationStrengthRoot.CreateFromDiscriminatorValue); } },
                 { "deletedItems", n => { DeletedItems = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CaPoliciesDeletableRoot>(global::Microsoft.Agents.M365Copilot.Beta.Models.CaPoliciesDeletableRoot.CreateFromDiscriminatorValue); } },
                 { "namedLocations", n => { NamedLocations = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.NamedLocation>(global::Microsoft.Agents.M365Copilot.Beta.Models.NamedLocation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "plans", n => { Plans = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessPolicyPlan>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessPolicyPlan.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "policies", n => { Policies = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessPolicy>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessSettings>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessSettings.CreateFromDiscriminatorValue); } },
                 { "templates", n => { Templates = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessTemplate>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessTemplate.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -117,6 +126,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.AuthenticationStrengthRoot>("authenticationStrengths", AuthenticationStrengths);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CaPoliciesDeletableRoot>("deletedItems", DeletedItems);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.NamedLocation>("namedLocations", NamedLocations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessPolicyPlan>("plans", Plans);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessPolicy>("policies", Policies);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessSettings>("settings", Settings);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConditionalAccessTemplate>("templates", Templates);

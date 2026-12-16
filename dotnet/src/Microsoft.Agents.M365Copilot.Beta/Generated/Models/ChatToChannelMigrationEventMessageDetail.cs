@@ -12,7 +12,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     public partial class ChatToChannelMigrationEventMessageDetail : global::Microsoft.Agents.M365Copilot.Beta.Models.EventMessageDetail, IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The initiator property</summary>
+        /// <summary>Identity of the user who initiated the migration. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet? Initiator { get; set; }
@@ -20,9 +20,9 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public global::Microsoft.Agents.M365Copilot.Beta.Models.IdentitySet Initiator { get; set; }
 #endif
-        /// <summary>The migratedAtDateTime property</summary>
+        /// <summary>Date and time when the chat was migrated, in UTC. The timestamp uses ISO 8601 format. Read-only.</summary>
         public DateTimeOffset? MigratedAtDateTime { get; set; }
-        /// <summary>The sourceChatId property</summary>
+        /// <summary>ID of the chat that was migrated. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? SourceChatId { get; set; }
@@ -30,7 +30,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string SourceChatId { get; set; }
 #endif
-        /// <summary>The targetChannel property</summary>
+        /// <summary>Identity of the channel that the chat was migrated to, and the team that contains it. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Agents.M365Copilot.Beta.Models.ChannelIdentity? TargetChannel { get; set; }

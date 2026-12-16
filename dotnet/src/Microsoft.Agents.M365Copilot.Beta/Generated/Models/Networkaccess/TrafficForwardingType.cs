@@ -24,5 +24,9 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models.Networkaccess
         #pragma warning disable CS1591
         UnknownFutureValue,
         #pragma warning restore CS1591
+        [EnumMember(Value = "entra")]
+        #pragma warning disable CS1591
+        Entra,
+        #pragma warning restore CS1591
     }
 }

@@ -8,6 +8,7 @@ if TYPE_CHECKING:
     from .booking_type import BookingType
     from .place import Place
     from .place_feature_enablement import PlaceFeatureEnablement
+    from .place_mode import PlaceMode
 
 from .place import Place
 
@@ -33,6 +34,8 @@ class Room(Place, Parsable):
     floor_number: Optional[int] = None
     # Indicates whether the room is configured with the Microsoft Teams Rooms system.
     is_teams_enabled: Optional[bool] = None
+    # The mode property
+    mode: Optional[PlaceMode] = None
     # A short, friendly name for the room, often used for easier identification or display in UI.
     nickname: Optional[str] = None
     # The teamsEnabledState property
@@ -59,10 +62,12 @@ class Room(Place, Parsable):
         from .booking_type import BookingType
         from .place import Place
         from .place_feature_enablement import PlaceFeatureEnablement
+        from .place_mode import PlaceMode
 
         from .booking_type import BookingType
         from .place import Place
         from .place_feature_enablement import PlaceFeatureEnablement
+        from .place_mode import PlaceMode
 
         fields: dict[str, Callable[[Any], None]] = {
             "audioDeviceName": lambda n : setattr(self, 'audio_device_name', n.get_str_value()),
@@ -74,6 +79,7 @@ class Room(Place, Parsable):
             "floorLabel": lambda n : setattr(self, 'floor_label', n.get_str_value()),
             "floorNumber": lambda n : setattr(self, 'floor_number', n.get_int_value()),
             "isTeamsEnabled": lambda n : setattr(self, 'is_teams_enabled', n.get_bool_value()),
+            "mode": lambda n : setattr(self, 'mode', n.get_object_value(PlaceMode)),
             "nickname": lambda n : setattr(self, 'nickname', n.get_str_value()),
             "teamsEnabledState": lambda n : setattr(self, 'teams_enabled_state', n.get_enum_value(PlaceFeatureEnablement)),
             "videoDeviceName": lambda n : setattr(self, 'video_device_name', n.get_str_value()),
@@ -100,6 +106,7 @@ class Room(Place, Parsable):
         writer.write_str_value("floorLabel", self.floor_label)
         writer.write_int_value("floorNumber", self.floor_number)
         writer.write_bool_value("isTeamsEnabled", self.is_teams_enabled)
+        writer.write_object_value("mode", self.mode)
         writer.write_str_value("nickname", self.nickname)
         writer.write_enum_value("teamsEnabledState", self.teams_enabled_state)
         writer.write_str_value("videoDeviceName", self.video_device_name)

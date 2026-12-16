@@ -23,6 +23,8 @@ class RelationshipPolicy(AdditionalDataHolder, Parsable):
     odata_type: Optional[str] = None
     # The identifier of the source policy template from which this snapshot was created.
     policy_id: Optional[str] = None
+    # The relationship lifetime in whole days captured from the policy template when the snapshot was taken. Nullable. Read-only.
+    relationship_lifetime_in_days: Optional[int] = None
     # The version property
     version: Optional[int] = None
     
@@ -54,6 +56,7 @@ class RelationshipPolicy(AdditionalDataHolder, Parsable):
             "multiTenantApplicationsToProvision": lambda n : setattr(self, 'multi_tenant_applications_to_provision', n.get_collection_of_object_values(MultiTenantApplicationsToProvisionSnapshot)),
             "@odata.type": lambda n : setattr(self, 'odata_type', n.get_str_value()),
             "policyId": lambda n : setattr(self, 'policy_id', n.get_str_value()),
+            "relationshipLifetimeInDays": lambda n : setattr(self, 'relationship_lifetime_in_days', n.get_int_value()),
             "version": lambda n : setattr(self, 'version', n.get_int_value()),
         }
         return fields

@@ -10,6 +10,7 @@ if TYPE_CHECKING:
     from .authentication_strength_policy import AuthenticationStrengthPolicy
     from .compliant_network_named_location import CompliantNetworkNamedLocation
     from .conditional_access_policy import ConditionalAccessPolicy
+    from .conditional_access_policy_plan import ConditionalAccessPolicyPlan
     from .country_named_location import CountryNamedLocation
     from .cross_tenant_access_policy_configuration_partner import CrossTenantAccessPolicyConfigurationPartner
     from .cross_tenant_identity_sync_policy_partner import CrossTenantIdentitySyncPolicyPartner
@@ -63,6 +64,10 @@ class PolicyDeletableItem(AdditionalDataHolder, Parsable):
             from .conditional_access_policy import ConditionalAccessPolicy
 
             return ConditionalAccessPolicy()
+        if mapping_value.casefold() == "#microsoft.graph.conditionalAccessPolicyPlan".casefold():
+            from .conditional_access_policy_plan import ConditionalAccessPolicyPlan
+
+            return ConditionalAccessPolicyPlan()
         if mapping_value.casefold() == "#microsoft.graph.countryNamedLocation".casefold():
             from .country_named_location import CountryNamedLocation
 
@@ -114,6 +119,7 @@ class PolicyDeletableItem(AdditionalDataHolder, Parsable):
         from .authentication_strength_policy import AuthenticationStrengthPolicy
         from .compliant_network_named_location import CompliantNetworkNamedLocation
         from .conditional_access_policy import ConditionalAccessPolicy
+        from .conditional_access_policy_plan import ConditionalAccessPolicyPlan
         from .country_named_location import CountryNamedLocation
         from .cross_tenant_access_policy_configuration_partner import CrossTenantAccessPolicyConfigurationPartner
         from .cross_tenant_identity_sync_policy_partner import CrossTenantIdentitySyncPolicyPartner
@@ -129,6 +135,7 @@ class PolicyDeletableItem(AdditionalDataHolder, Parsable):
         from .authentication_strength_policy import AuthenticationStrengthPolicy
         from .compliant_network_named_location import CompliantNetworkNamedLocation
         from .conditional_access_policy import ConditionalAccessPolicy
+        from .conditional_access_policy_plan import ConditionalAccessPolicyPlan
         from .country_named_location import CountryNamedLocation
         from .cross_tenant_access_policy_configuration_partner import CrossTenantAccessPolicyConfigurationPartner
         from .cross_tenant_identity_sync_policy_partner import CrossTenantIdentitySyncPolicyPartner

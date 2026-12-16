@@ -60,6 +60,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplate> ConfigurationTemplates { get; set; }
 #endif
+        /// <summary>The externalTenants property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.ExternalTenants? ExternalTenants { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.ExternalTenants ExternalTenants { get; set; }
+#endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
@@ -84,6 +92,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "configurationSnapshotJobs", n => { ConfigurationSnapshotJobs = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationSnapshotJob>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationSnapshotJob.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "configurationSnapshots", n => { ConfigurationSnapshots = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationBaseline>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationBaseline.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "configurationTemplates", n => { ConfigurationTemplates = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplate>(global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplate.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "externalTenants", n => { ExternalTenants = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ExternalTenants>(global::Microsoft.Agents.M365Copilot.Beta.Models.ExternalTenants.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -100,6 +109,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationSnapshotJob>("configurationSnapshotJobs", ConfigurationSnapshotJobs);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationBaseline>("configurationSnapshots", ConfigurationSnapshots);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.ConfigurationTemplate>("configurationTemplates", ConfigurationTemplates);
+            writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.ExternalTenants>("externalTenants", ExternalTenants);
         }
     }
 }

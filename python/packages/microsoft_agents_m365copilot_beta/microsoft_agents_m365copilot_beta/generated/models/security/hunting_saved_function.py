@@ -15,33 +15,33 @@ from ..entity import Entity
 
 @dataclass
 class HuntingSavedFunction(Entity, Parsable):
-    # The body property
+    # KQL definition of the function. Omitted from collection responses; use Get to retrieve it.
     body: Optional[str] = None
-    # The createdBy property
+    # Identity of the function's creator. Read-only.
     created_by: Optional[str] = None
-    # The description property
+    # Description of the function.
     description: Optional[str] = None
     # The functionType property
     function_type: Optional[HuntingFunctionType] = None
-    # The inputParameters property
+    # Input parameter definitions owned by the function. Updated as a collection with the parent function; parameters aren't independently addressable resources.
     input_parameters: Optional[list[HuntingSchemaFunctionParameter]] = None
-    # The isReadOnly property
+    # Indicates whether the function is read-only for the caller. Read-only.
     is_read_only: Optional[bool] = None
-    # The isShared property
+    # Indicates whether the function is shared with the organization. Set on creation and can't be changed. Application-only callers must set this property to true when creating a function.
     is_shared: Optional[bool] = None
-    # The lastModifiedBy property
+    # Identity of the last caller to modify the function. Read-only.
     last_modified_by: Optional[str] = None
-    # The lastModifiedDateTime property
+    # Date and time the function was last modified, in ISO 8601 format and UTC. Informational only; not a concurrency token. Read-only.
     last_modified_date_time: Optional[datetime.datetime] = None
-    # The name property
+    # Name of the function.
     name: Optional[str] = None
     # The OdataType property
     odata_type: Optional[str] = None
-    # The outputColumns property
+    # Output column definitions computed from the KQL body. Columns aren't independently addressable resources. Read-only.
     output_columns: Optional[list[HuntingSchemaTableColumn]] = None
-    # The path property
+    # Folder path used to organize the function.
     path: Optional[str] = None
-    # The resourceId property
+    # Service-generated resource identifier. This value is distinct from the caller-provided id. Read-only.
     resource_id: Optional[str] = None
     
     @staticmethod

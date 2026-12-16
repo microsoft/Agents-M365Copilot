@@ -8,6 +8,7 @@ from typing import Any, Optional, TYPE_CHECKING, Union
 if TYPE_CHECKING:
     from .entity import Entity
     from .error_detail import ErrorDetail
+    from .external_configuration_monitoring_result import ExternalConfigurationMonitoringResult
     from .monitor_run_status import MonitorRunStatus
 
 from .entity import Entity
@@ -42,6 +43,17 @@ class ConfigurationMonitoringResult(Entity, Parsable):
         """
         if parse_node is None:
             raise TypeError("parse_node cannot be null.")
+        try:
+            child_node = parse_node.get_child_node("@odata.type")
+            mapping_value = child_node.get_str_value() if child_node else None
+        except AttributeError:
+            mapping_value = None
+        if not mapping_value:
+            return ConfigurationMonitoringResult()
+        if mapping_value.casefold() == "#microsoft.graph.externalConfigurationMonitoringResult".casefold():
+            from .external_configuration_monitoring_result import ExternalConfigurationMonitoringResult
+
+            return ExternalConfigurationMonitoringResult()
         return ConfigurationMonitoringResult()
     
     def get_field_deserializers(self,) -> dict[str, Callable[[ParseNode], None]]:
@@ -51,10 +63,12 @@ class ConfigurationMonitoringResult(Entity, Parsable):
         """
         from .entity import Entity
         from .error_detail import ErrorDetail
+        from .external_configuration_monitoring_result import ExternalConfigurationMonitoringResult
         from .monitor_run_status import MonitorRunStatus
 
         from .entity import Entity
         from .error_detail import ErrorDetail
+        from .external_configuration_monitoring_result import ExternalConfigurationMonitoringResult
         from .monitor_run_status import MonitorRunStatus
 
         fields: dict[str, Callable[[Any], None]] = {

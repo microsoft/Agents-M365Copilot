@@ -6,6 +6,9 @@ from kiota_abstractions.serialization import Parsable, ParseNode, SerializationW
 from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
+    from .cloud_certification_authority_certificate_algorithm import CloudCertificationAuthorityCertificateAlgorithm
+    from .cloud_certification_authority_certificate_key_size import CloudCertificationAuthorityCertificateKeySize
+    from .cloud_certification_authority_hashing_algorithm import CloudCertificationAuthorityHashingAlgorithm
     from .cloud_certification_authority_leaf_certificate_status import CloudCertificationAuthorityLeafCertificateStatus
     from .cloud_certification_authority_version import CloudCertificationAuthorityVersion
     from .entity import Entity
@@ -17,6 +20,10 @@ class CloudCertificationAuthorityLeafCertificate(Entity, Parsable):
     """
     Entity that represents a leaf certificate issued by a cloud certification authority.
     """
+    # The certificateAlgorithm property
+    certificate_algorithm: Optional[CloudCertificationAuthorityCertificateAlgorithm] = None
+    # Enum of possible cloud certification authority certificate cryptography and key size combinations.
+    certificate_key_size: Optional[CloudCertificationAuthorityCertificateKeySize] = None
     # Enum type of possible leaf certificate statuses. These statuses indicate whether certificates are active and usable or unusable if they have been revoked or expired.
     certificate_status: Optional[CloudCertificationAuthorityLeafCertificateStatus] = None
     # The URI of the certification authority that issued the certificate. Read-only.
@@ -35,6 +42,8 @@ class CloudCertificationAuthorityLeafCertificate(Entity, Parsable):
     device_platform: Optional[str] = None
     # Certificate extensions that further define the purpose of the public key contained in a certificate. Data is formatted as a comma-separated list of object identifiers (OID). For example a possible value is '1.3.6.1.5.5.7.3.2'. Read-only. Nullable.
     extended_key_usages: Optional[list[str]] = None
+    # Enum type of possible certificate hashing algorithms used by the certification authority to create certificates.
+    hashing_algorithm: Optional[CloudCertificationAuthorityHashingAlgorithm] = None
     # The globally unique identifier of the certification authority that issued the leaf certificate. Read-only.
     issuer_id: Optional[str] = None
     # The name of the certification authority that issued the leaf certificate. Read-only.
@@ -78,15 +87,23 @@ class CloudCertificationAuthorityLeafCertificate(Entity, Parsable):
         The deserialization information for the current model
         Returns: dict[str, Callable[[ParseNode], None]]
         """
+        from .cloud_certification_authority_certificate_algorithm import CloudCertificationAuthorityCertificateAlgorithm
+        from .cloud_certification_authority_certificate_key_size import CloudCertificationAuthorityCertificateKeySize
+        from .cloud_certification_authority_hashing_algorithm import CloudCertificationAuthorityHashingAlgorithm
         from .cloud_certification_authority_leaf_certificate_status import CloudCertificationAuthorityLeafCertificateStatus
         from .cloud_certification_authority_version import CloudCertificationAuthorityVersion
         from .entity import Entity
 
+        from .cloud_certification_authority_certificate_algorithm import CloudCertificationAuthorityCertificateAlgorithm
+        from .cloud_certification_authority_certificate_key_size import CloudCertificationAuthorityCertificateKeySize
+        from .cloud_certification_authority_hashing_algorithm import CloudCertificationAuthorityHashingAlgorithm
         from .cloud_certification_authority_leaf_certificate_status import CloudCertificationAuthorityLeafCertificateStatus
         from .cloud_certification_authority_version import CloudCertificationAuthorityVersion
         from .entity import Entity
 
         fields: dict[str, Callable[[Any], None]] = {
+            "certificateAlgorithm": lambda n : setattr(self, 'certificate_algorithm', n.get_enum_value(CloudCertificationAuthorityCertificateAlgorithm)),
+            "certificateKeySize": lambda n : setattr(self, 'certificate_key_size', n.get_enum_value(CloudCertificationAuthorityCertificateKeySize)),
             "certificateStatus": lambda n : setattr(self, 'certificate_status', n.get_enum_value(CloudCertificationAuthorityLeafCertificateStatus)),
             "certificationAuthorityIssuerUri": lambda n : setattr(self, 'certification_authority_issuer_uri', n.get_str_value()),
             "certificationAuthorityVersionNumber": lambda n : setattr(self, 'certification_authority_version_number', n.get_int_value()),
@@ -96,6 +113,7 @@ class CloudCertificationAuthorityLeafCertificate(Entity, Parsable):
             "deviceName": lambda n : setattr(self, 'device_name', n.get_str_value()),
             "devicePlatform": lambda n : setattr(self, 'device_platform', n.get_str_value()),
             "extendedKeyUsages": lambda n : setattr(self, 'extended_key_usages', n.get_collection_of_primitive_values(str)),
+            "hashingAlgorithm": lambda n : setattr(self, 'hashing_algorithm', n.get_enum_value(CloudCertificationAuthorityHashingAlgorithm)),
             "issuerId": lambda n : setattr(self, 'issuer_id', n.get_str_value()),
             "issuerName": lambda n : setattr(self, 'issuer_name', n.get_str_value()),
             "keyUsages": lambda n : setattr(self, 'key_usages', n.get_collection_of_primitive_values(str)),
@@ -122,6 +140,8 @@ class CloudCertificationAuthorityLeafCertificate(Entity, Parsable):
         if writer is None:
             raise TypeError("writer cannot be null.")
         super().serialize(writer)
+        writer.write_enum_value("certificateAlgorithm", self.certificate_algorithm)
+        writer.write_enum_value("certificateKeySize", self.certificate_key_size)
         writer.write_enum_value("certificateStatus", self.certificate_status)
         writer.write_str_value("certificationAuthorityIssuerUri", self.certification_authority_issuer_uri)
         writer.write_int_value("certificationAuthorityVersionNumber", self.certification_authority_version_number)
@@ -131,6 +151,7 @@ class CloudCertificationAuthorityLeafCertificate(Entity, Parsable):
         writer.write_str_value("deviceName", self.device_name)
         writer.write_str_value("devicePlatform", self.device_platform)
         writer.write_collection_of_primitive_values("extendedKeyUsages", self.extended_key_usages)
+        writer.write_enum_value("hashingAlgorithm", self.hashing_algorithm)
         writer.write_str_value("issuerId", self.issuer_id)
         writer.write_str_value("issuerName", self.issuer_name)
         writer.write_collection_of_primitive_values("keyUsages", self.key_usages)

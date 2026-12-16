@@ -38,7 +38,7 @@ class AgentRegistration(Entity, Parsable):
     originating_store: Optional[str] = None
     # List of owner identifiers  for the agent in case of user registering agent. Either owners or managedby is required
     owner_ids: Optional[list[str]] = None
-    # Original agent identifier from source system.
+    # Original agent identifier from the source system.For Graph create requests, this property is required and must be a non-null,non-empty string containing a non-whitespace character. Legacy reads may return null.On PATCH, omission or null preserves the stored value; an empty string is applied.
     source_agent_id: Optional[str] = None
     # The date and time when the agent instance was created from source.
     source_created_date_time: Optional[datetime.datetime] = None

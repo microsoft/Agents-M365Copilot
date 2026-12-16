@@ -14,11 +14,11 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The migratedAtDateTime property</summary>
+        /// <summary>Date and time of the migration, in UTC. The timestamp uses ISO 8601 format. Read-only.</summary>
         public DateTimeOffset? MigratedAtDateTime { get; set; }
         /// <summary>The migrationReason property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageMigrationReason? MigrationReason { get; set; }
-        /// <summary>The migrationSource property</summary>
+        /// <summary>The source of the migration. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Agents.M365Copilot.Beta.Models.MigrationSource? MigrationSource { get; set; }

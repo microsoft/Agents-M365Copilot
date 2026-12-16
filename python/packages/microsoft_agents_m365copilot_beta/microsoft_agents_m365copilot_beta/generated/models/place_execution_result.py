@@ -6,6 +6,7 @@ from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
     from .place import Place
+    from .place_operation_type import PlaceOperationType
     from .public_error import PublicError
 
 @dataclass
@@ -19,8 +20,12 @@ class PlaceExecutionResult(AdditionalDataHolder, Parsable):
     error: Optional[PublicError] = None
     # The OdataType property
     odata_type: Optional[str] = None
+    # The operationType property
+    operation_type: Optional[PlaceOperationType] = None
     # The succeededPlace property
     succeeded_place: Optional[Place] = None
+    # The targetId property
+    target_id: Optional[str] = None
     
     @staticmethod
     def create_from_discriminator_value(parse_node: ParseNode) -> PlaceExecutionResult:
@@ -39,16 +44,20 @@ class PlaceExecutionResult(AdditionalDataHolder, Parsable):
         Returns: dict[str, Callable[[ParseNode], None]]
         """
         from .place import Place
+        from .place_operation_type import PlaceOperationType
         from .public_error import PublicError
 
         from .place import Place
+        from .place_operation_type import PlaceOperationType
         from .public_error import PublicError
 
         fields: dict[str, Callable[[Any], None]] = {
             "children": lambda n : setattr(self, 'children', n.get_collection_of_object_values(PlaceExecutionResult)),
             "error": lambda n : setattr(self, 'error', n.get_object_value(PublicError)),
             "@odata.type": lambda n : setattr(self, 'odata_type', n.get_str_value()),
+            "operationType": lambda n : setattr(self, 'operation_type', n.get_enum_value(PlaceOperationType)),
             "succeededPlace": lambda n : setattr(self, 'succeeded_place', n.get_object_value(Place)),
+            "targetId": lambda n : setattr(self, 'target_id', n.get_str_value()),
         }
         return fields
     
