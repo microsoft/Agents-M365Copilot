@@ -26,6 +26,8 @@ class AndroidWorkProfileGeneralDeviceConfiguration(DeviceConfiguration, Parsable
     allowed_google_account_domains: Optional[list[str]] = None
     # Prevent using unified password for unlocking device and work profile.
     block_unified_password_for_work_profile: Optional[bool] = None
+    # Indicates whether Intune collects and reports inventory for apps installed in the work profile. When true, Intune collects work profile app inventory and system or OEM-preinstalled apps exposed by Android. Apps installed in the personal profile are never collected. The default is false.
+    is_app_inventory_collection_enabled: Optional[bool] = None
     # Indicates whether or not to block face unlock.
     password_block_face_unlock: Optional[bool] = None
     # Indicates whether or not to block fingerprint unlock.
@@ -156,6 +158,7 @@ class AndroidWorkProfileGeneralDeviceConfiguration(DeviceConfiguration, Parsable
         fields: dict[str, Callable[[Any], None]] = {
             "allowedGoogleAccountDomains": lambda n : setattr(self, 'allowed_google_account_domains', n.get_collection_of_primitive_values(str)),
             "blockUnifiedPasswordForWorkProfile": lambda n : setattr(self, 'block_unified_password_for_work_profile', n.get_bool_value()),
+            "isAppInventoryCollectionEnabled": lambda n : setattr(self, 'is_app_inventory_collection_enabled', n.get_bool_value()),
             "passwordBlockFaceUnlock": lambda n : setattr(self, 'password_block_face_unlock', n.get_bool_value()),
             "passwordBlockFingerprintUnlock": lambda n : setattr(self, 'password_block_fingerprint_unlock', n.get_bool_value()),
             "passwordBlockIrisUnlock": lambda n : setattr(self, 'password_block_iris_unlock', n.get_bool_value()),
@@ -219,6 +222,7 @@ class AndroidWorkProfileGeneralDeviceConfiguration(DeviceConfiguration, Parsable
         super().serialize(writer)
         writer.write_collection_of_primitive_values("allowedGoogleAccountDomains", self.allowed_google_account_domains)
         writer.write_bool_value("blockUnifiedPasswordForWorkProfile", self.block_unified_password_for_work_profile)
+        writer.write_bool_value("isAppInventoryCollectionEnabled", self.is_app_inventory_collection_enabled)
         writer.write_bool_value("passwordBlockFaceUnlock", self.password_block_face_unlock)
         writer.write_bool_value("passwordBlockFingerprintUnlock", self.password_block_fingerprint_unlock)
         writer.write_bool_value("passwordBlockIrisUnlock", self.password_block_iris_unlock)

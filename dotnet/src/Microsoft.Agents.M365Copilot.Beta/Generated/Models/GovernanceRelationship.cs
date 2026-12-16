@@ -16,6 +16,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         public global::Microsoft.Agents.M365Copilot.Beta.Models.RelationshipCreationType? CreatedType { get; set; }
         /// <summary>The date and time when the relationship was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2026 is 2026-01-01T00:00:00Z. Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.</summary>
         public DateTimeOffset? CreationDateTime { get; set; }
+        /// <summary>The date and time when the relationship expires, in ISO 8601 format and UTC. When the governed tenant accepts an initial or renewal request with a policy lifetime, the expiration is the acceptance time plus that lifetime. An early renewal replaces the prior expiration; it doesn&apos;t add time to it. This value is separate from the governance request&apos;s expiration. Nullable; older relationships might not have an expiration date. Read-only.</summary>
+        public DateTimeOffset? ExpirationDateTime { get; private set; }
         /// <summary>The Microsoft Entra tenant ID of the governed tenant. Supports $filter (eq, ne) and $orderBy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -78,6 +80,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             {
                 { "createdType", n => { CreatedType = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.RelationshipCreationType>(); } },
                 { "creationDateTime", n => { CreationDateTime = n.GetDateTimeOffsetValue(); } },
+                { "expirationDateTime", n => { ExpirationDateTime = n.GetDateTimeOffsetValue(); } },
                 { "governedTenantId", n => { GovernedTenantId = n.GetStringValue(); } },
                 { "governedTenantName", n => { GovernedTenantName = n.GetStringValue(); } },
                 { "governingTenantId", n => { GoverningTenantId = n.GetStringValue(); } },

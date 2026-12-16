@@ -38,6 +38,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 "#microsoft.graph.fido2AuthenticationMethodConfiguration" => new global::Microsoft.Agents.M365Copilot.Beta.Models.Fido2AuthenticationMethodConfiguration(),
                 "#microsoft.graph.hardwareOathAuthenticationMethodConfiguration" => new global::Microsoft.Agents.M365Copilot.Beta.Models.HardwareOathAuthenticationMethodConfiguration(),
                 "#microsoft.graph.microsoftAuthenticatorAuthenticationMethodConfiguration" => new global::Microsoft.Agents.M365Copilot.Beta.Models.MicrosoftAuthenticatorAuthenticationMethodConfiguration(),
+                "#microsoft.graph.passwordAuthenticationMethodConfiguration" => new global::Microsoft.Agents.M365Copilot.Beta.Models.PasswordAuthenticationMethodConfiguration(),
                 "#microsoft.graph.qrCodePinAuthenticationMethodConfiguration" => new global::Microsoft.Agents.M365Copilot.Beta.Models.QrCodePinAuthenticationMethodConfiguration(),
                 "#microsoft.graph.smsAuthenticationMethodConfiguration" => new global::Microsoft.Agents.M365Copilot.Beta.Models.SmsAuthenticationMethodConfiguration(),
                 "#microsoft.graph.softwareOathAuthenticationMethodConfiguration" => new global::Microsoft.Agents.M365Copilot.Beta.Models.SoftwareOathAuthenticationMethodConfiguration(),

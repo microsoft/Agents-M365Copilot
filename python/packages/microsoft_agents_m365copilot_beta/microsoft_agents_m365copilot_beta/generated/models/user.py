@@ -6,6 +6,7 @@ from kiota_abstractions.serialization import Parsable, ParseNode, SerializationW
 from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
+    from .accessible_tenant import AccessibleTenant
     from .access_review_instance import AccessReviewInstance
     from .adhoc_call import AdhocCall
     from .agent_user import AgentUser
@@ -102,6 +103,8 @@ class User(DirectoryObject, Parsable):
     odata_type: Optional[str] = "#microsoft.graph.user"
     # A freeform text entry field for users to describe themselves. Requires $select to retrieve.
     about_me: Optional[str] = None
+    # The accessibleTenants property
+    accessible_tenants: Optional[list[AccessibleTenant]] = None
     # true if the account is enabled; otherwise, false. This property is required when creating the object. Supports $filter (eq, ne, not, and in). This property is subject to sensitive action restrictions; only specific privileged administrator roles can update it.
     account_enabled: Optional[bool] = None
     # The user's activities across devices. Read-only. Nullable.
@@ -156,7 +159,7 @@ class User(DirectoryObject, Parsable):
     cloud_pc_pools: Optional[list[CloudPcPool]] = None
     # Microsoft realtime communication information related to the user.  Supports $filter (eq, ne,not).
     cloud_realtime_communication_info: Optional[CloudRealtimeCommunicationInfo] = None
-    # The user's communications settings on Teams.
+    # The user's communications settings on Teams. The userCloudCommunication resource is deprecated and will stop returning data on December 31, 2026. For administrative scenarios, use Get-CsUserCallingSettings to view delegates and delegators instead.
     communications: Optional[UserCloudCommunication] = None
     # The name of the company the user is associated with. This property can be useful for describing the company that an external user comes from. The maximum length is 64 characters.Supports $filter (eq, ne, not, ge, le, in, startsWith, and eq on null values).
     company_name: Optional[str] = None
@@ -408,7 +411,7 @@ class User(DirectoryObject, Parsable):
     skills: Optional[list[str]] = None
     # Represents a user's custom solution entity. Read-Only. Nullable.
     solutions: Optional[UserSolutionRoot] = None
-    # Directory objects that this user sponsors, such as guest users, agent users, agent blueprints, agent blueprint principals, and agent identities. If the user is a member of a group that's a sponsor, the objects sponsored by that group are also included. Read-only. Nullable. Supports $filter, $count, $select, $expand, $top, and $skip.
+    # Directory objects that this user sponsors, such as guest users, agent users, agent blueprints, agent blueprint principals, and agent identities. If the user is a member of a group that's a sponsor, the objects sponsored by that group are also included. Read-only. Nullable. Supports $filter, $count, $select, $expand, and $top.
     sponsor_of: Optional[list[DirectoryObject]] = None
     # The users and groups responsible for this guest user's privileges in the tenant and keep the guest user's information and access updated. (HTTP Methods: GET, POST, DELETE.). Supports $expand.
     sponsors: Optional[list[DirectoryObject]] = None
@@ -466,6 +469,7 @@ class User(DirectoryObject, Parsable):
         The deserialization information for the current model
         Returns: dict[str, Callable[[ParseNode], None]]
         """
+        from .accessible_tenant import AccessibleTenant
         from .access_review_instance import AccessReviewInstance
         from .adhoc_call import AdhocCall
         from .agent_user import AgentUser
@@ -554,6 +558,7 @@ class User(DirectoryObject, Parsable):
         from .user_virtual_events_root import UserVirtualEventsRoot
         from .windows_information_protection_device_registration import WindowsInformationProtectionDeviceRegistration
 
+        from .accessible_tenant import AccessibleTenant
         from .access_review_instance import AccessReviewInstance
         from .adhoc_call import AdhocCall
         from .agent_user import AgentUser
@@ -644,6 +649,7 @@ class User(DirectoryObject, Parsable):
 
         fields: dict[str, Callable[[Any], None]] = {
             "aboutMe": lambda n : setattr(self, 'about_me', n.get_str_value()),
+            "accessibleTenants": lambda n : setattr(self, 'accessible_tenants', n.get_collection_of_object_values(AccessibleTenant)),
             "accountEnabled": lambda n : setattr(self, 'account_enabled', n.get_bool_value()),
             "activities": lambda n : setattr(self, 'activities', n.get_collection_of_object_values(UserActivity)),
             "adhocCalls": lambda n : setattr(self, 'adhoc_calls', n.get_collection_of_object_values(AdhocCall)),
@@ -827,6 +833,7 @@ class User(DirectoryObject, Parsable):
             raise TypeError("writer cannot be null.")
         super().serialize(writer)
         writer.write_str_value("aboutMe", self.about_me)
+        writer.write_collection_of_object_values("accessibleTenants", self.accessible_tenants)
         writer.write_bool_value("accountEnabled", self.account_enabled)
         writer.write_collection_of_object_values("activities", self.activities)
         writer.write_collection_of_object_values("adhocCalls", self.adhoc_calls)

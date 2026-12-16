@@ -60,6 +60,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         public int? FloorNumber { get; set; }
         /// <summary>Indicates whether the room is configured with the Microsoft Teams Rooms system.</summary>
         public bool? IsTeamsEnabled { get; set; }
+        /// <summary>The mode property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.PlaceMode? Mode { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.PlaceMode Mode { get; set; }
+#endif
         /// <summary>A short, friendly name for the room, often used for easier identification or display in UI.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -112,6 +120,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "floorLabel", n => { FloorLabel = n.GetStringValue(); } },
                 { "floorNumber", n => { FloorNumber = n.GetIntValue(); } },
                 { "isTeamsEnabled", n => { IsTeamsEnabled = n.GetBoolValue(); } },
+                { "mode", n => { Mode = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PlaceMode>(global::Microsoft.Agents.M365Copilot.Beta.Models.PlaceMode.CreateFromDiscriminatorValue); } },
                 { "nickname", n => { Nickname = n.GetStringValue(); } },
                 { "teamsEnabledState", n => { TeamsEnabledState = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PlaceFeatureEnablement>(); } },
                 { "videoDeviceName", n => { VideoDeviceName = n.GetStringValue(); } },
@@ -134,6 +143,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteStringValue("floorLabel", FloorLabel);
             writer.WriteIntValue("floorNumber", FloorNumber);
             writer.WriteBoolValue("isTeamsEnabled", IsTeamsEnabled);
+            writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PlaceMode>("mode", Mode);
             writer.WriteStringValue("nickname", Nickname);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.PlaceFeatureEnablement>("teamsEnabledState", TeamsEnabledState);
             writer.WriteStringValue("videoDeviceName", VideoDeviceName);

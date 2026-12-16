@@ -64,6 +64,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>The date and time when the request was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.</summary>
         public DateTimeOffset? RequestDateTime { get; set; }
+        /// <summary>The requestType property</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.GovernanceRequestType? RequestType { get; set; }
         /// <summary>The status property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.RequestStatus? Status { get; set; }
         /// <summary>
@@ -92,6 +94,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "governingTenantName", n => { GoverningTenantName = n.GetStringValue(); } },
                 { "policySnapshot", n => { PolicySnapshot = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.RelationshipPolicy>(global::Microsoft.Agents.M365Copilot.Beta.Models.RelationshipPolicy.CreateFromDiscriminatorValue); } },
                 { "requestDateTime", n => { RequestDateTime = n.GetDateTimeOffsetValue(); } },
+                { "requestType", n => { RequestType = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.GovernanceRequestType>(); } },
                 { "status", n => { Status = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.RequestStatus>(); } },
             };
         }
@@ -111,6 +114,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteStringValue("governingTenantName", GoverningTenantName);
             writer.WriteObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.RelationshipPolicy>("policySnapshot", PolicySnapshot);
             writer.WriteDateTimeOffsetValue("requestDateTime", RequestDateTime);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.GovernanceRequestType>("requestType", RequestType);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.RequestStatus>("status", Status);
         }
     }

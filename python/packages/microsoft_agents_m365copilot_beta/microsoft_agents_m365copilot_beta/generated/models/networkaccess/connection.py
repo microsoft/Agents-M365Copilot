@@ -60,6 +60,8 @@ class Connection(Entity, Parsable):
     pop_processing_region: Optional[str] = None
     # Private access details.
     private_access_details: Optional[PrivateAccessDetails] = None
+    # The privateSourceIp property
+    private_source_ip: Optional[str] = None
     # Accumulative bytes received.
     received_bytes: Optional[int] = None
     # Accumulative bytes sent.
@@ -141,6 +143,7 @@ class Connection(Entity, Parsable):
             "networkProtocol": lambda n : setattr(self, 'network_protocol', n.get_enum_value(NetworkingProtocol)),
             "popProcessingRegion": lambda n : setattr(self, 'pop_processing_region', n.get_str_value()),
             "privateAccessDetails": lambda n : setattr(self, 'private_access_details', n.get_object_value(PrivateAccessDetails)),
+            "privateSourceIp": lambda n : setattr(self, 'private_source_ip', n.get_str_value()),
             "receivedBytes": lambda n : setattr(self, 'received_bytes', n.get_int_value()),
             "sentBytes": lambda n : setattr(self, 'sent_bytes', n.get_int_value()),
             "sourceIp": lambda n : setattr(self, 'source_ip', n.get_str_value()),
@@ -186,6 +189,7 @@ class Connection(Entity, Parsable):
         writer.write_enum_value("networkProtocol", self.network_protocol)
         writer.write_str_value("popProcessingRegion", self.pop_processing_region)
         writer.write_object_value("privateAccessDetails", self.private_access_details)
+        writer.write_str_value("privateSourceIp", self.private_source_ip)
         writer.write_int_value("receivedBytes", self.received_bytes)
         writer.write_int_value("sentBytes", self.sent_bytes)
         writer.write_str_value("sourceIp", self.source_ip)

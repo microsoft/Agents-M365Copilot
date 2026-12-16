@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.0-preview.24](https://github.com/microsoft/Agents-M365Copilot/compare/@microsoft/agents-m365copilot-beta-v1.0.0-preview.23...@microsoft/agents-m365copilot-beta-v1.0.0-preview.24) (2026-12-16)
+
+
+### Features
+
+* update generated beta models and request builders ([#637](https://github.com/microsoft/Agents-M365Copilot/issues/637)) ([c6acf3b](https://github.com/microsoft/Agents-M365Copilot/commit/c6acf3bddccd0b2e5634be676d5c19bcdbcefd95))
+
 ## [1.0.0-preview.23](https://github.com/microsoft/Agents-M365Copilot/compare/@microsoft/agents-m365copilot-beta-v1.0.0-preview.22...@microsoft/agents-m365copilot-beta-v1.0.0-preview.23) (2026-12-03)
 
 

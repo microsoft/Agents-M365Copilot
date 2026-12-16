@@ -36,6 +36,14 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public string TenantId { get; set; }
 #endif
+        /// <summary>The signed-in user&apos;s assigned GDAP roles for this customer. Read-only. Nullable. Returned only when explicitly selected with $select. Populated by filterByCurrentUser; null when selected on ordinary customer list or get requests. Supports $filter (any with eq on unifiedRoles/roleDefinitionId) only through filterByCurrentUser.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.DelegatedAdminCustomerViewpoint? Viewpoint { get; private set; }
+#nullable restore
+#else
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.DelegatedAdminCustomerViewpoint Viewpoint { get; private set; }
+#endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
@@ -57,6 +65,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "serviceManagementDetails", n => { ServiceManagementDetails = n.GetCollectionOfObjectValues<global::Microsoft.Agents.M365Copilot.Beta.Models.DelegatedAdminServiceManagementDetail>(global::Microsoft.Agents.M365Copilot.Beta.Models.DelegatedAdminServiceManagementDetail.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
+                { "viewpoint", n => { Viewpoint = n.GetObjectValue<global::Microsoft.Agents.M365Copilot.Beta.Models.DelegatedAdminCustomerViewpoint>(global::Microsoft.Agents.M365Copilot.Beta.Models.DelegatedAdminCustomerViewpoint.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>

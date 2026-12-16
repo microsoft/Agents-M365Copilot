@@ -13,6 +13,8 @@ class AuthenticationBehaviors(AdditionalDataHolder, Parsable):
     block_azure_a_d_graph_access: Optional[bool] = None
     # Indicates whether Cross-Origin-Opener-Policy (COOP) headers are enforced on browser-based authentication responses for the application. Set to true to enable enforcement, false to temporarily suppress enforcement, or null to use the service default. For how-to guidance, see Control Cross-Origin-Opener-Policy enforcement.
     coop_enforcement: Optional[bool] = None
+    # If true, the maximum refresh token lifetime is unlimited. Every new refresh token issued from an older refresh token receives a fresh 90-day lifetime. If false, the maximum refresh token lifetime is 7 days. After 7 days from the issuance of the first refresh token, refresh tokens can no longer extend their lifetime through re-issuance because the original request timestamp is preserved. If this flag is not set, the default behavior depends on the type: For applications, the maximum lifetime of refresh tokens is unlimited. For Agent Identities, the maximum lifetime of refresh tokens is limited to 7 days.
+    extend_refresh_token_lifetime: Optional[bool] = None
     # The OdataType property
     odata_type: Optional[str] = None
     # If true, removes the email claim from tokens sent to an application when the email address's domain can't be verified.
@@ -39,6 +41,7 @@ class AuthenticationBehaviors(AdditionalDataHolder, Parsable):
         fields: dict[str, Callable[[Any], None]] = {
             "blockAzureADGraphAccess": lambda n : setattr(self, 'block_azure_a_d_graph_access', n.get_bool_value()),
             "coopEnforcement": lambda n : setattr(self, 'coop_enforcement', n.get_bool_value()),
+            "extendRefreshTokenLifetime": lambda n : setattr(self, 'extend_refresh_token_lifetime', n.get_bool_value()),
             "@odata.type": lambda n : setattr(self, 'odata_type', n.get_str_value()),
             "removeUnverifiedEmailClaim": lambda n : setattr(self, 'remove_unverified_email_claim', n.get_bool_value()),
             "requireClientServicePrincipal": lambda n : setattr(self, 'require_client_service_principal', n.get_bool_value()),
@@ -55,6 +58,7 @@ class AuthenticationBehaviors(AdditionalDataHolder, Parsable):
             raise TypeError("writer cannot be null.")
         writer.write_bool_value("blockAzureADGraphAccess", self.block_azure_a_d_graph_access)
         writer.write_bool_value("coopEnforcement", self.coop_enforcement)
+        writer.write_bool_value("extendRefreshTokenLifetime", self.extend_refresh_token_lifetime)
         writer.write_str_value("@odata.type", self.odata_type)
         writer.write_bool_value("removeUnverifiedEmailClaim", self.remove_unverified_email_claim)
         writer.write_bool_value("requireClientServicePrincipal", self.require_client_service_principal)

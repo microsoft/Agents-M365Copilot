@@ -7,6 +7,7 @@ from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
     from .entity import Entity
+    from .user_pfx_certificate_key_algorithm import UserPfxCertificateKeyAlgorithm
     from .user_pfx_intended_purpose import UserPfxIntendedPurpose
     from .user_pfx_padding_scheme import UserPfxPaddingScheme
 
@@ -27,6 +28,8 @@ class UserPFXCertificate(Entity, Parsable):
     expiration_date_time: Optional[datetime.datetime] = None
     # Supported values for the intended purpose of a user PFX certificate.
     intended_purpose: Optional[UserPfxIntendedPurpose] = None
+    # Public key algorithm inferred from the imported PFX certificate. Existing records default to unknown until evaluated by the service.
+    key_algorithm: Optional[UserPfxCertificateKeyAlgorithm] = None
     # Name of the key (within the provider) used to encrypt the blob.
     key_name: Optional[str] = None
     # Date/time when this PFX certificate was last modified.
@@ -61,10 +64,12 @@ class UserPFXCertificate(Entity, Parsable):
         Returns: dict[str, Callable[[ParseNode], None]]
         """
         from .entity import Entity
+        from .user_pfx_certificate_key_algorithm import UserPfxCertificateKeyAlgorithm
         from .user_pfx_intended_purpose import UserPfxIntendedPurpose
         from .user_pfx_padding_scheme import UserPfxPaddingScheme
 
         from .entity import Entity
+        from .user_pfx_certificate_key_algorithm import UserPfxCertificateKeyAlgorithm
         from .user_pfx_intended_purpose import UserPfxIntendedPurpose
         from .user_pfx_padding_scheme import UserPfxPaddingScheme
 
@@ -74,6 +79,7 @@ class UserPFXCertificate(Entity, Parsable):
             "encryptedPfxPassword": lambda n : setattr(self, 'encrypted_pfx_password', n.get_str_value()),
             "expirationDateTime": lambda n : setattr(self, 'expiration_date_time', n.get_datetime_value()),
             "intendedPurpose": lambda n : setattr(self, 'intended_purpose', n.get_enum_value(UserPfxIntendedPurpose)),
+            "keyAlgorithm": lambda n : setattr(self, 'key_algorithm', n.get_enum_value(UserPfxCertificateKeyAlgorithm)),
             "keyName": lambda n : setattr(self, 'key_name', n.get_str_value()),
             "lastModifiedDateTime": lambda n : setattr(self, 'last_modified_date_time', n.get_datetime_value()),
             "paddingScheme": lambda n : setattr(self, 'padding_scheme', n.get_enum_value(UserPfxPaddingScheme)),

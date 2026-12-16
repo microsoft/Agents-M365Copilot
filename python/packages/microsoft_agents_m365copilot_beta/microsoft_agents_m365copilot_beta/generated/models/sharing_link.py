@@ -1,4 +1,5 @@
 from __future__ import annotations
+import datetime
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from kiota_abstractions.serialization import AdditionalDataHolder, Parsable, ParseNode, SerializationWriter
@@ -6,6 +7,7 @@ from typing import Any, Optional, TYPE_CHECKING, Union
 
 if TYPE_CHECKING:
     from .identity import Identity
+    from .share_point_identity_set import SharePointIdentitySet
 
 @dataclass
 class SharingLink(AdditionalDataHolder, Parsable):
@@ -16,6 +18,14 @@ class SharingLink(AdditionalDataHolder, Parsable):
     application: Optional[Identity] = None
     # The configuratorUrl property
     configurator_url: Optional[str] = None
+    # The createdBy property
+    created_by: Optional[SharePointIdentitySet] = None
+    # The createdDateTime property
+    created_date_time: Optional[datetime.datetime] = None
+    # The lastModifiedBy property
+    last_modified_by: Optional[SharePointIdentitySet] = None
+    # The lastModifiedDateTime property
+    last_modified_date_time: Optional[datetime.datetime] = None
     # The OdataType property
     odata_type: Optional[str] = None
     # If true then the user can only use this link to view the item on the web, and cannot use it to download the contents of the item. Only for OneDrive for Business and SharePoint.
@@ -46,12 +56,18 @@ class SharingLink(AdditionalDataHolder, Parsable):
         Returns: dict[str, Callable[[ParseNode], None]]
         """
         from .identity import Identity
+        from .share_point_identity_set import SharePointIdentitySet
 
         from .identity import Identity
+        from .share_point_identity_set import SharePointIdentitySet
 
         fields: dict[str, Callable[[Any], None]] = {
             "application": lambda n : setattr(self, 'application', n.get_object_value(Identity)),
             "configuratorUrl": lambda n : setattr(self, 'configurator_url', n.get_str_value()),
+            "createdBy": lambda n : setattr(self, 'created_by', n.get_object_value(SharePointIdentitySet)),
+            "createdDateTime": lambda n : setattr(self, 'created_date_time', n.get_datetime_value()),
+            "lastModifiedBy": lambda n : setattr(self, 'last_modified_by', n.get_object_value(SharePointIdentitySet)),
+            "lastModifiedDateTime": lambda n : setattr(self, 'last_modified_date_time', n.get_datetime_value()),
             "@odata.type": lambda n : setattr(self, 'odata_type', n.get_str_value()),
             "preventsDownload": lambda n : setattr(self, 'prevents_download', n.get_bool_value()),
             "scope": lambda n : setattr(self, 'scope', n.get_str_value()),
@@ -71,6 +87,10 @@ class SharingLink(AdditionalDataHolder, Parsable):
             raise TypeError("writer cannot be null.")
         writer.write_object_value("application", self.application)
         writer.write_str_value("configuratorUrl", self.configurator_url)
+        writer.write_object_value("createdBy", self.created_by)
+        writer.write_datetime_value("createdDateTime", self.created_date_time)
+        writer.write_object_value("lastModifiedBy", self.last_modified_by)
+        writer.write_datetime_value("lastModifiedDateTime", self.last_modified_date_time)
         writer.write_str_value("@odata.type", self.odata_type)
         writer.write_bool_value("preventsDownload", self.prevents_download)
         writer.write_str_value("scope", self.scope)

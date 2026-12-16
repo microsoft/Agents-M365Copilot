@@ -120,7 +120,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #endif
         /// <summary>The messageType property</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.ChatMessageType? MessageType { get; set; }
-        /// <summary>The migrationDetails property</summary>
+        /// <summary>Details of a migration that this message took part in, such as when the message was copied to a channel because the chat that contained it was converted to a channel. null if the message wasn&apos;t migrated. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Agents.M365Copilot.Beta.Models.MigrationDetails? MigrationDetails { get; set; }

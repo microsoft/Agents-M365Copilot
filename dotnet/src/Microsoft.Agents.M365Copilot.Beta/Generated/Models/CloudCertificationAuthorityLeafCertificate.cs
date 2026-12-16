@@ -13,6 +13,10 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class CloudCertificationAuthorityLeafCertificate : global::Microsoft.Agents.M365Copilot.Beta.Models.Entity, IParsable
     {
+        /// <summary>The certificateAlgorithm property</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.CloudCertificationAuthorityCertificateAlgorithm? CertificateAlgorithm { get; set; }
+        /// <summary>Enum of possible cloud certification authority certificate cryptography and key size combinations.</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.CloudCertificationAuthorityCertificateKeySize? CertificateKeySize { get; set; }
         /// <summary>Enum type of possible leaf certificate statuses. These statuses indicate whether certificates are active and usable or unusable if they have been revoked or expired.</summary>
         public global::Microsoft.Agents.M365Copilot.Beta.Models.CloudCertificationAuthorityLeafCertificateStatus? CertificateStatus { get; set; }
         /// <summary>The URI of the certification authority that issued the certificate. Read-only.</summary>
@@ -73,6 +77,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
 #else
         public List<string> ExtendedKeyUsages { get; set; }
 #endif
+        /// <summary>Enum type of possible certificate hashing algorithms used by the certification authority to create certificates.</summary>
+        public global::Microsoft.Agents.M365Copilot.Beta.Models.CloudCertificationAuthorityHashingAlgorithm? HashingAlgorithm { get; set; }
         /// <summary>The globally unique identifier of the certification authority that issued the leaf certificate. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -169,6 +175,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
+                { "certificateAlgorithm", n => { CertificateAlgorithm = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CloudCertificationAuthorityCertificateAlgorithm>(); } },
+                { "certificateKeySize", n => { CertificateKeySize = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CloudCertificationAuthorityCertificateKeySize>(); } },
                 { "certificateStatus", n => { CertificateStatus = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CloudCertificationAuthorityLeafCertificateStatus>(); } },
                 { "certificationAuthorityIssuerUri", n => { CertificationAuthorityIssuerUri = n.GetStringValue(); } },
                 { "certificationAuthorityVersionNumber", n => { CertificationAuthorityVersionNumber = n.GetIntValue(); } },
@@ -178,6 +186,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
                 { "deviceName", n => { DeviceName = n.GetStringValue(); } },
                 { "devicePlatform", n => { DevicePlatform = n.GetStringValue(); } },
                 { "extendedKeyUsages", n => { ExtendedKeyUsages = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "hashingAlgorithm", n => { HashingAlgorithm = n.GetEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CloudCertificationAuthorityHashingAlgorithm>(); } },
                 { "issuerId", n => { IssuerId = n.GetStringValue(); } },
                 { "issuerName", n => { IssuerName = n.GetStringValue(); } },
                 { "keyUsages", n => { KeyUsages = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -200,6 +209,8 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CloudCertificationAuthorityCertificateAlgorithm>("certificateAlgorithm", CertificateAlgorithm);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CloudCertificationAuthorityCertificateKeySize>("certificateKeySize", CertificateKeySize);
             writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CloudCertificationAuthorityLeafCertificateStatus>("certificateStatus", CertificateStatus);
             writer.WriteStringValue("certificationAuthorityIssuerUri", CertificationAuthorityIssuerUri);
             writer.WriteIntValue("certificationAuthorityVersionNumber", CertificationAuthorityVersionNumber);
@@ -209,6 +220,7 @@ namespace Microsoft.Agents.M365Copilot.Beta.Models
             writer.WriteStringValue("deviceName", DeviceName);
             writer.WriteStringValue("devicePlatform", DevicePlatform);
             writer.WriteCollectionOfPrimitiveValues<string>("extendedKeyUsages", ExtendedKeyUsages);
+            writer.WriteEnumValue<global::Microsoft.Agents.M365Copilot.Beta.Models.CloudCertificationAuthorityHashingAlgorithm>("hashingAlgorithm", HashingAlgorithm);
             writer.WriteStringValue("issuerId", IssuerId);
             writer.WriteStringValue("issuerName", IssuerName);
             writer.WriteCollectionOfPrimitiveValues<string>("keyUsages", KeyUsages);
