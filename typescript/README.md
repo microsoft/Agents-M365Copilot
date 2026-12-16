@@ -8,6 +8,8 @@ Integrate the Microsoft 365 Copilot APIs into your TypeScript application!
 
 ## Installation
 
+Supported runtimes: Node.js v22 and later.
+
 The Microsoft 365 Copilot APIs client libraries are available in the following packages in Node Package Manager (npm):
 
 - [microsoft/agents-m365copilot](https://github.com/microsoft/Agents-M365Copilot/tree/main/typescript/packages/agents-m365copilot): Contains the models and request builders for accessing the v1.0 endpoint. microsoft/agents-m365copilot has a dependency on microsoft/agents-m365copilot-core.
@@ -97,6 +99,18 @@ async function main() {
 To view or log issues, see [issues](https://github.com/microsoft/Agents-M365Copilot/issues).
 
 ## Contributing
+
+### Development prerequisites
+
+Use Node.js v22 and later. GitHub Actions builds and tests Node.js 22, 24, and 26; Azure release pipelines use Node.js 22.
+
+Install dependencies, build all workspaces, and run tests from the `typescript` directory:
+
+```shell
+npm ci
+npm run build
+npm test
+```
 
 This project welcomes contributions and suggestions.  Most contributions require you to agree to a
 Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us

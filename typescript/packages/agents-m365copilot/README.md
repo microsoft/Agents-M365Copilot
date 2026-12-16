@@ -4,6 +4,8 @@ Integrate the Microsoft 365 Copilot APIs into your TypeScript application!
 
 ## Installation
 
+Supported runtimes: Node.js v22 and later.
+
 To install the client libraries via npm.
 
 ```Shell
